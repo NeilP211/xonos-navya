@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T15:15:13.214Z",
-  "is_playing": true,
+  "updated_at": "2026-12-12T17:52:53.575Z",
+  "is_playing": false,
   "track": {
-    "name": "Indigo Night",
+    "name": "Tough Luck",
     "artists": [
-      "Tamino"
+      "Laufey"
     ],
-    "album": "Amir",
-    "image": "https://i.scdn.co/image/ab67616d0000b2730bed9affdad909c9c4baf35d",
-    "uri": "spotify:track:4Sf5gXjMvciYzNGSrQx7BK"
+    "album": "A Matter of Time",
+    "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+    "uri": "spotify:track:5PFjKfGf75I3LkKGiReWp5"
   },
-  "played_at": "2026-12-12T15:15:13.214Z"
+  "played_at": "2026-12-12T16:58:19.445Z"
 }
