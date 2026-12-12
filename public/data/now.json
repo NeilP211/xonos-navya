@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T15:00:37.082Z",
+  "updated_at": "2026-12-12T15:05:13.634Z",
   "is_playing": false,
   "track": {
-    "name": "Gardener of Eden",
+    "name": "Golden Brown - Slowed Down Version",
     "artists": [
-      "Saint Avangeline"
+      "The Stranglers"
     ],
-    "album": "Gardener of Eden",
-    "image": "https://i.scdn.co/image/ab67616d0000b27327b470ee2ad6b70fa4c73c34",
-    "uri": "spotify:track:3PjrucNPcGVFewn81YJ0EW"
+    "album": "Golden Brown",
+    "image": "https://i.scdn.co/image/ab67616d0000b2730cf70d72827e4304c0e5a551",
+    "uri": "spotify:track:612bl0KHzyyxEhPzuMqM6e"
   },
-  "played_at": "2026-12-12T05:37:56.541Z"
+  "played_at": "2026-12-12T15:01:12.134Z"
 }
