@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T15:05:13.634Z",
-  "is_playing": false,
+  "updated_at": "2026-12-12T15:15:13.214Z",
+  "is_playing": true,
   "track": {
-    "name": "Golden Brown - Slowed Down Version",
+    "name": "Indigo Night",
     "artists": [
-      "The Stranglers"
+      "Tamino"
     ],
-    "album": "Golden Brown",
-    "image": "https://i.scdn.co/image/ab67616d0000b2730cf70d72827e4304c0e5a551",
-    "uri": "spotify:track:612bl0KHzyyxEhPzuMqM6e"
+    "album": "Amir",
+    "image": "https://i.scdn.co/image/ab67616d0000b2730bed9affdad909c9c4baf35d",
+    "uri": "spotify:track:4Sf5gXjMvciYzNGSrQx7BK"
   },
-  "played_at": "2026-12-12T15:01:12.134Z"
+  "played_at": "2026-12-12T15:15:13.214Z"
 }
