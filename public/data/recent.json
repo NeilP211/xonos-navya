@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:52:53.540Z",
+  "updated_at": "2026-12-13T07:24:49.458Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -744,6 +744,385 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
       "uri": "spotify:track:5PFjKfGf75I3LkKGiReWp5",
       "duration_ms": 192866
+    },
+    {
+      "played_at": "2026-12-12T17:15:41.566Z",
+      "name": "Sunflower",
+      "artists": [
+        "Tamino",
+        "Angèle"
+      ],
+      "album": "Sunflower",
+      "image": "https://i.scdn.co/image/ab6742d3000053b78ed18a5c0e747dc63d8c9f17",
+      "uri": "spotify:track:2ilug88NdrgzQVGWdfcuDP",
+      "duration_ms": 268450
+    },
+    {
+      "played_at": "2026-12-12T23:18:01.341Z",
+      "name": "Beautiful Stranger",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:38TpUKiHQZyBKiD9LMMy6X",
+      "duration_ms": 201266
+    },
+    {
+      "played_at": "2026-12-12T23:20:46.240Z",
+      "name": "Best Friend",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a",
+      "duration_ms": 164277
+    },
+    {
+      "played_at": "2026-12-12T23:25:09.338Z",
+      "name": "Letter To My 13 Year Old Self",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:59Y1f3y8FuLjadWY9Bx2LC",
+      "duration_ms": 262680
+    },
+    {
+      "played_at": "2026-12-12T23:28:08.914Z",
+      "name": "Seems Like Old Times",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:3Ci1aN2eXmaPEwdaTe968z",
+      "duration_ms": 179133
+    },
+    {
+      "played_at": "2026-12-12T23:30:17.310Z",
+      "name": "It Could Happen To You",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:1pyfaPU3aw8JorXRJQf6cs",
+      "duration_ms": 127853
+    },
+    {
+      "played_at": "2026-12-12T23:33:35.309Z",
+      "name": "Silver Lining",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:4tyjNEHKos3lZPYAfTiMKH",
+      "duration_ms": 197533
+    },
+    {
+      "played_at": "2026-12-12T23:37:00.622Z",
+      "name": "Second Best",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:4Y9Ge3i5r0vgFAZq653Yx3",
+      "duration_ms": 204813
+    },
+    {
+      "played_at": "2026-12-12T23:41:07.388Z",
+      "name": "Forget-Me-Not",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:3cm2v6gfWuixcHL2A6wvGl",
+      "duration_ms": 246000
+    },
+    {
+      "played_at": "2026-12-12T23:43:32.893Z",
+      "name": "Slow Down",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
+      "uri": "spotify:track:4KLZOU5V5XuEkvytSgyW6u",
+      "duration_ms": 145093
+    },
+    {
+      "played_at": "2026-12-12T23:50:40.991Z",
+      "name": "A Night To Remember",
+      "artists": [
+        "beabadoobee",
+        "Laufey"
+      ],
+      "album": "A Night To Remember",
+      "image": "https://i.scdn.co/image/ab67616d0000b27303ea1900840b8804f779f7b3",
+      "uri": "spotify:track:180AbZduI6bYQIzwCHRwu9",
+      "duration_ms": 233388
+    },
+    {
+      "played_at": "2026-12-12T23:53:32.689Z",
+      "name": "What Love Will Do to You",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:4TvZH3MgJ1ZNBPquN2xwjK",
+      "duration_ms": 171253
+    },
+    {
+      "played_at": "2026-12-12T23:57:45.567Z",
+      "name": "I'll Forget About You (In Time)",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:0RRpMyf3DjSxBvwMYQVXt7",
+      "duration_ms": 252400
+    },
+    {
+      "played_at": "2026-12-13T00:01:31.460Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-13T00:04:23.779Z",
+      "name": "Trouble",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:0Ah2wJirVEGUITkcPU6ali",
+      "duration_ms": 171760
+    },
+    {
+      "played_at": "2026-12-13T00:07:13.782Z",
+      "name": "From The Start",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:43iIQbw5hx986dUEZbr3eN",
+      "duration_ms": 169573
+    },
+    {
+      "played_at": "2026-12-13T00:10:16.314Z",
+      "name": "Santa Baby",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Very Laufey Holiday",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c2a2c62937062eeb9465e3dc",
+      "uri": "spotify:track:6Al20A1P8UlAAJVaqNhtE6",
+      "duration_ms": 182040
+    },
+    {
+      "played_at": "2026-12-13T00:14:16.151Z",
+      "name": "Madwoman",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:0UqHzMvRQnaOXEPKgFVhxN",
+      "duration_ms": 239333
+    },
+    {
+      "played_at": "2026-12-13T00:18:11.387Z",
+      "name": "Street by Street",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Street by Street",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d25f8e7788dd5bc8a0f5da42",
+      "uri": "spotify:track:0OuOPYd05eORfLw94apb8j",
+      "duration_ms": 224098
+    },
+    {
+      "played_at": "2026-12-13T00:30:11.447Z",
+      "name": "Promise",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:08PdFBcXzpkn1cWNgmKqhn",
+      "duration_ms": 234266
+    },
+    {
+      "played_at": "2026-12-13T00:32:56.348Z",
+      "name": "Lover Girl",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
+      "duration_ms": 164400
+    },
+    {
+      "played_at": "2026-12-13T00:35:39.640Z",
+      "name": "Like the Movies",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:1hUXDEqjNIIbfjTcaz3jzb",
+      "duration_ms": 162758
+    },
+    {
+      "played_at": "2026-12-13T00:40:08.234Z",
+      "name": "Goddess",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:2SEeyc2KS9DIjiJPCYtfgJ",
+      "duration_ms": 267866
+    },
+    {
+      "played_at": "2026-12-13T00:43:51.770Z",
+      "name": "Magnolia",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:0R5vO904RzxDJ30yZaspQD",
+      "duration_ms": 180301
+    },
+    {
+      "played_at": "2026-12-13T00:50:52.713Z",
+      "name": "Fragile",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:608wYP5XWenLz8cOSYjX7X",
+      "duration_ms": 241080
+    },
+    {
+      "played_at": "2026-12-13T01:05:43.590Z",
+      "name": "Someone New",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Someone New",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731bd9b1bac519b6936dd6609f",
+      "uri": "spotify:track:1trLEhC9nDvvj36MfnlwcJ",
+      "duration_ms": 198000
+    },
+    {
+      "played_at": "2026-12-13T01:16:24.355Z",
+      "name": "Let You Break My Heart Again",
+      "artists": [
+        "Laufey",
+        "Philharmonia Orchestra"
+      ],
+      "album": "Let You Break My Heart Again",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739457bba66a2daf4456855bb7",
+      "uri": "spotify:track:709p9UGPAuyImWf1Z3vjRo",
+      "duration_ms": 269066
+    },
+    {
+      "played_at": "2026-12-13T01:19:39.589Z",
+      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+      "artists": [
+        "Laufey",
+        "Peanuts"
+      ],
+      "album": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732b97b4cc6539d6be79513a0d",
+      "uri": "spotify:track:06tOzNfqvoD38Fo5lfg459",
+      "duration_ms": 194733
+    },
+    {
+      "played_at": "2026-12-13T01:25:16.455Z",
+      "name": "Where or When",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Where or When",
+      "image": "https://i.scdn.co/image/ab67616d0000b27375f331f8f5719007b2d4f770",
+      "uri": "spotify:track:4gJXJkd0zFFanZL2w0RsMB",
+      "duration_ms": 203300
+    },
+    {
+      "played_at": "2026-12-13T04:18:04.669Z",
+      "name": "How I Get",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "How I Get",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fd23708303dca437cde66dd7",
+      "uri": "spotify:track:1gjrb6iiP6KIrQnDBIqqDi",
+      "duration_ms": 219866
+    },
+    {
+      "played_at": "2026-12-13T05:52:36.060Z",
+      "name": "Golden Brown x Love Story - Super Slowed",
+      "artists": [
+        "rudo made it",
+        "COSKO"
+      ],
+      "album": "Golden Brown x Love Story (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a57574d23abae2297f5dfae2",
+      "uri": "spotify:track:6p8fP7kJjEyF8S5YYTXenf",
+      "duration_ms": 189048
+    },
+    {
+      "played_at": "2026-12-13T05:56:37.195Z",
+      "name": "White Feather Hawk Tail Deer Hunter",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "White Feather Hawk Tail Deer Hunter",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735137f42d1cbb2a831d56ff3f",
+      "uri": "spotify:track:7IM4xK4W4n06UAV48ZXMup",
+      "duration_ms": 234049
+    },
+    {
+      "played_at": "2026-12-13T06:00:33.795Z",
+      "name": "Young And Beautiful",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Young And Beautiful",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d7fb3e4c63020039d1cff6b2",
+      "uri": "spotify:track:2nMeu6UenVvwUktBCpLMK9",
+      "duration_ms": 236053
+    },
+    {
+      "played_at": "2026-12-13T06:47:06.810Z",
+      "name": "How to disappear",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Norman Fucking Rockwell!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+      "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
+      "duration_ms": 228071
     }
   ]
 }
