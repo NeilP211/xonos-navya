@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-13T07:24:49.541Z",
+  "updated_at": "2026-12-14T00:39:37.869Z",
   "is_playing": false,
   "track": {
-    "name": "How to disappear",
+    "name": "Beautiful People Beautiful Problems (feat. Stevie Nicks)",
     "artists": [
-      "Lana Del Rey"
+      "Lana Del Rey",
+      "Stevie Nicks"
     ],
-    "album": "Norman Fucking Rockwell!",
-    "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
-    "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk"
+    "album": "Lust For Life",
+    "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+    "uri": "spotify:track:3O7p9Itz8PXUoAjD2vmuM6"
   },
-  "played_at": "2026-12-13T06:47:06.810Z"
+  "played_at": "2026-12-13T20:26:18.338Z"
 }
