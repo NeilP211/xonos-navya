@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-14T00:39:37.869Z",
+  "updated_at": "2026-12-15T15:19:32.114Z",
   "is_playing": false,
   "track": {
-    "name": "Beautiful People Beautiful Problems (feat. Stevie Nicks)",
+    "name": "Living Legend",
     "artists": [
-      "Lana Del Rey",
-      "Stevie Nicks"
+      "Lana Del Rey"
     ],
-    "album": "Lust For Life",
-    "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-    "uri": "spotify:track:3O7p9Itz8PXUoAjD2vmuM6"
+    "album": "Blue Banisters",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
+    "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9"
   },
-  "played_at": "2026-12-13T20:26:18.338Z"
+  "played_at": "2026-12-15T05:08:55.081Z"
 }

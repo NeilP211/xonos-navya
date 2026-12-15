@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:39:37.718Z",
+  "generated_at": "2026-12-15T15:19:31.810Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -18,30 +18,6 @@
         },
         {
           "rank": 2,
-          "name": "Ride It (Kya Yehi Pyaar Hai) - Hindi Version",
-          "artists": [
-            "Jay Sean"
-          ],
-          "album": "My Own Way (Hindi Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b27361e2aee892c41ed7f65dfca2",
-          "uri": "spotify:track:70fA3vjK2r6kpHrN6adr9q",
-          "url": "https://open.spotify.com/track/70fA3vjK2r6kpHrN6adr9q",
-          "duration_ms": 193706
-        },
-        {
-          "rank": 3,
-          "name": "Ain't In LA",
-          "artists": [
-            "ADÉLA"
-          ],
-          "album": "PRIMA",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-          "uri": "spotify:track:6U9VpmP3dEinuezxCJ2Zg9",
-          "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-          "duration_ms": 184927
-        },
-        {
-          "rank": 4,
           "name": "MONTAGEM ALQUIMIA - SLOWED",
           "artists": [
             "h6itam",
@@ -55,7 +31,7 @@
           "duration_ms": 113465
         },
         {
-          "rank": 5,
+          "rank": 3,
           "name": "Would That I",
           "artists": [
             "Hozier"
@@ -67,7 +43,19 @@
           "duration_ms": 268293
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "name": "Ride It (Kya Yehi Pyaar Hai) - Hindi Version",
+          "artists": [
+            "Jay Sean"
+          ],
+          "album": "My Own Way (Hindi Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27361e2aee892c41ed7f65dfca2",
+          "uri": "spotify:track:70fA3vjK2r6kpHrN6adr9q",
+          "url": "https://open.spotify.com/track/70fA3vjK2r6kpHrN6adr9q",
+          "duration_ms": 193706
+        },
+        {
+          "rank": 5,
           "name": "The Lost Soul Down X Lost Soul",
           "artists": [
             "NBSPLV"
@@ -79,19 +67,7 @@
           "duration_ms": 151348
         },
         {
-          "rank": 7,
-          "name": "Save Me",
-          "artists": [
-            "Chief Keef"
-          ],
-          "album": "The Leek (Vol. 1)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
-          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
-          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
-          "duration_ms": 214439
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "name": "No Hands (feat. Roscoe Dash & Wale)",
           "artists": [
             "Waka Flocka Flame",
@@ -105,7 +81,7 @@
           "duration_ms": 263773
         },
         {
-          "rank": 9,
+          "rank": 7,
           "name": "Bad Romance",
           "artists": [
             "Lady Gaga"
@@ -117,7 +93,19 @@
           "duration_ms": 294573
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "name": "Never Stop",
+          "artists": [
+            "ian"
+          ],
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
+          "duration_ms": 127872
+        },
+        {
+          "rank": 9,
           "name": "Young And Beautiful",
           "artists": [
             "Lana Del Rey"
@@ -129,21 +117,19 @@
           "duration_ms": 236053
         },
         {
-          "rank": 11,
-          "name": "Legendary Lovers x Save me",
+          "rank": 10,
+          "name": "Save Me",
           "artists": [
-            "aurelia",
-            "dopuu",
-            "Bstar"
+            "Chief Keef"
           ],
-          "album": "Legendary Lovers x Save me",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d7f819420b29c51e4aced81b",
-          "uri": "spotify:track:2MLZYX0i6hTAvsRbOhhUY9",
-          "url": "https://open.spotify.com/track/2MLZYX0i6hTAvsRbOhhUY9",
-          "duration_ms": 218307
+          "album": "The Leek (Vol. 1)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
+          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
+          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
+          "duration_ms": 214439
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Warm Company",
           "artists": [
             "Kings of Leon"
@@ -155,7 +141,7 @@
           "duration_ms": 217483
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Chammak Challo",
           "artists": [
             "Vishal-Shekhar",
@@ -171,7 +157,7 @@
           "duration_ms": 227091
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "KEEP IT COOL",
           "artists": [
             "Internet Money",
@@ -184,31 +170,7 @@
           "duration_ms": 106666
         },
         {
-          "rank": 15,
-          "name": "Never Stop",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
-          "duration_ms": 127872
-        },
-        {
-          "rank": 16,
-          "name": "where am i supposed to go?",
-          "artists": [
-            "ridgeclub"
-          ],
-          "album": "where am i supposed to go?",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737c7bea47f678e298707c0a7c",
-          "uri": "spotify:track:4FlmLicAKdzGxLwy04Wcs7",
-          "url": "https://open.spotify.com/track/4FlmLicAKdzGxLwy04Wcs7",
-          "duration_ms": 162500
-        },
-        {
-          "rank": 17,
+          "rank": 14,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -220,7 +182,19 @@
           "duration_ms": 286253
         },
         {
-          "rank": 18,
+          "rank": 15,
+          "name": "where am i supposed to go?",
+          "artists": [
+            "ridgeclub"
+          ],
+          "album": "where am i supposed to go?",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c7bea47f678e298707c0a7c",
+          "uri": "spotify:track:4FlmLicAKdzGxLwy04Wcs7",
+          "url": "https://open.spotify.com/track/4FlmLicAKdzGxLwy04Wcs7",
+          "duration_ms": 162500
+        },
+        {
+          "rank": 16,
           "name": "Chained To The Rhythm",
           "artists": [
             "Katy Perry",
@@ -233,21 +207,7 @@
           "duration_ms": 237733
         },
         {
-          "rank": 19,
-          "name": "Ude Dil Befikre",
-          "artists": [
-            "Vishal-Shekhar",
-            "Benny Dayal",
-            "Jaideep Sahni"
-          ],
-          "album": "Befikre",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f5dc36d5000145375a41c3b8",
-          "uri": "spotify:track:0hgTkEDY9oIG5DPKN39KHP",
-          "url": "https://open.spotify.com/track/0hgTkEDY9oIG5DPKN39KHP",
-          "duration_ms": 231326
-        },
-        {
-          "rank": 20,
+          "rank": 17,
           "name": "Cherry",
           "artists": [
             "Lana Del Rey"
@@ -259,7 +219,7 @@
           "duration_ms": 180902
         },
         {
-          "rank": 21,
+          "rank": 18,
           "name": "Art Deco",
           "artists": [
             "Lana Del Rey"
@@ -271,7 +231,19 @@
           "duration_ms": 295066
         },
         {
-          "rank": 22,
+          "rank": 19,
+          "name": "Ain't In LA",
+          "artists": [
+            "ADÉLA"
+          ],
+          "album": "PRIMA",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+          "uri": "spotify:track:6U9VpmP3dEinuezxCJ2Zg9",
+          "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+          "duration_ms": 184927
+        },
+        {
+          "rank": 20,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -283,7 +255,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 23,
+          "rank": 21,
           "name": "Music To Watch Boys To",
           "artists": [
             "Lana Del Rey"
@@ -295,7 +267,7 @@
           "duration_ms": 290625
         },
         {
-          "rank": 24,
+          "rank": 22,
           "name": "Paris, Texas (feat. SYML)",
           "artists": [
             "Lana Del Rey",
@@ -308,7 +280,7 @@
           "duration_ms": 206722
         },
         {
-          "rank": 25,
+          "rank": 23,
           "name": "Brooklyn Baby",
           "artists": [
             "Lana Del Rey"
@@ -320,7 +292,7 @@
           "duration_ms": 351640
         },
         {
-          "rank": 26,
+          "rank": 24,
           "name": "Snow On The Beach (feat. More Lana Del Rey)",
           "artists": [
             "Taylor Swift",
@@ -333,19 +305,7 @@
           "duration_ms": 229942
         },
         {
-          "rank": 27,
-          "name": "Headlock - 20th Anniversary Remaster",
-          "artists": [
-            "Imogen Heap"
-          ],
-          "album": "Speak for Yourself (20th Anniversary Remaster)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c8cb2bce57487ea8e70b0727",
-          "uri": "spotify:track:6vN1m5odSN3tIFmcR6Y73v",
-          "url": "https://open.spotify.com/track/6vN1m5odSN3tIFmcR6Y73v",
-          "duration_ms": 215773
-        },
-        {
-          "rank": 28,
+          "rank": 25,
           "name": "Nola 09",
           "artists": [
             "POODEE"
@@ -357,19 +317,7 @@
           "duration_ms": 161687
         },
         {
-          "rank": 29,
-          "name": "Running Up That Hill (A Deal With God)",
-          "artists": [
-            "Kate Bush"
-          ],
-          "album": "Hounds Of Love",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ad08f4b38efbff0c0da0f252",
-          "uri": "spotify:track:1PtQJZVZIdWIYdARpZRDFO",
-          "url": "https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO",
-          "duration_ms": 298933
-        },
-        {
-          "rank": 30,
+          "rank": 26,
           "name": "Crazy For You",
           "artists": [
             "Lana Del Rey"
@@ -381,7 +329,7 @@
           "duration_ms": 223683
         },
         {
-          "rank": 31,
+          "rank": 27,
           "name": "СВЕТЛАНА!",
           "artists": [
             "NEXTIME"
@@ -393,7 +341,7 @@
           "duration_ms": 96000
         },
         {
-          "rank": 32,
+          "rank": 28,
           "name": "Bring Me To Life",
           "artists": [
             "Evanescence"
@@ -405,7 +353,7 @@
           "duration_ms": 235893
         },
         {
-          "rank": 33,
+          "rank": 29,
           "name": "SMOKE IT OFF! SLOWED",
           "artists": [
             "Lumi Athena",
@@ -418,7 +366,19 @@
           "duration_ms": 133173
         },
         {
-          "rank": 34,
+          "rank": 30,
+          "name": "Love",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
+          "url": "https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG",
+          "duration_ms": 272742
+        },
+        {
+          "rank": 31,
           "name": "Golden Brown - Female Version",
           "artists": [
             "rudo made it",
@@ -431,7 +391,7 @@
           "duration_ms": 165096
         },
         {
-          "rank": 35,
+          "rank": 32,
           "name": "Criminal",
           "artists": [
             "Britney Spears"
@@ -443,19 +403,115 @@
           "duration_ms": 225080
         },
         {
-          "rank": 36,
-          "name": "ILLUMINATI",
+          "rank": 33,
+          "name": "13 Beaches",
           "artists": [
-            "Rich Amiri"
+            "Lana Del Rey"
           ],
-          "album": "Ghetto Fabulous",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
-          "uri": "spotify:track:6hG8ZNYYSC1PDO0Dcoe9xQ",
-          "url": "https://open.spotify.com/track/6hG8ZNYYSC1PDO0Dcoe9xQ",
-          "duration_ms": 120370
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:3ZKRAzNAsiJrBGUM2BX9av",
+          "url": "https://open.spotify.com/track/3ZKRAzNAsiJrBGUM2BX9av",
+          "duration_ms": 295569
+        },
+        {
+          "rank": 34,
+          "name": "Here I Am",
+          "artists": [
+            "The Hellp"
+          ],
+          "album": "Riviera",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee06e177537d2e49fa2902eb",
+          "uri": "spotify:track:5BOc5jsPrA7qvjjSTSJ74f",
+          "url": "https://open.spotify.com/track/5BOc5jsPrA7qvjjSTSJ74f",
+          "duration_ms": 226426
+        },
+        {
+          "rank": 35,
+          "name": "1979",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
+          "uri": "spotify:track:0jiEKj0fXevcv46JXUdcKh",
+          "url": "https://open.spotify.com/track/0jiEKj0fXevcv46JXUdcKh",
+          "duration_ms": 266197
+        },
+        {
+          "rank": 36,
+          "name": "The Other Woman",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:1KuVEZR4xuQVNr1KkanAV4",
+          "url": "https://open.spotify.com/track/1KuVEZR4xuQVNr1KkanAV4",
+          "duration_ms": 181960
         },
         {
           "rank": 37,
+          "name": "Running Up That Hill (A Deal With God)",
+          "artists": [
+            "Kate Bush"
+          ],
+          "album": "Hounds Of Love",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad08f4b38efbff0c0da0f252",
+          "uri": "spotify:track:1PtQJZVZIdWIYdARpZRDFO",
+          "url": "https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO",
+          "duration_ms": 298933
+        },
+        {
+          "rank": 38,
+          "name": "Ultraviolence",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:1y3r6RXiJZNBV1EI0NggpS",
+          "url": "https://open.spotify.com/track/1y3r6RXiJZNBV1EI0NggpS",
+          "duration_ms": 251480
+        },
+        {
+          "rank": 39,
+          "name": "Freak",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Honeymoon",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+          "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
+          "url": "https://open.spotify.com/track/3sYDVtqO35oRSOIMx7dOqR",
+          "duration_ms": 295093
+        },
+        {
+          "rank": 40,
+          "name": "Diet Mountain Dew",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b850da1e1301dba85b08681",
+          "uri": "spotify:track:48SdtsEKujibZPrd6UMfAr",
+          "url": "https://open.spotify.com/track/48SdtsEKujibZPrd6UMfAr",
+          "duration_ms": 222920
+        },
+        {
+          "rank": 41,
+          "name": "White Feather Hawk Tail Deer Hunter",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "White Feather Hawk Tail Deer Hunter",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735137f42d1cbb2a831d56ff3f",
+          "uri": "spotify:track:7IM4xK4W4n06UAV48ZXMup",
+          "url": "https://open.spotify.com/track/7IM4xK4W4n06UAV48ZXMup",
+          "duration_ms": 234049
+        },
+        {
+          "rank": 42,
           "name": "party addict",
           "artists": [
             "kets4eki",
@@ -469,128 +525,7 @@
           "duration_ms": 125861
         },
         {
-          "rank": 38,
-          "name": "Ain't In LA - Slowed",
-          "artists": [
-            "Elliot Sutton"
-          ],
-          "album": "Ain't In LA",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e0bc10762de3af4831edb54c",
-          "uri": "spotify:track:2tYgfv8vXksOAMnXHKh3k9",
-          "url": "https://open.spotify.com/track/2tYgfv8vXksOAMnXHKh3k9",
-          "duration_ms": 73859
-        },
-        {
-          "rank": 39,
-          "name": "13 Beaches",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Lust For Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-          "uri": "spotify:track:3ZKRAzNAsiJrBGUM2BX9av",
-          "url": "https://open.spotify.com/track/3ZKRAzNAsiJrBGUM2BX9av",
-          "duration_ms": 295569
-        },
-        {
-          "rank": 40,
-          "name": "Here I Am",
-          "artists": [
-            "The Hellp"
-          ],
-          "album": "Riviera",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ee06e177537d2e49fa2902eb",
-          "uri": "spotify:track:5BOc5jsPrA7qvjjSTSJ74f",
-          "url": "https://open.spotify.com/track/5BOc5jsPrA7qvjjSTSJ74f",
-          "duration_ms": 226426
-        },
-        {
-          "rank": 41,
-          "name": "Confidence",
-          "artists": [
-            "Kim"
-          ],
-          "album": "Premiers pas",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
-          "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK",
-          "url": "https://open.spotify.com/track/6ra0162M1vgBI3Ams3r2SK",
-          "duration_ms": 224360
-        },
-        {
-          "rank": 42,
-          "name": "Stereo Love (Radio Edit)",
-          "artists": [
-            "Edward Maya",
-            "Vika Jigulina"
-          ],
-          "album": "Stereo Love",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b12c3bbec1fa848e0affdde9",
-          "uri": "spotify:track:6sKxXqDGkKROr3Z3Na32nv",
-          "url": "https://open.spotify.com/track/6sKxXqDGkKROr3Z3Na32nv",
-          "duration_ms": 184015
-        },
-        {
           "rank": 43,
-          "name": "1979",
-          "artists": [
-            "The Smashing Pumpkins"
-          ],
-          "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
-          "uri": "spotify:track:0jiEKj0fXevcv46JXUdcKh",
-          "url": "https://open.spotify.com/track/0jiEKj0fXevcv46JXUdcKh",
-          "duration_ms": 266197
-        },
-        {
-          "rank": 44,
-          "name": "The Other Woman",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Ultraviolence (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
-          "uri": "spotify:track:1KuVEZR4xuQVNr1KkanAV4",
-          "url": "https://open.spotify.com/track/1KuVEZR4xuQVNr1KkanAV4",
-          "duration_ms": 181960
-        },
-        {
-          "rank": 45,
-          "name": "Freak",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Honeymoon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
-          "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
-          "url": "https://open.spotify.com/track/3sYDVtqO35oRSOIMx7dOqR",
-          "duration_ms": 295093
-        },
-        {
-          "rank": 46,
-          "name": "Diet Mountain Dew",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736b850da1e1301dba85b08681",
-          "uri": "spotify:track:48SdtsEKujibZPrd6UMfAr",
-          "url": "https://open.spotify.com/track/48SdtsEKujibZPrd6UMfAr",
-          "duration_ms": 222920
-        },
-        {
-          "rank": 47,
-          "name": "Poker Face",
-          "artists": [
-            "Lady Gaga"
-          ],
-          "album": "The Fame",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2",
-          "uri": "spotify:track:1QV6tiMFM6fSOKOGLMHYYg",
-          "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
-          "duration_ms": 237200
-        },
-        {
-          "rank": 48,
           "name": "Norman fucking Rockwell",
           "artists": [
             "Lana Del Rey"
@@ -602,19 +537,7 @@
           "duration_ms": 248934
         },
         {
-          "rank": 49,
-          "name": "The Color Violet",
-          "artists": [
-            "Tory Lanez"
-          ],
-          "album": "Alone At Prom",
-          "image": "https://i.scdn.co/image/ab67616d0000b2730c5f23cbf0b1ab7e37d0dc67",
-          "uri": "spotify:track:3azJifCSqg9fRij2yKIbWz",
-          "url": "https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz",
-          "duration_ms": 226466
-        },
-        {
-          "rank": 50,
+          "rank": 44,
           "name": "The Blackest Day",
           "artists": [
             "Lana Del Rey"
@@ -624,6 +547,78 @@
           "uri": "spotify:track:45pI8224KKX9Gx5fiyvEAh",
           "url": "https://open.spotify.com/track/45pI8224KKX9Gx5fiyvEAh",
           "duration_ms": 365760
+        },
+        {
+          "rank": 45,
+          "name": "How to disappear",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
+          "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
+          "duration_ms": 228071
+        },
+        {
+          "rank": 46,
+          "name": "West Coast",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:5Y6nVaayzitvsD5F7nr3DV",
+          "url": "https://open.spotify.com/track/5Y6nVaayzitvsD5F7nr3DV",
+          "duration_ms": 256760
+        },
+        {
+          "rank": 47,
+          "name": "Say Yes To Heaven",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Say Yes To Heaven",
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa27708d07f49c82ff0d0dae",
+          "uri": "spotify:track:6GGtHZgBycCgGBUhZo81xe",
+          "url": "https://open.spotify.com/track/6GGtHZgBycCgGBUhZo81xe",
+          "duration_ms": 209156
+        },
+        {
+          "rank": 48,
+          "name": "ILLUMINATI",
+          "artists": [
+            "Rich Amiri"
+          ],
+          "album": "Ghetto Fabulous",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+          "uri": "spotify:track:6hG8ZNYYSC1PDO0Dcoe9xQ",
+          "url": "https://open.spotify.com/track/6hG8ZNYYSC1PDO0Dcoe9xQ",
+          "duration_ms": 120370
+        },
+        {
+          "rank": 49,
+          "name": "Poker Face",
+          "artists": [
+            "Lady Gaga"
+          ],
+          "album": "The Fame",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2",
+          "uri": "spotify:track:1QV6tiMFM6fSOKOGLMHYYg",
+          "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
+          "duration_ms": 237200
+        },
+        {
+          "rank": 50,
+          "name": "Happiness is a butterfly",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:3lG6OtGDsYAOALxEmubQQm",
+          "url": "https://open.spotify.com/track/3lG6OtGDsYAOALxEmubQQm",
+          "duration_ms": 272485
         }
       ],
       "artists": [
@@ -661,14 +656,6 @@
         },
         {
           "rank": 5,
-          "name": "Vishal-Shekhar",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
-          "genres": [],
-          "uri": "spotify:artist:6Mv8GjQa7LKUGCAqa9qqdb",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        },
-        {
-          "rank": 6,
           "name": "Tamino",
           "image": "https://i.scdn.co/image/ab6761610000e5eb5613c60cc2b3fb662f61f3ef",
           "genres": [],
@@ -676,7 +663,7 @@
           "url": "https://open.spotify.com/artist/3IWdvItNhmdo282Wwp0CwH"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "ian",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
           "genres": [],
@@ -684,15 +671,7 @@
           "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
         },
         {
-          "rank": 8,
-          "name": "Jay Sean",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
-          "genres": [],
-          "uri": "spotify:artist:4pADjHPWyrlAF0FA7joK2H",
-          "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
-        },
-        {
-          "rank": 9,
+          "rank": 7,
           "name": "Yeat",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
           "genres": [],
@@ -700,7 +679,15 @@
           "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
         },
         {
-          "rank": 10,
+          "rank": 8,
+          "name": "Vishal-Shekhar",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
+          "genres": [],
+          "uri": "spotify:artist:6Mv8GjQa7LKUGCAqa9qqdb",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        },
+        {
+          "rank": 9,
           "name": "EsDeeKid",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
           "genres": [],
@@ -708,39 +695,15 @@
           "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
         },
         {
+          "rank": 10,
+          "name": "Mckyyy",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
+          "genres": [],
+          "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
+          "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
+        },
+        {
           "rank": 11,
-          "name": "Pritam",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
-          "genres": [],
-          "uri": "spotify:artist:1wRPtKGflJrBx9BmLsSwlU",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
-        },
-        {
-          "rank": 12,
-          "name": "Future",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
-          "genres": [],
-          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
-          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
-        },
-        {
-          "rank": 13,
-          "name": "Neha Kakkar",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb2c3c6dc56635014fa90b32a6",
-          "genres": [],
-          "uri": "spotify:artist:5f4QpKfy7ptCHwTqspnSJI",
-          "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI"
-        },
-        {
-          "rank": 14,
-          "name": "Playboi Carti",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
-          "genres": [],
-          "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
-          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
-        },
-        {
-          "rank": 15,
           "name": "Lumi Athena",
           "image": "https://i.scdn.co/image/ab6761610000e5eb783e6eb75bb37e913ee62bae",
           "genres": [],
@@ -748,7 +711,7 @@
           "url": "https://open.spotify.com/artist/1TTHC3GlNDaE5eVoC3BVxm"
         },
         {
-          "rank": 16,
+          "rank": 12,
           "name": "Cigarettes After Sex",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2e08fd554de35c3ef1db7fd9",
           "genres": [],
@@ -756,7 +719,7 @@
           "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
         },
         {
-          "rank": 17,
+          "rank": 13,
           "name": "Ayesha Erotica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb504d26793b7f34f99506c3db",
           "genres": [],
@@ -764,15 +727,7 @@
           "url": "https://open.spotify.com/artist/7M5pDtJpCdnftEQZtczYco"
         },
         {
-          "rank": 18,
-          "name": "Arijit Singh",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebadfb0b2df04b77e43b5f7375",
-          "genres": [],
-          "uri": "spotify:artist:4YRxDV8wJFPHPTeXepOstw",
-          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
-        },
-        {
-          "rank": 19,
+          "rank": 14,
           "name": "Rihanna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
           "genres": [],
@@ -780,7 +735,7 @@
           "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
         },
         {
-          "rank": 20,
+          "rank": 15,
           "name": "Katy Perry",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
           "genres": [],
@@ -788,7 +743,7 @@
           "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
         },
         {
-          "rank": 21,
+          "rank": 16,
           "name": "Stan Getz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
           "genres": [],
@@ -796,7 +751,7 @@
           "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
         },
         {
-          "rank": 22,
+          "rank": 17,
           "name": "Alximo",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2d48ad98a97663184c1e72a5",
           "genres": [],
@@ -804,7 +759,7 @@
           "url": "https://open.spotify.com/artist/0YRuhTBk1GXQQSlHQjI3Yp"
         },
         {
-          "rank": 23,
+          "rank": 18,
           "name": "ridgeclub",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7d732590f6bb3539215f6510",
           "genres": [],
@@ -812,7 +767,15 @@
           "url": "https://open.spotify.com/artist/4MT74NV1GnOKWtwpEVRRu1"
         },
         {
-          "rank": 24,
+          "rank": 19,
+          "name": "Jay Sean",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
+          "genres": [],
+          "uri": "spotify:artist:4pADjHPWyrlAF0FA7joK2H",
+          "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
+        },
+        {
+          "rank": 20,
           "name": "rudo made it",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6422efc0c74f161a9224ac56",
           "genres": [],
@@ -820,7 +783,7 @@
           "url": "https://open.spotify.com/artist/4s1daaBZCLDMnUnotScT4o"
         },
         {
-          "rank": 25,
+          "rank": 21,
           "name": "slō",
           "image": "https://i.scdn.co/image/ab6761610000e5eb9086805937b778506f1cf2c6",
           "genres": [],
@@ -828,7 +791,7 @@
           "url": "https://open.spotify.com/artist/5ENhy70PiA8QzfghaFQ7Ey"
         },
         {
-          "rank": 26,
+          "rank": 22,
           "name": "NBSPLV",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd8556811e8509d9acbf42140",
           "genres": [],
@@ -836,7 +799,15 @@
           "url": "https://open.spotify.com/artist/61TQfpvTjHYQjPrvtJPwVa"
         },
         {
-          "rank": 27,
+          "rank": 23,
+          "name": "Snow Strippers",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb2949c67f381d533010389d6a",
+          "genres": [],
+          "uri": "spotify:artist:6TsAG8Ve1icEC8ydeHm3C8",
+          "url": "https://open.spotify.com/artist/6TsAG8Ve1icEC8ydeHm3C8"
+        },
+        {
+          "rank": 24,
           "name": "LONOWN",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8430afc9d75e1b6e8caa4b22",
           "genres": [],
@@ -844,7 +815,7 @@
           "url": "https://open.spotify.com/artist/700c9Qz2z6HZKTumeliKAw"
         },
         {
-          "rank": 28,
+          "rank": 25,
           "name": "Britney Spears",
           "image": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
           "genres": [],
@@ -852,7 +823,7 @@
           "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
         },
         {
-          "rank": 29,
+          "rank": 26,
           "name": "Bill Evans Trio",
           "image": "https://i.scdn.co/image/ab6772690000c46c2539dd4ebc808824e4039205",
           "genres": [],
@@ -860,7 +831,7 @@
           "url": "https://open.spotify.com/artist/3VEG6gxFIMfl4Cdog26avS"
         },
         {
-          "rank": 30,
+          "rank": 27,
           "name": "Coleman Hawkins Quartet",
           "image": "https://i.scdn.co/image/ab67616d0000b27380c7abe315b513927e8556f4",
           "genres": [],
@@ -868,7 +839,7 @@
           "url": "https://open.spotify.com/artist/4dW1iedUigtloIFhrGK5uC"
         },
         {
-          "rank": 31,
+          "rank": 28,
           "name": "Vince Guaraldi",
           "image": "https://i.scdn.co/image/ab6772690000c46cd2ae7745c424af9512c008d7",
           "genres": [],
@@ -909,18 +880,6 @@
         },
         {
           "rank": 3,
-          "name": "Save Me",
-          "artists": [
-            "Chief Keef"
-          ],
-          "album": "The Leek (Vol. 1)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
-          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
-          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
-          "duration_ms": 214439
-        },
-        {
-          "rank": 4,
           "name": "Into You - Slowed",
           "artists": [
             "Altare.alt",
@@ -931,6 +890,18 @@
           "uri": "spotify:track:3JPgeddOgzPcIhEL1b3s9R",
           "url": "https://open.spotify.com/track/3JPgeddOgzPcIhEL1b3s9R",
           "duration_ms": 276777
+        },
+        {
+          "rank": 4,
+          "name": "Save Me",
+          "artists": [
+            "Chief Keef"
+          ],
+          "album": "The Leek (Vol. 1)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
+          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
+          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
+          "duration_ms": 214439
         },
         {
           "rank": 5,
@@ -996,18 +967,15 @@
         },
         {
           "rank": 10,
-          "name": "Presidential (with Jenn Carter, Kyle Richh,TaTa)",
+          "name": "Never Stop",
           "artists": [
-            "41",
-            "Jenn Carter",
-            "Kyle Richh",
-            "TaTa"
+            "ian"
           ],
-          "album": "Chill Guy / Presidential",
-          "image": "https://i.scdn.co/image/ab67616d0000b27358fd2c31d3f28d82ece96fac",
-          "uri": "spotify:track:5RhLGbNLr8oGGbLuxJkjf5",
-          "url": "https://open.spotify.com/track/5RhLGbNLr8oGGbLuxJkjf5",
-          "duration_ms": 152000
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
+          "duration_ms": 127872
         },
         {
           "rank": 11,
@@ -1023,18 +991,6 @@
         },
         {
           "rank": 12,
-          "name": "Never Stop",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
-          "duration_ms": 127872
-        },
-        {
-          "rank": 13,
           "name": "1979",
           "artists": [
             "The Smashing Pumpkins"
@@ -1046,7 +1002,7 @@
           "duration_ms": 266197
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Hijo De La Luna X Golden Brown X Love Story",
           "artists": [
             "Sirchox"
@@ -1058,7 +1014,7 @@
           "duration_ms": 144753
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Tell Me",
           "artists": [
             "Bobby V."
@@ -1070,7 +1026,7 @@
           "duration_ms": 260066
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Brooklynbloodpop! x Vacation bible school",
           "artists": [
             "Stady"
@@ -1082,7 +1038,7 @@
           "duration_ms": 193326
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Poker Face - Slowed + Reverb",
           "artists": [
             "skyemane"
@@ -1092,6 +1048,21 @@
           "uri": "spotify:track:6A0GIIT2sbgWyfY9cfzUJ8",
           "url": "https://open.spotify.com/track/6A0GIIT2sbgWyfY9cfzUJ8",
           "duration_ms": 281091
+        },
+        {
+          "rank": 17,
+          "name": "Presidential (with Jenn Carter, Kyle Richh,TaTa)",
+          "artists": [
+            "41",
+            "Jenn Carter",
+            "Kyle Richh",
+            "TaTa"
+          ],
+          "album": "Chill Guy / Presidential",
+          "image": "https://i.scdn.co/image/ab67616d0000b27358fd2c31d3f28d82ece96fac",
+          "uri": "spotify:track:5RhLGbNLr8oGGbLuxJkjf5",
+          "url": "https://open.spotify.com/track/5RhLGbNLr8oGGbLuxJkjf5",
+          "duration_ms": 152000
         },
         {
           "rank": 18,
@@ -1267,6 +1238,18 @@
         },
         {
           "rank": 32,
+          "name": "Around the World (La La La La La)",
+          "artists": [
+            "A Touch Of Class"
+          ],
+          "album": "Planet Pop",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c6d30521f524b4a1e50fecdc",
+          "uri": "spotify:track:6inVHhmG2qEhwFR2eiWXjH",
+          "url": "https://open.spotify.com/track/6inVHhmG2qEhwFR2eiWXjH",
+          "duration_ms": 215506
+        },
+        {
+          "rank": 33,
           "name": "Bring Me To Life",
           "artists": [
             "Evanescence"
@@ -1278,7 +1261,7 @@
           "duration_ms": 235893
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Running Up That Hill (A Deal With God)",
           "artists": [
             "Kate Bush"
@@ -1290,7 +1273,7 @@
           "duration_ms": 298933
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "around the world (la la la la la) - slowed + reverb",
           "artists": [
             "slō",
@@ -1304,44 +1287,7 @@
           "duration_ms": 252801
         },
         {
-          "rank": 35,
-          "name": "Around the World (La La La La La)",
-          "artists": [
-            "A Touch Of Class",
-            "Pete Konemann"
-          ],
-          "album": "Planet Pop",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c6d30521f524b4a1e50fecdc",
-          "uri": "spotify:track:6inVHhmG2qEhwFR2eiWXjH",
-          "url": "https://open.spotify.com/track/6inVHhmG2qEhwFR2eiWXjH",
-          "duration_ms": 215506
-        },
-        {
           "rank": 36,
-          "name": "Took Her To The O",
-          "artists": [
-            "King Von"
-          ],
-          "album": "Levon James",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738649220140846c7edf7f1978",
-          "uri": "spotify:track:7fEoXCZTZFosUFvFQg1BmW",
-          "url": "https://open.spotify.com/track/7fEoXCZTZFosUFvFQg1BmW",
-          "duration_ms": 196179
-        },
-        {
-          "rank": 37,
-          "name": "NOBLE",
-          "artists": [
-            "F3miii"
-          ],
-          "album": "NOBLE (Slowed Down)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733e2c1f8bb3f146186e2a1dc5",
-          "uri": "spotify:track:4Jsus7N4d8hFB2G9gcRdBv",
-          "url": "https://open.spotify.com/track/4Jsus7N4d8hFB2G9gcRdBv",
-          "duration_ms": 185806
-        },
-        {
-          "rank": 38,
           "name": "Pennies - Remastered 2012",
           "artists": [
             "The Smashing Pumpkins"
@@ -1353,7 +1299,7 @@
           "duration_ms": 150080
         },
         {
-          "rank": 39,
+          "rank": 37,
           "name": "hate that i made you love me",
           "artists": [
             "Ariana Grande"
@@ -1365,7 +1311,7 @@
           "duration_ms": 197949
         },
         {
-          "rank": 40,
+          "rank": 38,
           "name": "Whatcha Say",
           "artists": [
             "Jason Derulo"
@@ -1377,7 +1323,7 @@
           "duration_ms": 221253
         },
         {
-          "rank": 41,
+          "rank": 39,
           "name": "Golden Brown - Female Version",
           "artists": [
             "rudo made it",
@@ -1390,7 +1336,7 @@
           "duration_ms": 165096
         },
         {
-          "rank": 42,
+          "rank": 40,
           "name": "Confidence",
           "artists": [
             "Kim"
@@ -1402,7 +1348,7 @@
           "duration_ms": 224360
         },
         {
-          "rank": 43,
+          "rank": 41,
           "name": "Legendary Lovers x Save me",
           "artists": [
             "aurelia",
@@ -1416,7 +1362,7 @@
           "duration_ms": 218307
         },
         {
-          "rank": 44,
+          "rank": 42,
           "name": "Eyes Without A Face",
           "artists": [
             "Billy Idol"
@@ -1428,7 +1374,7 @@
           "duration_ms": 299240
         },
         {
-          "rank": 45,
+          "rank": 43,
           "name": "Monster",
           "artists": [
             "Lady Gaga"
@@ -1440,7 +1386,7 @@
           "duration_ms": 249280
         },
         {
-          "rank": 46,
+          "rank": 44,
           "name": "Slow Down - 12\" Version",
           "artists": [
             "Bobby V."
@@ -1452,19 +1398,7 @@
           "duration_ms": 258665
         },
         {
-          "rank": 47,
-          "name": "Les",
-          "artists": [
-            "Childish Gambino"
-          ],
-          "album": "Camp",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736182cfe2e2a090d125c81dc0",
-          "uri": "spotify:track:7ghKr0pCYyPPyp7t1FH8k4",
-          "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
-          "duration_ms": 317293
-        },
-        {
-          "rank": 48,
+          "rank": 45,
           "name": "Golden Brown x Love Story - Super Slowed",
           "artists": [
             "rudo made it",
@@ -1477,7 +1411,7 @@
           "duration_ms": 189048
         },
         {
-          "rank": 49,
+          "rank": 46,
           "name": "Zombie",
           "artists": [
             "YUNGBLUD",
@@ -1490,7 +1424,7 @@
           "duration_ms": 239582
         },
         {
-          "rank": 50,
+          "rank": 47,
           "name": "Would That I",
           "artists": [
             "Hozier"
@@ -1500,6 +1434,44 @@
           "uri": "spotify:track:37zuIvk4KBkAxxLJsxJaHq",
           "url": "https://open.spotify.com/track/37zuIvk4KBkAxxLJsxJaHq",
           "duration_ms": 268293
+        },
+        {
+          "rank": 48,
+          "name": "A Room Up In The Sky (feat. The Marías)",
+          "artists": [
+            "Eyedress",
+            "The Marías"
+          ],
+          "album": "A Room Up In The Sky (feat. The Marías)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273097ec7ac0bbb62ecf7ed3586",
+          "uri": "spotify:track:2b6tGpbflP62TnzKx9TSDu",
+          "url": "https://open.spotify.com/track/2b6tGpbflP62TnzKx9TSDu",
+          "duration_ms": 165525
+        },
+        {
+          "rank": 49,
+          "name": "NOBLE",
+          "artists": [
+            "F3miii"
+          ],
+          "album": "NOBLE (Slowed Down)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733e2c1f8bb3f146186e2a1dc5",
+          "uri": "spotify:track:4Jsus7N4d8hFB2G9gcRdBv",
+          "url": "https://open.spotify.com/track/4Jsus7N4d8hFB2G9gcRdBv",
+          "duration_ms": 185806
+        },
+        {
+          "rank": 50,
+          "name": "Flashing Lights",
+          "artists": [
+            "Kanye West",
+            "Dwele"
+          ],
+          "album": "Graduation",
+          "image": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+          "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO",
+          "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+          "duration_ms": 237506
         }
       ],
       "artists": [
@@ -1529,19 +1501,19 @@
         },
         {
           "rank": 4,
-          "name": "ian",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
-          "genres": [],
-          "uri": "spotify:artist:23hzc59PkIUau13dqXx5Ef",
-          "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
-        },
-        {
-          "rank": 5,
           "name": "Yeat",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
           "genres": [],
           "uri": "spotify:artist:3qiHUAX7zY4Qnjx8TNUzVx",
           "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
+        },
+        {
+          "rank": 5,
+          "name": "ian",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
+          "genres": [],
+          "uri": "spotify:artist:23hzc59PkIUau13dqXx5Ef",
+          "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
         },
         {
           "rank": 6,
@@ -1553,14 +1525,6 @@
         },
         {
           "rank": 7,
-          "name": "Playboi Carti",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
-          "genres": [],
-          "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
-          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
-        },
-        {
-          "rank": 8,
           "name": "EsDeeKid",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
           "genres": [],
@@ -1568,15 +1532,15 @@
           "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
         },
         {
-          "rank": 9,
-          "name": "Rich Amiri",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
+          "rank": 8,
+          "name": "Playboi Carti",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
           "genres": [],
-          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
-          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
+          "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
+          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Vishal-Shekhar",
           "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
           "genres": [],
@@ -1584,15 +1548,7 @@
           "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
         },
         {
-          "rank": 11,
-          "name": "Future",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
-          "genres": [],
-          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
-          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
-        },
-        {
-          "rank": 12,
+          "rank": 10,
           "name": "Kings of Leon",
           "image": "https://i.scdn.co/image/ab6761610000e5eb4e0be890b66350e999ffb4a1",
           "genres": [],
@@ -1600,15 +1556,15 @@
           "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
         },
         {
-          "rank": 13,
-          "name": "A$AP Rocky",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
+          "rank": 11,
+          "name": "Rich Amiri",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
           "genres": [],
-          "uri": "spotify:artist:13ubrt8QOOCPljQ2FL1Kca",
-          "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
+          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
+          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "name": "TV Girl",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd80695211689a9c8c3fee3b0",
           "genres": [],
@@ -1616,7 +1572,15 @@
           "url": "https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W"
         },
         {
-          "rank": 15,
+          "rank": 13,
+          "name": "Future",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
+          "genres": [],
+          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
+          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+        },
+        {
+          "rank": 14,
           "name": "beabadoobee",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8724b689605796e605b6b439",
           "genres": [],
@@ -1624,15 +1588,15 @@
           "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
         },
         {
-          "rank": 16,
-          "name": "Laufey",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc751deb23ed62e7cadfb669a",
+          "rank": 15,
+          "name": "A$AP Rocky",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
           "genres": [],
-          "uri": "spotify:artist:7gW0r5CkdEUMm42w9XpyZO",
-          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+          "uri": "spotify:artist:13ubrt8QOOCPljQ2FL1Kca",
+          "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Mac DeMarco",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
           "genres": [],
@@ -1640,7 +1604,7 @@
           "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Rihanna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
           "genres": [],
@@ -1648,7 +1612,7 @@
           "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Katy Perry",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
           "genres": [],
@@ -1656,7 +1620,7 @@
           "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "fvvk",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8d8af4b5236374dd8af243a8",
           "genres": [],
@@ -1664,31 +1628,15 @@
           "url": "https://open.spotify.com/artist/3kbZXFeYDljD7SPK8b8hLs"
         },
         {
+          "rank": 20,
+          "name": "Laufey",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc751deb23ed62e7cadfb669a",
+          "genres": [],
+          "uri": "spotify:artist:7gW0r5CkdEUMm42w9XpyZO",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        },
+        {
           "rank": 21,
-          "name": "Childish Gambino",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
-          "genres": [],
-          "uri": "spotify:artist:73sIBHcqh3Z3NyqHKZ7FOL",
-          "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
-        },
-        {
-          "rank": 22,
-          "name": "Lil Uzi Vert",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
-          "genres": [],
-          "uri": "spotify:artist:4O15NlyKLIASxsJ0PrXPfz",
-          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        },
-        {
-          "rank": 23,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-          "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "rank": 24,
           "name": "Metro Boomin",
           "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
           "genres": [],
@@ -1696,15 +1644,23 @@
           "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
         },
         {
-          "rank": 25,
-          "name": "Chief Keef",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebe816aaf5f96c04fdfa8fadc7",
+          "rank": 22,
+          "name": "Childish Gambino",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
           "genres": [],
-          "uri": "spotify:artist:15iVAtD3s3FsQR4w1v6M0P",
-          "url": "https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P"
+          "uri": "spotify:artist:73sIBHcqh3Z3NyqHKZ7FOL",
+          "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
         },
         {
-          "rank": 26,
+          "rank": 23,
+          "name": "Lil Uzi Vert",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
+          "genres": [],
+          "uri": "spotify:artist:4O15NlyKLIASxsJ0PrXPfz",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
+        },
+        {
+          "rank": 24,
           "name": "Saint Avangeline",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7b6bba0b33fb131c21fc521d",
           "genres": [],
@@ -1712,7 +1668,7 @@
           "url": "https://open.spotify.com/artist/0j49VqyyFRbclqg8Jv3Sdq"
         },
         {
-          "rank": 27,
+          "rank": 25,
           "name": "KETTAMA",
           "image": "https://i.scdn.co/image/ab6761610000e5eb65eb52c5da399f337626be07",
           "genres": [],
@@ -1720,31 +1676,7 @@
           "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
         },
         {
-          "rank": 28,
-          "name": "LUCKI",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebf7fd0489c7de07aa1e98ba06",
-          "genres": [],
-          "uri": "spotify:artist:5tQMB0cuNXdCtzovGt55uD",
-          "url": "https://open.spotify.com/artist/5tQMB0cuNXdCtzovGt55uD"
-        },
-        {
-          "rank": 29,
-          "name": "Travis Scott",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
-          "genres": [],
-          "uri": "spotify:artist:0Y5tJX1MQlPlqiwlOH1tJY",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-        },
-        {
-          "rank": 30,
-          "name": "Gunna",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
-          "genres": [],
-          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
-          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
-        },
-        {
-          "rank": 31,
+          "rank": 26,
           "name": "Flo Milli",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc291677459567a67702e27c9",
           "genres": [],
@@ -1752,15 +1684,7 @@
           "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
         },
         {
-          "rank": 32,
-          "name": "The Weeknd",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
-          "genres": [],
-          "uri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        },
-        {
-          "rank": 33,
+          "rank": 27,
           "name": "Pritam",
           "image": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
           "genres": [],
@@ -1768,15 +1692,23 @@
           "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
         },
         {
-          "rank": 34,
-          "name": "Lil Baby",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb345f9be864ad543c7597936e",
+          "rank": 28,
+          "name": "The Weeknd",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
           "genres": [],
-          "uri": "spotify:artist:5f7VJjfbwm532GiveGC0ZK",
-          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+          "uri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
         },
         {
-          "rank": 35,
+          "rank": 29,
+          "name": "LUCKI",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebf7fd0489c7de07aa1e98ba06",
+          "genres": [],
+          "uri": "spotify:artist:5tQMB0cuNXdCtzovGt55uD",
+          "url": "https://open.spotify.com/artist/5tQMB0cuNXdCtzovGt55uD"
+        },
+        {
+          "rank": 30,
           "name": "Britney Spears",
           "image": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
           "genres": [],
@@ -1784,15 +1716,23 @@
           "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
         },
         {
-          "rank": 36,
-          "name": "Ken Carson",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+          "rank": 31,
+          "name": "Travis Scott",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
           "genres": [],
-          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
-          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+          "uri": "spotify:artist:0Y5tJX1MQlPlqiwlOH1tJY",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
         },
         {
-          "rank": 37,
+          "rank": 32,
+          "name": "Gunna",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
+          "genres": [],
+          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
+          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+        },
+        {
+          "rank": 33,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
@@ -1800,7 +1740,7 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         },
         {
-          "rank": 38,
+          "rank": 34,
           "name": "Jay Sean",
           "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
           "genres": [],
@@ -1808,7 +1748,7 @@
           "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
         },
         {
-          "rank": 39,
+          "rank": 35,
           "name": "Pitbull",
           "image": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
           "genres": [],
@@ -1816,7 +1756,31 @@
           "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
         },
         {
-          "rank": 40,
+          "rank": 36,
+          "name": "Mckyyy",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
+          "genres": [],
+          "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
+          "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
+        },
+        {
+          "rank": 37,
+          "name": "Chief Keef",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebe816aaf5f96c04fdfa8fadc7",
+          "genres": [],
+          "uri": "spotify:artist:15iVAtD3s3FsQR4w1v6M0P",
+          "url": "https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P"
+        },
+        {
+          "rank": 38,
+          "name": "Ken Carson",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+          "genres": [],
+          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
+          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+        },
+        {
+          "rank": 39,
           "name": "Ariana Grande",
           "image": "https://i.scdn.co/image/ab6761610000e5eb68412f2d0177a9ebc265ff58",
           "genres": [],
@@ -1824,12 +1788,20 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         },
         {
-          "rank": 41,
+          "rank": 40,
           "name": "The Marías",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
           "genres": [],
           "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
           "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        },
+        {
+          "rank": 41,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
           "rank": 42,
@@ -1841,19 +1813,19 @@
         },
         {
           "rank": 43,
+          "name": "Lil Baby",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb345f9be864ad543c7597936e",
+          "genres": [],
+          "uri": "spotify:artist:5f7VJjfbwm532GiveGC0ZK",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        },
+        {
+          "rank": 44,
           "name": "Young Nudy",
           "image": "https://i.scdn.co/image/ab6761610000e5eb059cd2a54904a42b22afb0cf",
           "genres": [],
           "uri": "spotify:artist:5yPzzu25VzEk8qrGTLIrE1",
           "url": "https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1"
-        },
-        {
-          "rank": 44,
-          "name": "Mckyyy",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
-          "genres": [],
-          "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
-          "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
         },
         {
           "rank": 45,
@@ -1881,14 +1853,6 @@
         },
         {
           "rank": 48,
-          "name": "Lil Tecca",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb5433d9d8519ad0635d8bd869",
-          "genres": [],
-          "uri": "spotify:artist:4Ga1P7PMIsmqEZqhYZQgDo",
-          "url": "https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo"
-        },
-        {
-          "rank": 49,
           "name": "Arijit Singh",
           "image": "https://i.scdn.co/image/ab6761610000e5ebadfb0b2df04b77e43b5f7375",
           "genres": [],
@@ -1896,12 +1860,20 @@
           "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
         },
         {
-          "rank": 50,
+          "rank": 49,
           "name": "Noah Kahan",
           "image": "https://i.scdn.co/image/ab6761610000e5eb5b141d30d14fb78458dac5ce",
           "genres": [],
           "uri": "spotify:artist:2RQXRUsr4IW1f3mKyKsy4B",
           "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        },
+        {
+          "rank": 50,
+          "name": "Sade",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb92883b0e094a36d2f43ad284",
+          "genres": [],
+          "uri": "spotify:artist:47zz7sob9NUcODy0BTDvKx",
+          "url": "https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx"
         }
       ]
     },
@@ -2274,6 +2246,19 @@
         },
         {
           "rank": 30,
+          "name": "Lust For Life (with The Weeknd)",
+          "artists": [
+            "Lana Del Rey",
+            "The Weeknd"
+          ],
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:0mt02gJ425Xjm7c3jYkOBn",
+          "url": "https://open.spotify.com/track/0mt02gJ425Xjm7c3jYkOBn",
+          "duration_ms": 264066
+        },
+        {
+          "rank": 31,
           "name": "Concertina Ballerina",
           "artists": [
             "Alternative Radio"
@@ -2285,7 +2270,7 @@
           "duration_ms": 175098
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Mist",
           "artists": [
             "EsDeeKid",
@@ -2296,19 +2281,6 @@
           "uri": "spotify:track:2NLOyWzztMiW5FmNhD83K6",
           "url": "https://open.spotify.com/track/2NLOyWzztMiW5FmNhD83K6",
           "duration_ms": 130461
-        },
-        {
-          "rank": 32,
-          "name": "Lust For Life (with The Weeknd)",
-          "artists": [
-            "Lana Del Rey",
-            "The Weeknd"
-          ],
-          "album": "Lust For Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-          "uri": "spotify:track:0mt02gJ425Xjm7c3jYkOBn",
-          "url": "https://open.spotify.com/track/0mt02gJ425Xjm7c3jYkOBn",
-          "duration_ms": 264066
         },
         {
           "rank": 33,
@@ -2858,6 +2830,14 @@
         },
         {
           "rank": 41,
+          "name": "Vishal-Shekhar",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
+          "genres": [],
+          "uri": "spotify:artist:6Mv8GjQa7LKUGCAqa9qqdb",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        },
+        {
+          "rank": 42,
           "name": "Madonna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebed2208b41d49ebd24687985b",
           "genres": [],
@@ -2865,20 +2845,12 @@
           "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW"
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Childish Gambino",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
           "genres": [],
           "uri": "spotify:artist:73sIBHcqh3Z3NyqHKZ7FOL",
           "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
-        },
-        {
-          "rank": 43,
-          "name": "Vishal-Shekhar",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
-          "genres": [],
-          "uri": "spotify:artist:6Mv8GjQa7LKUGCAqa9qqdb",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
         },
         {
           "rank": 44,
