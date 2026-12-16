@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15T15:19:32.114Z",
+  "updated_at": "2026-12-16T08:24:30.008Z",
   "is_playing": false,
   "track": {
-    "name": "Living Legend",
+    "name": "Lovesick",
     "artists": [
-      "Lana Del Rey"
+      "Laufey"
     ],
-    "album": "Blue Banisters",
-    "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
-    "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9"
+    "album": "Bewitched",
+    "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+    "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx"
   },
-  "played_at": "2026-12-15T05:08:55.081Z"
+  "played_at": "2026-12-15T20:13:54.962Z"
 }

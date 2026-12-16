@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:19:32.060Z",
+  "updated_at": "2026-12-16T08:24:29.921Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -1583,6 +1583,305 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
       "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9",
       "duration_ms": 241426
+    },
+    {
+      "played_at": "2026-12-15T05:26:32.704Z",
+      "name": "The Abyss (feat. Lana Del Rey)",
+      "artists": [
+        "The Weeknd",
+        "Lana Del Rey"
+      ],
+      "album": "Hurry Up Tomorrow",
+      "image": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
+      "uri": "spotify:track:5ZDKPFRZC6QlJpf8bCIXTs",
+      "duration_ms": 282873
+    },
+    {
+      "played_at": "2026-12-15T17:00:46.113Z",
+      "name": "Warm Company",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+      "duration_ms": 217483
+    },
+    {
+      "played_at": "2026-12-15T17:04:54.521Z",
+      "name": "Forever Endeavor",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:3NSvB7E1SHyuvB3LfpNgjw",
+      "duration_ms": 248357
+    },
+    {
+      "played_at": "2026-12-15T17:09:47.997Z",
+      "name": "Pretty Thing",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:2933JG3byr35w2O5wgsQFY",
+      "duration_ms": 293466
+    },
+    {
+      "played_at": "2026-12-15T17:14:28.404Z",
+      "name": "Get You Down",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:2gp5EU9uJFE4J5UF42yjX0",
+      "duration_ms": 280455
+    },
+    {
+      "played_at": "2026-12-15T17:15:27.207Z",
+      "name": "Intro",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:5n4YSe2giqdFUMaDUkzoEb",
+      "duration_ms": 58296
+    },
+    {
+      "played_at": "2026-12-15T18:03:43.835Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-15T18:07:50.329Z",
+      "name": "Forget-Me-Not",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:3cm2v6gfWuixcHL2A6wvGl",
+      "duration_ms": 246000
+    },
+    {
+      "played_at": "2026-12-15T18:11:44.320Z",
+      "name": "Too Little, Too Late",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:6zEg4KEgz6RGhCPmDKplYf",
+      "duration_ms": 233600
+    },
+    {
+      "played_at": "2026-12-15T18:15:45.952Z",
+      "name": "Fragile",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:608wYP5XWenLz8cOSYjX7X",
+      "duration_ms": 241080
+    },
+    {
+      "played_at": "2026-12-15T18:18:42.368Z",
+      "name": "James",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:2y1NtQ2ZfIq0zBUP3tOlbX",
+      "duration_ms": 175970
+    },
+    {
+      "played_at": "2026-12-15T18:20:50.758Z",
+      "name": "It Could Happen To You",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:1pyfaPU3aw8JorXRJQf6cs",
+      "duration_ms": 127853
+    },
+    {
+      "played_at": "2026-12-15T18:24:16.063Z",
+      "name": "Second Best",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:4Y9Ge3i5r0vgFAZq653Yx3",
+      "duration_ms": 204813
+    },
+    {
+      "played_at": "2026-12-15T18:27:18.548Z",
+      "name": "Santa Baby",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Very Laufey Holiday",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c2a2c62937062eeb9465e3dc",
+      "uri": "spotify:track:6Al20A1P8UlAAJVaqNhtE6",
+      "duration_ms": 182040
+    },
+    {
+      "played_at": "2026-12-15T18:31:18.499Z",
+      "name": "Madwoman",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:0UqHzMvRQnaOXEPKgFVhxN",
+      "duration_ms": 239333
+    },
+    {
+      "played_at": "2026-12-15T18:34:18.106Z",
+      "name": "Seems Like Old Times",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:3Ci1aN2eXmaPEwdaTe968z",
+      "duration_ms": 179133
+    },
+    {
+      "played_at": "2026-12-15T18:38:16.605Z",
+      "name": "The Risk",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Big Bold Beautiful Journey (Original Motion Picture Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332a0eeb509aebaf04f722eea",
+      "uri": "spotify:track:724VTAYwzZowMcN1jC9HF5",
+      "duration_ms": 238000
+    },
+    {
+      "played_at": "2026-12-15T18:41:06.002Z",
+      "name": "Valentine",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:6cx5CvFhqN19efStehJqoW",
+      "duration_ms": 168906
+    },
+    {
+      "played_at": "2026-12-15T18:44:27.802Z",
+      "name": "Beautiful Stranger",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:38TpUKiHQZyBKiD9LMMy6X",
+      "duration_ms": 201266
+    },
+    {
+      "played_at": "2026-12-15T18:47:58.397Z",
+      "name": "I Wait, I Wait, I Wait",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:4F5ka6lx7RlUWGjzTIby5D",
+      "duration_ms": 209733
+    },
+    {
+      "played_at": "2026-12-15T18:50:49.091Z",
+      "name": "The Longest Goodbye (feat. Laufey)",
+      "artists": [
+        "ROLE MODEL",
+        "Laufey"
+      ],
+      "album": "The Longest Goodbye (feat. Laufey)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730fc67372728290bc38723922",
+      "uri": "spotify:track:4QlcY3H7hRb74XacY3tJJQ",
+      "duration_ms": 170213
+    },
+    {
+      "played_at": "2026-12-15T18:53:49.869Z",
+      "name": "Magnolia",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:0R5vO904RzxDJ30yZaspQD",
+      "duration_ms": 180301
+    },
+    {
+      "played_at": "2026-12-15T18:56:34.639Z",
+      "name": "Best Friend",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a",
+      "duration_ms": 164277
+    },
+    {
+      "played_at": "2026-12-15T18:59:24.728Z",
+      "name": "From The Start",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:43iIQbw5hx986dUEZbr3eN",
+      "duration_ms": 169573
+    },
+    {
+      "played_at": "2026-12-15T19:03:53.086Z",
+      "name": "Goddess",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:2SEeyc2KS9DIjiJPCYtfgJ",
+      "duration_ms": 267866
+    },
+    {
+      "played_at": "2026-12-15T20:07:35.088Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-15T20:13:54.962Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
     }
   ]
 }
