@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:24:29.921Z",
+  "updated_at": "2026-12-16T19:21:36.830Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -1882,6 +1882,41 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
       "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
       "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-15T20:14:29.221Z",
+      "name": "California and Me",
+      "artists": [
+        "Laufey",
+        "Philharmonia Orchestra"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:5VP1yXviUwA0KA0ewit5pe",
+      "duration_ms": 216306
+    },
+    {
+      "played_at": "2026-12-16T17:22:44.538Z",
+      "name": "Each Time",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b1681475a009c67eacbbb256",
+      "uri": "spotify:track:4RAtKHI4695xNgTTMwctBr",
+      "duration_ms": 311426
+    },
+    {
+      "played_at": "2026-12-16T18:29:55.702Z",
+      "name": "Let You Break My Heart Again",
+      "artists": [
+        "Laufey",
+        "Philharmonia Orchestra"
+      ],
+      "album": "Let You Break My Heart Again",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739457bba66a2daf4456855bb7",
+      "uri": "spotify:track:709p9UGPAuyImWf1Z3vjRo",
+      "duration_ms": 269066
     }
   ]
 }

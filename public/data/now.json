@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T08:24:30.008Z",
-  "is_playing": false,
+  "updated_at": "2026-12-16T19:21:37.062Z",
+  "is_playing": true,
   "track": {
-    "name": "Lovesick",
+    "name": "Hot",
     "artists": [
-      "Laufey"
+      "Cigarettes After Sex"
     ],
-    "album": "Bewitched",
-    "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
-    "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx"
+    "album": "X's",
+    "image": "https://i.scdn.co/image/ab67616d0000b273967004d2f641e38309a0b547",
+    "uri": "spotify:track:1DZNsoWduUjm2o04R47rDk"
   },
-  "played_at": "2026-12-15T20:13:54.962Z"
+  "played_at": "2026-12-16T19:21:37.062Z"
 }
