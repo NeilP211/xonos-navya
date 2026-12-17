@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:46:23.096Z",
+  "updated_at": "2026-12-17T21:53:19.116Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -2535,6 +2535,94 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273ca38ca9b73648e98c32a5c4a",
       "uri": "spotify:track:3runnm7eT71GCu8AwyeMtB",
       "duration_ms": 239413
+    },
+    {
+      "played_at": "2026-12-17T19:40:43.468Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-17T20:06:02.526Z",
+      "name": "Crazy For You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+      "duration_ms": 223683
+    },
+    {
+      "played_at": "2026-12-17T20:10:34.478Z",
+      "name": "Old Money",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Ultraviolence (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+      "uri": "spotify:track:6IfPyMb0Sxptpx6jBUATOS",
+      "duration_ms": 271480
+    },
+    {
+      "played_at": "2026-12-17T20:16:39.425Z",
+      "name": "Stop Waiting",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "album": "Bubblegum",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f00e7eae8e4ed688e17fc118",
+      "uri": "spotify:track:5ZP8LfM7TezqoxF9yp6VzX",
+      "duration_ms": 362973
+    },
+    {
+      "played_at": "2026-12-17T20:19:30.638Z",
+      "name": "The End Of The World - From “Avengers: Doomsday”",
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "album": "The End Of The World (From “Avengers: Doomsday”)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+      "uri": "spotify:track:5TD9DWILo3k2FG7GmxyXML",
+      "duration_ms": 170718
+    },
+    {
+      "played_at": "2026-12-17T20:22:53.369Z",
+      "name": "My Moon My Man",
+      "artists": [
+        "FINNEAS"
+      ],
+      "album": "My Moon My Man",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735b7f3cea5dece8e6f1fc74bf",
+      "uri": "spotify:track:3VYSKGBdjbGC4owpHULCPe",
+      "duration_ms": 202217
+    },
+    {
+      "played_at": "2026-12-17T20:34:02.649Z",
+      "name": "Love In Portofino",
+      "artists": [
+        "Dalida"
+      ],
+      "album": "Les Annees Barclay",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733b7765b61e99af2ae360e759",
+      "uri": "spotify:track:0cgcD73SD4nFdTK2oKofzW",
+      "duration_ms": 182066
+    },
+    {
+      "played_at": "2026-12-17T20:59:28.195Z",
+      "name": "Voulez-Vous",
+      "artists": [
+        "ABBA"
+      ],
+      "album": "Voulez-Vous",
+      "image": "https://i.scdn.co/image/ab67616d0000b273aa22899360d8ba6704732dec",
+      "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V",
+      "duration_ms": 309173
     }
   ]
 }

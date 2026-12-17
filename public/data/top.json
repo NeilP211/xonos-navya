@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:46:22.924Z",
+  "generated_at": "2026-12-17T21:53:18.926Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -80,18 +80,6 @@
         },
         {
           "rank": 7,
-          "name": "Warm Company",
-          "artists": [
-            "Kings of Leon"
-          ],
-          "album": "O My Beloved",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
-          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
-          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
-          "duration_ms": 217483
-        },
-        {
-          "rank": 8,
           "name": "Young And Beautiful",
           "artists": [
             "Lana Del Rey"
@@ -103,21 +91,19 @@
           "duration_ms": 236053
         },
         {
-          "rank": 9,
-          "name": "No Hands (feat. Roscoe Dash & Wale)",
+          "rank": 8,
+          "name": "Warm Company",
           "artists": [
-            "Waka Flocka Flame",
-            "Roscoe Dash",
-            "Wale"
+            "Kings of Leon"
           ],
-          "album": "Flockaveli",
-          "image": "https://i.scdn.co/image/fade577145599daff924bb7b28386a84f67bd1db",
-          "uri": "spotify:track:03tqyYWC9Um2ZqU0ZN849H",
-          "url": "https://open.spotify.com/track/03tqyYWC9Um2ZqU0ZN849H",
-          "duration_ms": 263773
+          "album": "O My Beloved",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
+          "duration_ms": 217483
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Chammak Challo",
           "artists": [
             "Vishal-Shekhar",
@@ -133,7 +119,7 @@
           "duration_ms": 227091
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Save Me",
           "artists": [
             "Chief Keef"
@@ -145,7 +131,7 @@
           "duration_ms": 214439
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Never Stop",
           "artists": [
             "ian"
@@ -157,7 +143,7 @@
           "duration_ms": 127872
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -169,7 +155,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "where am i supposed to go?",
           "artists": [
             "ridgeclub"
@@ -181,7 +167,7 @@
           "duration_ms": 162500
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Cherry",
           "artists": [
             "Lana Del Rey"
@@ -193,7 +179,7 @@
           "duration_ms": 180902
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Art Deco",
           "artists": [
             "Lana Del Rey"
@@ -205,7 +191,7 @@
           "duration_ms": 295066
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Chained To The Rhythm",
           "artists": [
             "Katy Perry",
@@ -218,7 +204,7 @@
           "duration_ms": 237733
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Ain't In LA",
           "artists": [
             "ADÉLA"
@@ -230,7 +216,31 @@
           "duration_ms": 184927
         },
         {
+          "rank": 18,
+          "name": "Crazy For You",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Grand Theft Auto VI: The Album",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+          "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+          "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C",
+          "duration_ms": 223683
+        },
+        {
           "rank": 19,
+          "name": "Lovesick",
+          "artists": [
+            "Laufey"
+          ],
+          "album": "Bewitched",
+          "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+          "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+          "url": "https://open.spotify.com/track/39fD0qvjgk8RarJnoBiDTx",
+          "duration_ms": 225360
+        },
+        {
+          "rank": 20,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -242,7 +252,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Music To Watch Boys To",
           "artists": [
             "Lana Del Rey"
@@ -254,7 +264,7 @@
           "duration_ms": 290625
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Paris, Texas (feat. SYML)",
           "artists": [
             "Lana Del Rey",
@@ -267,7 +277,7 @@
           "duration_ms": 206722
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Brooklyn Baby",
           "artists": [
             "Lana Del Rey"
@@ -279,7 +289,7 @@
           "duration_ms": 351640
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Snow On The Beach (feat. More Lana Del Rey)",
           "artists": [
             "Taylor Swift",
@@ -290,18 +300,6 @@
           "uri": "spotify:track:4zmKGsrXjLmljb5fTaBTot",
           "url": "https://open.spotify.com/track/4zmKGsrXjLmljb5fTaBTot",
           "duration_ms": 229942
-        },
-        {
-          "rank": 24,
-          "name": "Crazy For You",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Grand Theft Auto VI: The Album",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
-          "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
-          "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C",
-          "duration_ms": 223683
         },
         {
           "rank": 25,
@@ -317,6 +315,20 @@
         },
         {
           "rank": 26,
+          "name": "No Hands (feat. Roscoe Dash & Wale)",
+          "artists": [
+            "Waka Flocka Flame",
+            "Roscoe Dash",
+            "Wale"
+          ],
+          "album": "Flockaveli",
+          "image": "https://i.scdn.co/image/fade577145599daff924bb7b28386a84f67bd1db",
+          "uri": "spotify:track:03tqyYWC9Um2ZqU0ZN849H",
+          "url": "https://open.spotify.com/track/03tqyYWC9Um2ZqU0ZN849H",
+          "duration_ms": 263773
+        },
+        {
+          "rank": 27,
           "name": "Bring Me To Life",
           "artists": [
             "Evanescence"
@@ -328,7 +340,7 @@
           "duration_ms": 235893
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Nola 09",
           "artists": [
             "POODEE"
@@ -340,7 +352,7 @@
           "duration_ms": 161687
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Love",
           "artists": [
             "Lana Del Rey"
@@ -350,18 +362,6 @@
           "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
           "url": "https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG",
           "duration_ms": 272742
-        },
-        {
-          "rank": 29,
-          "name": "Lovesick",
-          "artists": [
-            "Laufey"
-          ],
-          "album": "Bewitched",
-          "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
-          "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
-          "url": "https://open.spotify.com/track/39fD0qvjgk8RarJnoBiDTx",
-          "duration_ms": 225360
         },
         {
           "rank": 30,
@@ -438,18 +438,6 @@
         },
         {
           "rank": 36,
-          "name": "Running Up That Hill (A Deal With God)",
-          "artists": [
-            "Kate Bush"
-          ],
-          "album": "Hounds Of Love",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ad08f4b38efbff0c0da0f252",
-          "uri": "spotify:track:1PtQJZVZIdWIYdARpZRDFO",
-          "url": "https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO",
-          "duration_ms": 298933
-        },
-        {
-          "rank": 37,
           "name": "Ultraviolence",
           "artists": [
             "Lana Del Rey"
@@ -461,7 +449,7 @@
           "duration_ms": 251480
         },
         {
-          "rank": 38,
+          "rank": 37,
           "name": "Freak",
           "artists": [
             "Lana Del Rey"
@@ -473,7 +461,7 @@
           "duration_ms": 295093
         },
         {
-          "rank": 39,
+          "rank": 38,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -485,7 +473,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 40,
+          "rank": 39,
           "name": "White Feather Hawk Tail Deer Hunter",
           "artists": [
             "Lana Del Rey"
@@ -497,7 +485,7 @@
           "duration_ms": 234049
         },
         {
-          "rank": 41,
+          "rank": 40,
           "name": "party addict",
           "artists": [
             "kets4eki",
@@ -511,7 +499,7 @@
           "duration_ms": 125861
         },
         {
-          "rank": 42,
+          "rank": 41,
           "name": "Norman fucking Rockwell",
           "artists": [
             "Lana Del Rey"
@@ -523,7 +511,7 @@
           "duration_ms": 248934
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "The Blackest Day",
           "artists": [
             "Lana Del Rey"
@@ -535,7 +523,7 @@
           "duration_ms": 365760
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "West Coast",
           "artists": [
             "Lana Del Rey"
@@ -547,7 +535,7 @@
           "duration_ms": 256760
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "3.5",
           "artists": [
             "ian"
@@ -559,7 +547,7 @@
           "duration_ms": 156444
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "SMOKE IT OFF!",
           "artists": [
             "Lumi Athena",
@@ -572,7 +560,7 @@
           "duration_ms": 117528
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Say Yes To Heaven",
           "artists": [
             "Lana Del Rey"
@@ -584,19 +572,7 @@
           "duration_ms": 209156
         },
         {
-          "rank": 48,
-          "name": "Poker Face",
-          "artists": [
-            "Lady Gaga"
-          ],
-          "album": "The Fame",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2",
-          "uri": "spotify:track:1QV6tiMFM6fSOKOGLMHYYg",
-          "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
-          "duration_ms": 237200
-        },
-        {
-          "rank": 49,
+          "rank": 47,
           "name": "Disturbia",
           "artists": [
             "Rihanna"
@@ -608,7 +584,7 @@
           "duration_ms": 238573
         },
         {
-          "rank": 50,
+          "rank": 48,
           "name": "Happiness is a butterfly",
           "artists": [
             "Lana Del Rey"
@@ -618,6 +594,30 @@
           "uri": "spotify:track:3lG6OtGDsYAOALxEmubQQm",
           "url": "https://open.spotify.com/track/3lG6OtGDsYAOALxEmubQQm",
           "duration_ms": 272485
+        },
+        {
+          "rank": 49,
+          "name": "Dark Paradise",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:48ae9wfgrP5ArdRpMiBTQo",
+          "url": "https://open.spotify.com/track/48ae9wfgrP5ArdRpMiBTQo",
+          "duration_ms": 243173
+        },
+        {
+          "rank": 50,
+          "name": "How to disappear",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
+          "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
+          "duration_ms": 228071
         }
       ],
       "artists": [
@@ -1756,6 +1756,14 @@
         },
         {
           "rank": 34,
+          "name": "Pitbull",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
+          "genres": [],
+          "uri": "spotify:artist:0TnOYISbd1XYRBk9myaseg",
+          "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
+        },
+        {
+          "rank": 35,
           "name": "Travis Scott",
           "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
           "genres": [],
@@ -1763,7 +1771,7 @@
           "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Gunna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
           "genres": [],
@@ -1771,7 +1779,7 @@
           "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
@@ -1779,20 +1787,12 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Jay Sean",
           "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
           "genres": [],
           "uri": "spotify:artist:4pADjHPWyrlAF0FA7joK2H",
           "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
-        },
-        {
-          "rank": 38,
-          "name": "Pitbull",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
-          "genres": [],
-          "uri": "spotify:artist:0TnOYISbd1XYRBk9myaseg",
-          "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
         },
         {
           "rank": 39,

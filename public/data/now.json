@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T17:46:23.234Z",
+  "updated_at": "2026-12-17T21:53:19.220Z",
   "is_playing": false,
   "track": {
-    "name": "Сладко",
+    "name": "Voulez-Vous",
     "artists": [
-      "SEREBRO"
+      "ABBA"
     ],
-    "album": "11",
-    "image": "https://i.scdn.co/image/ab67616d0000b273ca38ca9b73648e98c32a5c4a",
-    "uri": "spotify:track:3runnm7eT71GCu8AwyeMtB"
+    "album": "Voulez-Vous",
+    "image": "https://i.scdn.co/image/ab67616d0000b273aa22899360d8ba6704732dec",
+    "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V"
   },
-  "played_at": "2026-12-17T08:13:41.052Z"
+  "played_at": "2026-12-17T20:59:28.195Z"
 }
