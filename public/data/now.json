@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T01:43:58.747Z",
+  "updated_at": "2026-12-17T09:24:55.663Z",
   "is_playing": false,
   "track": {
-    "name": "Confidence",
+    "name": "Сладко",
     "artists": [
-      "Kim"
+      "SEREBRO"
     ],
-    "album": "Premiers pas",
-    "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
-    "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK"
+    "album": "11",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ca38ca9b73648e98c32a5c4a",
+    "uri": "spotify:track:3runnm7eT71GCu8AwyeMtB"
   },
-  "played_at": "2026-12-17T01:43:14.326Z"
+  "played_at": "2026-12-17T08:13:41.052Z"
 }
