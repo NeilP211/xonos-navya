@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T19:21:37.062Z",
-  "is_playing": true,
+  "updated_at": "2026-12-17T01:43:58.747Z",
+  "is_playing": false,
   "track": {
-    "name": "Hot",
+    "name": "Confidence",
     "artists": [
-      "Cigarettes After Sex"
+      "Kim"
     ],
-    "album": "X's",
-    "image": "https://i.scdn.co/image/ab67616d0000b273967004d2f641e38309a0b547",
-    "uri": "spotify:track:1DZNsoWduUjm2o04R47rDk"
+    "album": "Premiers pas",
+    "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
+    "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK"
   },
-  "played_at": "2026-12-16T19:21:37.062Z"
+  "played_at": "2026-12-17T01:43:14.326Z"
 }

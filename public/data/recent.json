@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:21:36.830Z",
+  "updated_at": "2026-12-17T01:43:58.708Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -1917,6 +1917,544 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2739457bba66a2daf4456855bb7",
       "uri": "spotify:track:709p9UGPAuyImWf1Z3vjRo",
       "duration_ms": 269066
+    },
+    {
+      "played_at": "2026-12-16T18:49:45.438Z",
+      "name": "Back To Me",
+      "artists": [
+        "The Marías"
+      ],
+      "album": "Back To Me",
+      "image": "https://i.scdn.co/image/ab6742d3000053b78da8c1567ab7f2f1eafd8f54",
+      "uri": "spotify:track:3RRWk2ousbKfUUNGyIKyHJ",
+      "duration_ms": 218218
+    },
+    {
+      "played_at": "2026-12-16T18:49:45.505Z",
+      "name": "Back To Me",
+      "artists": [
+        "The Marías"
+      ],
+      "album": "Back To Me",
+      "image": "https://i.scdn.co/image/ab6742d3000053b78da8c1567ab7f2f1eafd8f54",
+      "uri": "spotify:track:3RRWk2ousbKfUUNGyIKyHJ",
+      "duration_ms": 218218
+    },
+    {
+      "played_at": "2026-12-16T18:55:44.129Z",
+      "name": "Oh Dove",
+      "artists": [
+        "Men I Trust"
+      ],
+      "album": "Oh Dove",
+      "image": "https://i.scdn.co/image/ab6742d3000053b7f333e9050a6c189d7d92c934",
+      "uri": "spotify:track:7FHugEfix95maafhzcMsrz",
+      "duration_ms": 193190
+    },
+    {
+      "played_at": "2026-12-16T19:11:24.996Z",
+      "name": "Thirty-Three",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Thirty-Three",
+      "image": "https://i.scdn.co/image/ab6742d3000053b7ebd566a8000c418660a167af",
+      "uri": "spotify:track:7hsIanYe6EGRV0D1LJbzet",
+      "duration_ms": 247563
+    },
+    {
+      "played_at": "2026-12-16T19:27:10.874Z",
+      "name": "Your Rarest of Flowers",
+      "artists": [
+        "Saint Avangeline"
+      ],
+      "album": "Gardener of Eden",
+      "image": "https://i.scdn.co/image/ab67616d0000b27327b470ee2ad6b70fa4c73c34",
+      "uri": "spotify:track:4EwXt7qwBlfjul1rodqNBc",
+      "duration_ms": 228437
+    },
+    {
+      "played_at": "2026-12-16T19:48:12.843Z",
+      "name": "So It Goes",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b1681475a009c67eacbbb256",
+      "uri": "spotify:track:75n4gnRNugnDXj3zzz83iv",
+      "duration_ms": 295280
+    },
+    {
+      "played_at": "2026-12-16T20:38:42.829Z",
+      "name": "So It Goes",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b1681475a009c67eacbbb256",
+      "uri": "spotify:track:75n4gnRNugnDXj3zzz83iv",
+      "duration_ms": 295280
+    },
+    {
+      "played_at": "2026-12-16T20:42:15.668Z",
+      "name": "Someone New",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Someone New",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731bd9b1bac519b6936dd6609f",
+      "uri": "spotify:track:1trLEhC9nDvvj36MfnlwcJ",
+      "duration_ms": 198000
+    },
+    {
+      "played_at": "2026-12-16T20:45:16.297Z",
+      "name": "Magnolia",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:0R5vO904RzxDJ30yZaspQD",
+      "duration_ms": 180301
+    },
+    {
+      "played_at": "2026-12-16T20:49:14.848Z",
+      "name": "The Risk",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Big Bold Beautiful Journey (Original Motion Picture Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332a0eeb509aebaf04f722eea",
+      "uri": "spotify:track:724VTAYwzZowMcN1jC9HF5",
+      "duration_ms": 238000
+    },
+    {
+      "played_at": "2026-12-16T20:51:30.551Z",
+      "name": "Winter Wonderland",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Very Laufey Holiday",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c2a2c62937062eeb9465e3dc",
+      "uri": "spotify:track:4MQOInul4Fa1ymK6ocq0jM",
+      "duration_ms": 132800
+    },
+    {
+      "played_at": "2026-12-16T20:53:38.940Z",
+      "name": "It Could Happen To You",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:1pyfaPU3aw8JorXRJQf6cs",
+      "duration_ms": 127853
+    },
+    {
+      "played_at": "2026-12-16T20:56:33.031Z",
+      "name": "Falling Behind",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:4KGGeE7RJsgLNZmnxGFlOj",
+      "duration_ms": 173640
+    },
+    {
+      "played_at": "2026-12-16T21:00:32.866Z",
+      "name": "Madwoman",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time: The Final Hour",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736ec6bdb1b31c8cb6b1d3511f",
+      "uri": "spotify:track:0UqHzMvRQnaOXEPKgFVhxN",
+      "duration_ms": 239333
+    },
+    {
+      "played_at": "2026-12-16T21:04:27.177Z",
+      "name": "Too Little, Too Late",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:6zEg4KEgz6RGhCPmDKplYf",
+      "duration_ms": 233600
+    },
+    {
+      "played_at": "2026-12-16T21:07:16.560Z",
+      "name": "Valentine",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:6cx5CvFhqN19efStehJqoW",
+      "duration_ms": 168906
+    },
+    {
+      "played_at": "2026-12-16T21:11:39.717Z",
+      "name": "Letter To My 13 Year Old Self",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:59Y1f3y8FuLjadWY9Bx2LC",
+      "duration_ms": 262680
+    },
+    {
+      "played_at": "2026-12-16T21:15:41.669Z",
+      "name": "Fragile",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:608wYP5XWenLz8cOSYjX7X",
+      "duration_ms": 241080
+    },
+    {
+      "played_at": "2026-12-16T21:18:33.343Z",
+      "name": "What Love Will Do to You",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
+      "uri": "spotify:track:4TvZH3MgJ1ZNBPquN2xwjK",
+      "duration_ms": 171253
+    },
+    {
+      "played_at": "2026-12-16T21:25:44.341Z",
+      "name": "Bored",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched: The Goddess Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b27313832cc69a78c53b18a8bc10",
+      "uri": "spotify:track:2SPbioo65CuUB3H0aW1ID5",
+      "duration_ms": 213213
+    },
+    {
+      "played_at": "2026-12-16T21:29:02.359Z",
+      "name": "Silver Lining",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:4tyjNEHKos3lZPYAfTiMKH",
+      "duration_ms": 197533
+    },
+    {
+      "played_at": "2026-12-16T21:43:29.281Z",
+      "name": "Around the World (La La La La La)",
+      "artists": [
+        "A Touch Of Class"
+      ],
+      "album": "Planet Pop",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732b674491e363e44f14d10f43",
+      "uri": "spotify:track:7CvOnbFdnIoXMQ4eFCo5lB",
+      "duration_ms": 214533
+    },
+    {
+      "played_at": "2026-12-16T21:45:41.170Z",
+      "name": "Phantom - Slowed & Reverb",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Phantom (Slowed & Reverb)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273096ba1f327fff99641ddc690",
+      "uri": "spotify:track:6SsxfAGErtgyCOXpPOk8Cv",
+      "duration_ms": 131336
+    },
+    {
+      "played_at": "2026-12-16T21:48:33.577Z",
+      "name": "CRYST4L - Slowed",
+      "artists": [
+        "DARKXHAWK"
+      ],
+      "album": "CRYST4L (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27372dd46e7ec3d5a433b9060b2",
+      "uri": "spotify:track:22lN61RtieTv4kGT2RWKMO",
+      "duration_ms": 171937
+    },
+    {
+      "played_at": "2026-12-16T22:58:25.581Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-16T23:05:11.143Z",
+      "name": "Glue Song",
+      "artists": [
+        "beabadoobee"
+      ],
+      "album": "Glue Song",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3862aeefcb2f0860ef017e4",
+      "uri": "spotify:track:3iBgrkexCzVuPy4O9vx7Mf",
+      "duration_ms": 135066
+    },
+    {
+      "played_at": "2026-12-16T23:46:14.301Z",
+      "name": "Tejano Blue",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "album": "X's",
+      "image": "https://i.scdn.co/image/ab67616d0000b273967004d2f641e38309a0b547",
+      "uri": "spotify:track:42SKTvz8CvqTEzmADF4nI5",
+      "duration_ms": 234453
+    },
+    {
+      "played_at": "2026-12-16T23:48:32.643Z",
+      "name": "My Love Mine All Mine",
+      "artists": [
+        "Mitski"
+      ],
+      "album": "The Land Is Inhospitable and So Are We",
+      "image": "https://i.scdn.co/image/ab67616d0000b27334f21d3047d85440dfa37f10",
+      "uri": "spotify:track:3vkCueOmm7xQDoJ17W1Pm3",
+      "duration_ms": 137773
+    },
+    {
+      "played_at": "2026-12-16T23:52:43.649Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-16T23:55:33.749Z",
+      "name": "From The Start",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:43iIQbw5hx986dUEZbr3eN",
+      "duration_ms": 169573
+    },
+    {
+      "played_at": "2026-12-16T23:58:18.588Z",
+      "name": "Lover Girl",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
+      "duration_ms": 164400
+    },
+    {
+      "played_at": "2026-12-17T00:36:03.879Z",
+      "name": "Gemstone",
+      "artists": [
+        "Don Toliver"
+      ],
+      "album": "OCTANE",
+      "image": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
+      "uri": "spotify:track:6d9Cs2D2RSIl9c0ulgnFe8",
+      "duration_ms": 121690
+    },
+    {
+      "played_at": "2026-12-17T00:38:44.576Z",
+      "name": "3.5",
+      "artists": [
+        "ian"
+      ],
+      "album": "Goodbye Horses",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
+      "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
+      "duration_ms": 156444
+    },
+    {
+      "played_at": "2026-12-17T00:44:40.823Z",
+      "name": "3.5",
+      "artists": [
+        "ian"
+      ],
+      "album": "Goodbye Horses",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
+      "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
+      "duration_ms": 156444
+    },
+    {
+      "played_at": "2026-12-17T00:47:47.038Z",
+      "name": "Stuff (feat. Travis Scott)",
+      "artists": [
+        "Lil Baby",
+        "Travis Scott"
+      ],
+      "album": "WHAM (Extended Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27326cc3037de434f6c1a62824f",
+      "uri": "spotify:track:6JvIjI8H3yxpigROd3Cv9N",
+      "duration_ms": 180666
+    },
+    {
+      "played_at": "2026-12-17T01:04:27.165Z",
+      "name": "METAMORPHOSIS",
+      "artists": [
+        "INTERWORLD"
+      ],
+      "album": "METAMORPHOSIS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b852a616ae3a49a1f6b0f16e",
+      "uri": "spotify:track:2ksyzVfU0WJoBpu8otr4pz",
+      "duration_ms": 142839
+    },
+    {
+      "played_at": "2026-12-17T01:08:28.319Z",
+      "name": "Suffocation",
+      "artists": [
+        "Crystal Castles"
+      ],
+      "album": "Crystal Castles (II)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273af54621b48da9687dc86011b",
+      "uri": "spotify:track:5ngTZfaLbdMgN8WoCOh0d4",
+      "duration_ms": 240626
+    },
+    {
+      "played_at": "2026-12-17T01:14:50.732Z",
+      "name": "Papaoutai - Hardtekk Ultra Slowed",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Papaoutai (Hardtekk)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e0d302869cd886cdc87715f2",
+      "uri": "spotify:track:756lApvjY80KVzi3glR6os",
+      "duration_ms": 112611
+    },
+    {
+      "played_at": "2026-12-17T01:17:27.605Z",
+      "name": "COOOK PARDON - Slowed",
+      "artists": [
+        "ASCEND",
+        "Six Dior"
+      ],
+      "album": "COOOK PARDON (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273254e1cfa2eb3d12cd8e90d54",
+      "uri": "spotify:track:13Yui7T90cjtKn4RsMf7ag",
+      "duration_ms": 156403
+    },
+    {
+      "played_at": "2026-12-17T01:19:29.241Z",
+      "name": "poster boy",
+      "artists": [
+        "2hollis"
+      ],
+      "album": "2",
+      "image": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+      "uri": "spotify:track:0Gz4Q1Bmyef5yA0G6LIIQZ",
+      "duration_ms": 121089
+    },
+    {
+      "played_at": "2026-12-17T01:23:25.912Z",
+      "name": "I´m so lucky! - Slowed",
+      "artists": [
+        "Lucky Twice",
+        "Tik Tok Trends",
+        "sped up + slowed"
+      ],
+      "album": "I´m so lucky! - Slowed",
+      "image": "https://i.scdn.co/image/ab67616d0000b273de1c5af4c54211a765c09388",
+      "uri": "spotify:track:3mjxAE8HFWp9xwPGEVICyZ",
+      "duration_ms": 232628
+    },
+    {
+      "played_at": "2026-12-17T01:26:53.966Z",
+      "name": "Love Potions Slowed and Reverbed",
+      "artists": [
+        "BJ Lips",
+        "princess paparazzi",
+        "BJ Lips HDD"
+      ],
+      "album": "Love Potions Slowed and Reverbed",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732aa489a08de8784ad572cacc",
+      "uri": "spotify:track:3RAtQezT066Fhi2NC0VDNZ",
+      "duration_ms": 207567
+    },
+    {
+      "played_at": "2026-12-17T01:29:27.926Z",
+      "name": "It's A Dream (feat. Lil Uzi Vert)",
+      "artists": [
+        "Snow Strippers",
+        "Lil Uzi Vert"
+      ],
+      "album": "April Mixtape 3",
+      "image": "https://i.scdn.co/image/ab67616d0000b27317dbd78819c31da3641cb8ca",
+      "uri": "spotify:track:0ThstNIYwHCqvO6Wslpphq",
+      "duration_ms": 151232
+    },
+    {
+      "played_at": "2026-12-17T01:31:21.929Z",
+      "name": "MONTAGEM ALQUIMIA - SLOWED",
+      "artists": [
+        "h6itam",
+        "n7san7os",
+        "Mc Menor Do Alvorada"
+      ],
+      "album": "MONTAGEM ALQUIMIA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1756c238f0e241ca722052b",
+      "uri": "spotify:track:0vmFuEhyHR8SbOhDFq021Y",
+      "duration_ms": 113465
+    },
+    {
+      "played_at": "2026-12-17T01:33:20.150Z",
+      "name": "SMOKE IT OFF!",
+      "artists": [
+        "Lumi Athena",
+        "jnhygs"
+      ],
+      "album": "SMOKE IT OFF!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
+      "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
+      "duration_ms": 117528
+    },
+    {
+      "played_at": "2026-12-17T01:37:19.153Z",
+      "name": "Disturbia",
+      "artists": [
+        "Rihanna"
+      ],
+      "album": "Good Girl Gone Bad: Reloaded",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98",
+      "uri": "spotify:track:2VOomzT6VavJOGBeySqaMc",
+      "duration_ms": 238626
+    },
+    {
+      "played_at": "2026-12-17T01:39:22.465Z",
+      "name": "psl - slowed",
+      "artists": [
+        "2KE"
+      ],
+      "album": "psl",
+      "image": "https://i.scdn.co/image/ab67616d0000b27351390945b66b9b0b315a323c",
+      "uri": "spotify:track:5bpwGBZi2wquJ8UHwfKev2",
+      "duration_ms": 122783
+    },
+    {
+      "played_at": "2026-12-17T01:43:14.326Z",
+      "name": "Confidence",
+      "artists": [
+        "Kim"
+      ],
+      "album": "Premiers pas",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
+      "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK",
+      "duration_ms": 224360
     }
   ]
 }
