@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:34:24.722Z",
+  "generated_at": "2026-12-18T19:34:53.684Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -303,6 +303,18 @@
         },
         {
           "rank": 25,
+          "name": "Warm Company",
+          "artists": [
+            "Kings of Leon"
+          ],
+          "album": "O My Beloved",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
+          "duration_ms": 217483
+        },
+        {
+          "rank": 26,
           "name": "No Hands (feat. Roscoe Dash & Wale)",
           "artists": [
             "Waka Flocka Flame",
@@ -316,7 +328,7 @@
           "duration_ms": 263773
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Bring Me To Life",
           "artists": [
             "Evanescence"
@@ -328,7 +340,7 @@
           "duration_ms": 235893
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Nola 09",
           "artists": [
             "POODEE"
@@ -340,7 +352,7 @@
           "duration_ms": 161687
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Love",
           "artists": [
             "Lana Del Rey"
@@ -352,7 +364,7 @@
           "duration_ms": 272742
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Golden Brown - Female Version",
           "artists": [
             "rudo made it",
@@ -363,18 +375,6 @@
           "uri": "spotify:track:65uk4vczVKzAc32w3wvhtJ",
           "url": "https://open.spotify.com/track/65uk4vczVKzAc32w3wvhtJ",
           "duration_ms": 165096
-        },
-        {
-          "rank": 30,
-          "name": "Warm Company",
-          "artists": [
-            "Kings of Leon"
-          ],
-          "album": "O My Beloved",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
-          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
-          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
-          "duration_ms": 217483
         },
         {
           "rank": 31,
@@ -1580,19 +1580,19 @@
         },
         {
           "rank": 12,
-          "name": "TV Girl",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebd80695211689a9c8c3fee3b0",
-          "genres": [],
-          "uri": "spotify:artist:0Y6dVaC9DZtPNH4591M42W",
-          "url": "https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W"
-        },
-        {
-          "rank": 13,
           "name": "Laufey",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc751deb23ed62e7cadfb669a",
           "genres": [],
           "uri": "spotify:artist:7gW0r5CkdEUMm42w9XpyZO",
           "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        },
+        {
+          "rank": 13,
+          "name": "TV Girl",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebd80695211689a9c8c3fee3b0",
+          "genres": [],
+          "uri": "spotify:artist:0Y6dVaC9DZtPNH4591M42W",
+          "url": "https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W"
         },
         {
           "rank": 14,
@@ -1708,19 +1708,19 @@
         },
         {
           "rank": 28,
-          "name": "Flo Milli",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc291677459567a67702e27c9",
-          "genres": [],
-          "uri": "spotify:artist:08PvCOlef4xdOr20jFSTPd",
-          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
-        },
-        {
-          "rank": 29,
           "name": "Cigarettes After Sex",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2e08fd554de35c3ef1db7fd9",
           "genres": [],
           "uri": "spotify:artist:1QAJqy2dA3ihHBFIHRphZj",
           "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
+        },
+        {
+          "rank": 29,
+          "name": "Flo Milli",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc291677459567a67702e27c9",
+          "genres": [],
+          "uri": "spotify:artist:08PvCOlef4xdOr20jFSTPd",
+          "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
         },
         {
           "rank": 30,
@@ -2116,18 +2116,6 @@
         },
         {
           "rank": 18,
-          "name": "La Isla Bonita",
-          "artists": [
-            "Madonna"
-          ],
-          "album": "Celebration (double disc version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736b44fa8f5415cc4c945117be",
-          "uri": "spotify:track:2Iib2MV3ECFJAourgP9dlY",
-          "url": "https://open.spotify.com/track/2Iib2MV3ECFJAourgP9dlY",
-          "duration_ms": 242946
-        },
-        {
-          "rank": 19,
           "name": "Warm Company",
           "artists": [
             "Kings of Leon"
@@ -2137,6 +2125,18 @@
           "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
           "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
           "duration_ms": 217483
+        },
+        {
+          "rank": 19,
+          "name": "La Isla Bonita",
+          "artists": [
+            "Madonna"
+          ],
+          "album": "Celebration (double disc version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b44fa8f5415cc4c945117be",
+          "uri": "spotify:track:2Iib2MV3ECFJAourgP9dlY",
+          "url": "https://open.spotify.com/track/2Iib2MV3ECFJAourgP9dlY",
+          "duration_ms": 242946
         },
         {
           "rank": 20,
@@ -2637,14 +2637,6 @@
         },
         {
           "rank": 15,
-          "name": "Indila",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb6cd07d169e7e2ec94193a1d2",
-          "genres": [],
-          "uri": "spotify:artist:0FEJqmeLRzsXj8hgcZaAyB",
-          "url": "https://open.spotify.com/artist/0FEJqmeLRzsXj8hgcZaAyB"
-        },
-        {
-          "rank": 16,
           "name": "Lana Del Rey",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb99cacf8acd5378206767261",
           "genres": [],
@@ -2652,12 +2644,20 @@
           "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
           "uri": "spotify:artist:3fMbdgg4jU18AjLCKBhRSm",
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        },
+        {
+          "rank": 17,
+          "name": "Indila",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb6cd07d169e7e2ec94193a1d2",
+          "genres": [],
+          "uri": "spotify:artist:0FEJqmeLRzsXj8hgcZaAyB",
+          "url": "https://open.spotify.com/artist/0FEJqmeLRzsXj8hgcZaAyB"
         },
         {
           "rank": 18,
@@ -2725,14 +2725,6 @@
         },
         {
           "rank": 26,
-          "name": "SZA",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebfd0a9fb6c252a3ba44079acf",
-          "genres": [],
-          "uri": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP",
-          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-        },
-        {
-          "rank": 27,
           "name": "Rich Amiri",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
           "genres": [],
@@ -2740,12 +2732,20 @@
           "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Mckyyy",
           "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
           "genres": [],
           "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
           "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
+        },
+        {
+          "rank": 28,
+          "name": "SZA",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebfd0a9fb6c252a3ba44079acf",
+          "genres": [],
+          "uri": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         },
         {
           "rank": 29,
