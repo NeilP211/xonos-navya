@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T21:53:19.220Z",
+  "updated_at": "2026-12-18T04:34:24.988Z",
   "is_playing": false,
   "track": {
-    "name": "Voulez-Vous",
+    "name": "Warm Company",
     "artists": [
-      "ABBA"
+      "Kings of Leon"
     ],
-    "album": "Voulez-Vous",
-    "image": "https://i.scdn.co/image/ab67616d0000b273aa22899360d8ba6704732dec",
-    "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V"
+    "album": "O My Beloved",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+    "uri": "spotify:track:7nYQd2un70di6KFsQLchYY"
   },
-  "played_at": "2026-12-17T20:59:28.195Z"
+  "played_at": "2026-12-18T01:57:10.603Z"
 }

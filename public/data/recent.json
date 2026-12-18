@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:53:19.116Z",
+  "updated_at": "2026-12-18T04:34:24.872Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -2623,6 +2623,106 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273aa22899360d8ba6704732dec",
       "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V",
       "duration_ms": 309173
+    },
+    {
+      "played_at": "2026-12-17T21:09:56.580Z",
+      "name": "Just Your Doll - Slowed",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Just Your Doll (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735501cd940636486586b02a29",
+      "uri": "spotify:track:375DKnT4Y5LQKoF8JmUy0j",
+      "duration_ms": 84973
+    },
+    {
+      "played_at": "2026-12-17T22:01:59.050Z",
+      "name": "Real Life",
+      "artists": [
+        "The Marías"
+      ],
+      "album": "Submarine",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+      "uri": "spotify:track:3HVRZxCp3BWYuYe8L8BMNH",
+      "duration_ms": 206973
+    },
+    {
+      "played_at": "2026-12-17T22:05:26.294Z",
+      "name": "Golden Brown",
+      "artists": [
+        "The Stranglers"
+      ],
+      "album": "La Folie",
+      "image": "https://i.scdn.co/image/ab67616d0000b27347066a9aac4e3493fe5b8677",
+      "uri": "spotify:track:2AX5E86cn9n2dgioZEjirI",
+      "duration_ms": 206760
+    },
+    {
+      "played_at": "2026-12-17T22:08:26.320Z",
+      "name": "Habibi",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730bed9affdad909c9c4baf35d",
+      "uri": "spotify:track:5IoxL71foZn0fSC7qgEw8L",
+      "duration_ms": 307266
+    },
+    {
+      "played_at": "2026-12-18T01:38:16.157Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-18T01:45:02.216Z",
+      "name": "Best Friend",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a",
+      "duration_ms": 164277
+    },
+    {
+      "played_at": "2026-12-18T01:49:02.309Z",
+      "name": "Zombie",
+      "artists": [
+        "YUNGBLUD",
+        "The Smashing Pumpkins"
+      ],
+      "album": "Zombie",
+      "image": "https://i.scdn.co/image/ab67616d0000b27380e672452a392e5605191864",
+      "uri": "spotify:track:2iWsTTbLNy658UrUR14T9k",
+      "duration_ms": 239582
+    },
+    {
+      "played_at": "2026-12-18T01:54:51.536Z",
+      "name": "Mayonaise - 2011 Remaster",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Siamese Dream (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735274788f34fc7656d2856dfd",
+      "uri": "spotify:track:0jmKzJmUEKNbC7eU8YfOiA",
+      "duration_ms": 348773
+    },
+    {
+      "played_at": "2026-12-18T01:57:10.603Z",
+      "name": "Warm Company",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+      "duration_ms": 217483
     }
   ]
 }
