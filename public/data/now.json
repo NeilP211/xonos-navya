@@ -1,15 +1,16 @@
 {
-  "updated_at": "2026-12-19T08:57:48.326Z",
+  "updated_at": "2026-12-19T19:03:02.047Z",
   "is_playing": false,
   "track": {
-    "name": "Hey Baby (Drop It to the Floor) (feat. T-Pain)",
+    "name": "I´m so lucky! - Slowed",
     "artists": [
-      "Pitbull",
-      "T-Pain"
+      "Lucky Twice",
+      "Tik Tok Trends",
+      "sped up + slowed"
     ],
-    "album": "Planet Pit",
-    "image": "https://i.scdn.co/image/ab67616d0000b27314eb5ef4d6fb24b37b6531a6",
-    "uri": "spotify:track:7qdwxPtreqBCc41dLR7hCl"
+    "album": "I´m so lucky! - Slowed",
+    "image": "https://i.scdn.co/image/ab67616d0000b273de1c5af4c54211a765c09388",
+    "uri": "spotify:track:3mjxAE8HFWp9xwPGEVICyZ"
   },
-  "played_at": "2026-12-19T06:51:40.657Z"
+  "played_at": "2026-12-19T18:28:51.957Z"
 }

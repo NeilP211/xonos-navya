@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:57:48.238Z",
+  "updated_at": "2026-12-19T19:03:01.962Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -2895,6 +2895,295 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27314eb5ef4d6fb24b37b6531a6",
       "uri": "spotify:track:7qdwxPtreqBCc41dLR7hCl",
       "duration_ms": 234453
+    },
+    {
+      "played_at": "2026-12-19T06:52:52.617Z",
+      "name": "FUNKED UP - SLOWED",
+      "artists": [
+        "xxanteria",
+        "isq"
+      ],
+      "album": "FUNKED UP",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736e415c25972cc9c91dd1034c",
+      "uri": "spotify:track:4VL5XwfATZuAVTW471Wpro",
+      "duration_ms": 115348
+    },
+    {
+      "played_at": "2026-12-19T17:20:22.656Z",
+      "name": "They Like The Way I Grind",
+      "artists": [
+        "Ayesha Erotica"
+      ],
+      "album": "They Like The Way I Grind",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730c74927f1a9174d91e915999",
+      "uri": "spotify:track:4VRrklqQIOBqavR560ZTZO",
+      "duration_ms": 195186
+    },
+    {
+      "played_at": "2026-12-19T17:26:05.355Z",
+      "name": "#BrooklynBloodPop! - Slowed & Reverb Edit",
+      "artists": [
+        "SyKo"
+      ],
+      "album": "#BrooklynBloodPop! (Edits)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c2e86645e9f4a91aa45fe951",
+      "uri": "spotify:track:3oKGDWB2acIk6Szj0z0424",
+      "duration_ms": 194850
+    },
+    {
+      "played_at": "2026-12-19T17:32:04.722Z",
+      "name": "HYPNOTIC DATA",
+      "artists": [
+        "Odetari"
+      ],
+      "album": "XIII SORROWS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cf89d72e2704c857faa76c04",
+      "uri": "spotify:track:26wxtmoH4uPUF1n5VlPxMc",
+      "duration_ms": 128738
+    },
+    {
+      "played_at": "2026-12-19T17:34:44.338Z",
+      "name": "4 Raws",
+      "artists": [
+        "EsDeeKid"
+      ],
+      "album": "Rebel",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730d182ef19ec714adc178895b",
+      "uri": "spotify:track:4xevQScL0eG6pUL3qeMcKu",
+      "duration_ms": 146666
+    },
+    {
+      "played_at": "2026-12-19T17:39:06.382Z",
+      "name": "Love Potions Slowed and Reverbed",
+      "artists": [
+        "BJ Lips",
+        "princess paparazzi",
+        "BJ Lips HDD"
+      ],
+      "album": "Love Potions Slowed and Reverbed",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732aa489a08de8784ad572cacc",
+      "uri": "spotify:track:3RAtQezT066Fhi2NC0VDNZ",
+      "duration_ms": 207567
+    },
+    {
+      "played_at": "2026-12-19T17:43:23.287Z",
+      "name": "MONTAGEM ALQUIMIA - SLOWED",
+      "artists": [
+        "h6itam",
+        "n7san7os",
+        "Mc Menor Do Alvorada"
+      ],
+      "album": "MONTAGEM ALQUIMIA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1756c238f0e241ca722052b",
+      "uri": "spotify:track:0vmFuEhyHR8SbOhDFq021Y",
+      "duration_ms": 113465
+    },
+    {
+      "played_at": "2026-12-19T17:45:26.609Z",
+      "name": "psl - slowed",
+      "artists": [
+        "2KE"
+      ],
+      "album": "psl",
+      "image": "https://i.scdn.co/image/ab67616d0000b27351390945b66b9b0b315a323c",
+      "uri": "spotify:track:5bpwGBZi2wquJ8UHwfKev2",
+      "duration_ms": 122783
+    },
+    {
+      "played_at": "2026-12-19T17:46:54.974Z",
+      "name": "BLACK PILL",
+      "artists": [
+        "YXMI"
+      ],
+      "album": "BLACK PILL",
+      "image": "https://i.scdn.co/image/ab67616d0000b27351cc8f1451b966312f85fede",
+      "uri": "spotify:track:1qY9b2ucxHjM8oGsYgjeYN",
+      "duration_ms": 87938
+    },
+    {
+      "played_at": "2026-12-19T17:50:46.386Z",
+      "name": "On The Floor - Radio Edit",
+      "artists": [
+        "Jennifer Lopez",
+        "Pitbull"
+      ],
+      "album": "On The Floor",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735c7fdd07d99c156401073aaa",
+      "uri": "spotify:track:0Oe49j06Bjrxs8PltuVeaW",
+      "duration_ms": 230906
+    },
+    {
+      "played_at": "2026-12-19T17:52:58.265Z",
+      "name": "Phantom - Slowed & Reverb",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Phantom (Slowed & Reverb)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273096ba1f327fff99641ddc690",
+      "uri": "spotify:track:6SsxfAGErtgyCOXpPOk8Cv",
+      "duration_ms": 131336
+    },
+    {
+      "played_at": "2026-12-19T17:55:26.783Z",
+      "name": "archangel",
+      "artists": [
+        "DJ Anemia",
+        "crier",
+        "sixnite"
+      ],
+      "album": "archangel",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f6a39b99f37388bebc309f80",
+      "uri": "spotify:track:2M0zC7lJWKCL3316jIXYH1",
+      "duration_ms": 148000
+    },
+    {
+      "played_at": "2026-12-19T17:57:28.398Z",
+      "name": "poster boy",
+      "artists": [
+        "2hollis"
+      ],
+      "album": "2",
+      "image": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+      "uri": "spotify:track:0Gz4Q1Bmyef5yA0G6LIIQZ",
+      "duration_ms": 121089
+    },
+    {
+      "played_at": "2026-12-19T17:59:26.622Z",
+      "name": "SMOKE IT OFF!",
+      "artists": [
+        "Lumi Athena",
+        "jnhygs"
+      ],
+      "album": "SMOKE IT OFF!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
+      "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
+      "duration_ms": 117528
+    },
+    {
+      "played_at": "2026-12-19T18:03:01.497Z",
+      "name": "Around the World (La La La La La)",
+      "artists": [
+        "A Touch Of Class"
+      ],
+      "album": "Planet Pop",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732b674491e363e44f14d10f43",
+      "uri": "spotify:track:7CvOnbFdnIoXMQ4eFCo5lB",
+      "duration_ms": 214533
+    },
+    {
+      "played_at": "2026-12-19T18:04:31.623Z",
+      "name": "MORE & MORE (Dazzlin' Darlin) - Slowed",
+      "artists": [
+        "XXKATUSJINSUX"
+      ],
+      "album": "MORE & MORE (Dazzlin' Darlin) [Slowed]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d898e183eb7a9bc33ebb0617",
+      "uri": "spotify:track:3ocYUOCii6X05cd3NEagl5",
+      "duration_ms": 89642
+    },
+    {
+      "played_at": "2026-12-19T18:07:26.565Z",
+      "name": "MY JEALOUSY - Super Slowed",
+      "artists": [
+        "vivi baby",
+        "ovg!"
+      ],
+      "album": "MY JEALOUSY (Remixes)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e2452fe566b2cd7139f0531e",
+      "uri": "spotify:track:0zMvPZVVNRSj9uwECMupOH",
+      "duration_ms": 186562
+    },
+    {
+      "played_at": "2026-12-19T18:09:19.255Z",
+      "name": "Play Hard - Hardstyle Slowed",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Play Hard (Hardstyle)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d163eb11145ba558d61c6259",
+      "uri": "spotify:track:4V4JsHPxoOUv1juqCC9A1G",
+      "duration_ms": 112196
+    },
+    {
+      "played_at": "2026-12-19T18:12:45.649Z",
+      "name": "Lucky",
+      "artists": [
+        "Lucky Twice"
+      ],
+      "album": "Young & Clever",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736b6afe33c1f9eb94814aba98",
+      "uri": "spotify:track:4Td50xcLZQOrOHQeG0vULJ",
+      "duration_ms": 205786
+    },
+    {
+      "played_at": "2026-12-19T18:14:19.448Z",
+      "name": "Satisfaction - Push Push Push",
+      "artists": [
+        "PXSEIDON",
+        "sepulcher."
+      ],
+      "album": "Satisfaction - Push Push Push",
+      "image": "https://i.scdn.co/image/ab67616d0000b27306ce4bc4e26b156e1c233ff8",
+      "uri": "spotify:track:0Xg5RTrZabrcHUFtLInwvX",
+      "duration_ms": 93375
+    },
+    {
+      "played_at": "2026-12-19T18:17:11.185Z",
+      "name": "Just Your Doll",
+      "artists": [
+        "Snow Strippers"
+      ],
+      "album": "Just Your Doll",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732eea528a47a5e4517c13e727",
+      "uri": "spotify:track:18n0voG6fG03ogJznGiyWD",
+      "duration_ms": 147234
+    },
+    {
+      "played_at": "2026-12-19T18:20:53.230Z",
+      "name": "Join Me In Death",
+      "artists": [
+        "HIM"
+      ],
+      "album": "Razorblade Romance (Deluxe Remastered Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c32432a6118559878b79123",
+      "uri": "spotify:track:089jl361OtZ6VpYvhgPiTS",
+      "duration_ms": 216744
+    },
+    {
+      "played_at": "2026-12-19T18:22:18.697Z",
+      "name": "Just Your Doll - Slowed",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Just Your Doll (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735501cd940636486586b02a29",
+      "uri": "spotify:track:375DKnT4Y5LQKoF8JmUy0j",
+      "duration_ms": 84973
+    },
+    {
+      "played_at": "2026-12-19T18:24:58.838Z",
+      "name": "COOOK PARDON - Slowed",
+      "artists": [
+        "ASCEND",
+        "Six Dior"
+      ],
+      "album": "COOOK PARDON (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273254e1cfa2eb3d12cd8e90d54",
+      "uri": "spotify:track:13Yui7T90cjtKn4RsMf7ag",
+      "duration_ms": 156403
+    },
+    {
+      "played_at": "2026-12-19T18:28:51.957Z",
+      "name": "I´m so lucky! - Slowed",
+      "artists": [
+        "Lucky Twice",
+        "Tik Tok Trends",
+        "sped up + slowed"
+      ],
+      "album": "I´m so lucky! - Slowed",
+      "image": "https://i.scdn.co/image/ab67616d0000b273de1c5af4c54211a765c09388",
+      "uri": "spotify:track:3mjxAE8HFWp9xwPGEVICyZ",
+      "duration_ms": 232628
     }
   ]
 }
