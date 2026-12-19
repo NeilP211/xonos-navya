@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-19T00:10:38.434Z",
+  "updated_at": "2026-12-19T08:57:48.326Z",
   "is_playing": false,
   "track": {
-    "name": "Warm Company",
+    "name": "Hey Baby (Drop It to the Floor) (feat. T-Pain)",
     "artists": [
-      "Kings of Leon"
+      "Pitbull",
+      "T-Pain"
     ],
-    "album": "O My Beloved",
-    "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
-    "uri": "spotify:track:7nYQd2un70di6KFsQLchYY"
+    "album": "Planet Pit",
+    "image": "https://i.scdn.co/image/ab67616d0000b27314eb5ef4d6fb24b37b6531a6",
+    "uri": "spotify:track:7qdwxPtreqBCc41dLR7hCl"
   },
-  "played_at": "2026-12-18T05:15:46.600Z"
+  "played_at": "2026-12-19T06:51:40.657Z"
 }
