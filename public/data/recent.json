@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:34:53.869Z",
+  "updated_at": "2026-12-19T00:10:38.341Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -2715,6 +2715,17 @@
     },
     {
       "played_at": "2026-12-18T01:57:10.603Z",
+      "name": "Warm Company",
+      "artists": [
+        "Kings of Leon"
+      ],
+      "album": "O My Beloved",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+      "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+      "duration_ms": 217483
+    },
+    {
+      "played_at": "2026-12-18T05:15:46.600Z",
       "name": "Warm Company",
       "artists": [
         "Kings of Leon"
