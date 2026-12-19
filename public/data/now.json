@@ -1,16 +1,14 @@
 {
-  "updated_at": "2026-12-19T19:03:02.047Z",
+  "updated_at": "2026-12-19T23:46:08.614Z",
   "is_playing": false,
   "track": {
-    "name": "I´m so lucky! - Slowed",
+    "name": "Beautiful Stranger",
     "artists": [
-      "Lucky Twice",
-      "Tik Tok Trends",
-      "sped up + slowed"
+      "Laufey"
     ],
-    "album": "I´m so lucky! - Slowed",
-    "image": "https://i.scdn.co/image/ab67616d0000b273de1c5af4c54211a765c09388",
-    "uri": "spotify:track:3mjxAE8HFWp9xwPGEVICyZ"
+    "album": "Everything I Know About Love",
+    "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
+    "uri": "spotify:track:2EDxQGcJlVi32jBCXzUZhL"
   },
-  "played_at": "2026-12-19T18:28:51.957Z"
+  "played_at": "2026-12-19T19:59:11Z"
 }

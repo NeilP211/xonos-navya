@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:03:01.962Z",
+  "updated_at": "2026-12-19T23:46:08.485Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -3184,6 +3184,72 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273de1c5af4c54211a765c09388",
       "uri": "spotify:track:3mjxAE8HFWp9xwPGEVICyZ",
       "duration_ms": 232628
+    },
+    {
+      "played_at": "2026-12-19T18:30:03.046Z",
+      "name": "Dancing Nihilist",
+      "artists": [
+        "pathetic240px"
+      ],
+      "album": "Dancing Nihilist",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ecec149045e4f83cce7c9c4e",
+      "uri": "spotify:track:0NDwFmgihsIRmkblqpI6BY",
+      "duration_ms": 216923
+    },
+    {
+      "played_at": "2026-12-19T19:42:17.038Z",
+      "name": "Freaking Out the Neighborhood",
+      "artists": [
+        "Mac DeMarco"
+      ],
+      "album": "2",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ecfde7feaa212a1b60a197a1",
+      "uri": "spotify:track:17L0mSvHatVjgTgBxfmyjf",
+      "duration_ms": 173888
+    },
+    {
+      "played_at": "2026-12-19T19:44:36.870Z",
+      "name": "Never Stop",
+      "artists": [
+        "ian"
+      ],
+      "album": "Valedictorian [Deluxe]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+      "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+      "duration_ms": 127872
+    },
+    {
+      "played_at": "2026-12-19T19:47:54.969Z",
+      "name": "Silver Lining",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c",
+      "uri": "spotify:track:4tyjNEHKos3lZPYAfTiMKH",
+      "duration_ms": 197533
+    },
+    {
+      "played_at": "2026-12-19T19:51:14.366Z",
+      "name": "Cigarettes out the Window",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+      "uri": "spotify:track:6QeYSvYqYUsfBzsApbjDHO",
+      "duration_ms": 198960
+    },
+    {
+      "played_at": "2026-12-19T19:59:11Z",
+      "name": "Beautiful Stranger",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
+      "uri": "spotify:track:2EDxQGcJlVi32jBCXzUZhL",
+      "duration_ms": 201266
     }
   ]
 }
