@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:53:00.809Z",
+  "updated_at": "2026-12-20T11:48:15.512Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -3393,6 +3393,439 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273cce6bab1f59b165133175d88",
       "uri": "spotify:track:7qvxFz3JodM0A7xEM7k3YD",
       "duration_ms": 237733
+    },
+    {
+      "played_at": "2026-12-20T06:57:58.576Z",
+      "name": "Paprika Parade",
+      "artists": [
+        "Ryuven Soraith"
+      ],
+      "album": "Paprika Parade",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734a984c161a7309d36d9ffe6a",
+      "uri": "spotify:track:2cAphWxUF5l0lq7mnJqmmK",
+      "duration_ms": 343062
+    },
+    {
+      "played_at": "2026-12-20T07:00:13.233Z",
+      "name": "LEGACY",
+      "artists": [
+        "PIXY"
+      ],
+      "album": "LEGACY",
+      "image": "https://i.scdn.co/image/ab67616d0000b273af3d4569bc400bda8a4dad0e",
+      "uri": "spotify:track:2jwpT2tPlP8HYVpFXfZMqM",
+      "duration_ms": 134117
+    },
+    {
+      "played_at": "2026-12-20T07:05:19.958Z",
+      "name": "HEADLOCK - Aura Version - Ultra Slowed",
+      "artists": [
+        "fvvk",
+        "Mr. Luzé",
+        "strm"
+      ],
+      "album": "HEADLOCK (Aura Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b5884ee796319e30628efbf1",
+      "uri": "spotify:track:3YRH3gkXA9Z0mRQVqeNHgH",
+      "duration_ms": 306240
+    },
+    {
+      "played_at": "2026-12-20T07:11:24.750Z",
+      "name": "Maula Mere Maula",
+      "artists": [
+        "Roop Kumar Rathod",
+        "Sayeed Quadri"
+      ],
+      "album": "Anwar",
+      "image": "https://i.scdn.co/image/ab67616d0000b27306b537ea166d7b3f3050241c",
+      "uri": "spotify:track:4CGBTtlrjZj7ydpV52cgB4",
+      "duration_ms": 364329
+    },
+    {
+      "played_at": "2026-12-20T07:16:25.202Z",
+      "name": "Little Dark Age",
+      "artists": [
+        "MGMT"
+      ],
+      "album": "Little Dark Age",
+      "image": "https://i.scdn.co/image/ab67616d0000b273872a896e7c3776d6949df476",
+      "uri": "spotify:track:2Y0iGXY6m6immVb2ktbseM",
+      "duration_ms": 299933
+    },
+    {
+      "played_at": "2026-12-20T07:19:38.814Z",
+      "name": "Arabian Nights (2019)",
+      "artists": [
+        "Will Smith"
+      ],
+      "album": "Aladdin (Original Motion Picture Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739986d69836eac008a927b032",
+      "uri": "spotify:track:6ZxPYutGhjLTrcmvcshCa4",
+      "duration_ms": 193096
+    },
+    {
+      "played_at": "2026-12-20T07:24:03.031Z",
+      "name": "No Hands (feat. Roscoe Dash & Wale)",
+      "artists": [
+        "Waka Flocka Flame",
+        "Roscoe Dash",
+        "Wale"
+      ],
+      "album": "Flockaveli",
+      "image": "https://i.scdn.co/image/fade577145599daff924bb7b28386a84f67bd1db",
+      "uri": "spotify:track:03tqyYWC9Um2ZqU0ZN849H",
+      "duration_ms": 263773
+    },
+    {
+      "played_at": "2026-12-20T07:27:59.442Z",
+      "name": "Bring Me To Life",
+      "artists": [
+        "Evanescence"
+      ],
+      "album": "Fallen",
+      "image": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+      "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp",
+      "duration_ms": 235893
+    },
+    {
+      "played_at": "2026-12-20T07:30:13.857Z",
+      "name": "Golden brown x Love Story - Slowed Orchestral Version",
+      "artists": [
+        "Witch Requiem"
+      ],
+      "album": "Golden brown x Love Story (Slowed Orchestral Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fed1a140226c8b76ecda1870",
+      "uri": "spotify:track:06ubf3NcfUTccSmOt9KK6Y",
+      "duration_ms": 133830
+    },
+    {
+      "played_at": "2026-12-20T07:34:11.540Z",
+      "name": "Poker Face",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "album": "The Fame",
+      "image": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
+      "uri": "spotify:track:5R8dQOPq8haW94K7mgERlO",
+      "duration_ms": 237200
+    },
+    {
+      "played_at": "2026-12-20T07:39:28.243Z",
+      "name": "Love Story",
+      "artists": [
+        "Indila"
+      ],
+      "album": "Mini World",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734ae8ff731c49965bf2083405",
+      "uri": "spotify:track:6nGeLlakfzlBcFdZXteDq7",
+      "duration_ms": 316280
+    },
+    {
+      "played_at": "2026-12-20T07:43:28.330Z",
+      "name": "Caribbean Blue",
+      "artists": [
+        "Enya"
+      ],
+      "album": "Shepherd Moons",
+      "image": "https://i.scdn.co/image/ab67616d0000b273feea9086fdcee8ea85e81598",
+      "uri": "spotify:track:31TAub5WKWEsVTJcdksxq7",
+      "duration_ms": 239600
+    },
+    {
+      "played_at": "2026-12-20T07:46:28.701Z",
+      "name": "Once Upon a December",
+      "artists": [
+        "Christy Altomare"
+      ],
+      "album": "Anastasia (Original Broadway Cast Recording)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273809df148e57f6c4f15849a1d",
+      "uri": "spotify:track:4W37fDymJzsqaarlKKEvcM",
+      "duration_ms": 179840
+    },
+    {
+      "played_at": "2026-12-20T07:51:27.422Z",
+      "name": "Cherub Rock - 2011 Remaster",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Siamese Dream (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735274788f34fc7656d2856dfd",
+      "uri": "spotify:track:3ow0TQVttXQF8rLckmXgRx",
+      "duration_ms": 298253
+    },
+    {
+      "played_at": "2026-12-20T07:55:47.095Z",
+      "name": "After Dark",
+      "artists": [
+        "Mr.Kitty"
+      ],
+      "album": "Time",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b492477206075438e0751176",
+      "uri": "spotify:track:2LKOHdMsL0K9KwcPRlJK2v",
+      "duration_ms": 259146
+    },
+    {
+      "played_at": "2026-12-20T08:00:42.102Z",
+      "name": "Bad Romance",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "album": "The Fame Monster (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa",
+      "uri": "spotify:track:0SiywuOBRcynK0uKGWdCnn",
+      "duration_ms": 294573
+    },
+    {
+      "played_at": "2026-12-20T08:03:28.300Z",
+      "name": "Soldier, Poet, King",
+      "artists": [
+        "The Oh Hellos"
+      ],
+      "album": "Dear Wormwood",
+      "image": "https://i.scdn.co/image/ab67616d0000b27339521e60d8d11783d9f5e3b1",
+      "uri": "spotify:track:3xtiXNDbSKxy20I7D6vFUg",
+      "duration_ms": 165673
+    },
+    {
+      "played_at": "2026-12-20T08:07:10.695Z",
+      "name": "Hellfire",
+      "artists": [
+        "Patrick Page",
+        "The Hunchback of Notre Dame Ensemble",
+        "The Hunchback of Notre Dame Choir"
+      ],
+      "album": "The Hunchback of Notre Dame (Studio Cast Recording)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c76c212941744b1e0c80134",
+      "uri": "spotify:track:4Ck28jt61FsCgIBz01uAIm",
+      "duration_ms": 221880
+    },
+    {
+      "played_at": "2026-12-20T08:11:47.931Z",
+      "name": "Into You - Slowed",
+      "artists": [
+        "Altare.alt",
+        "Eclipse"
+      ],
+      "album": "Into You",
+      "image": "https://i.scdn.co/image/ab67616d0000b27398ebea72e8c5ade4afc995c5",
+      "uri": "spotify:track:3JPgeddOgzPcIhEL1b3s9R",
+      "duration_ms": 276777
+    },
+    {
+      "played_at": "2026-12-20T08:14:30.193Z",
+      "name": "LEGACY (slowed down)",
+      "artists": [
+        "backfromparadise",
+        "PIXY"
+      ],
+      "album": "LEGACY (slowed down)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c9d72b7704967dba4fab5fe7",
+      "uri": "spotify:track:0yFLCs151QFUOufMSti5Xo",
+      "duration_ms": 161765
+    },
+    {
+      "played_at": "2026-12-20T08:18:15.061Z",
+      "name": "Confidence",
+      "artists": [
+        "Kim"
+      ],
+      "album": "Premiers pas",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
+      "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK",
+      "duration_ms": 224360
+    },
+    {
+      "played_at": "2026-12-20T08:21:24.608Z",
+      "name": "Golden Brown x Love Story - Super Slowed",
+      "artists": [
+        "rudo made it",
+        "COSKO"
+      ],
+      "album": "Golden Brown x Love Story (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a57574d23abae2297f5dfae2",
+      "uri": "spotify:track:6p8fP7kJjEyF8S5YYTXenf",
+      "duration_ms": 189048
+    },
+    {
+      "played_at": "2026-12-20T08:24:20.175Z",
+      "name": "Concertina Ballerina",
+      "artists": [
+        "Alternative Radio"
+      ],
+      "album": "Retrospect",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376a23729bda2dd5d7da84c81",
+      "uri": "spotify:track:7J3X43vYtibhBI3aIvLQL3",
+      "duration_ms": 175098
+    },
+    {
+      "played_at": "2026-12-20T08:27:30.697Z",
+      "name": "la petite fille de la mer",
+      "artists": [
+        "Dev1lHawk",
+        "xaviorthemachine",
+        "Dev1lCat"
+      ],
+      "album": "la petite fille de la mer",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734b91a79bee18a9a0364be121",
+      "uri": "spotify:track:2Z5RLz4TFRpwQWHAeOfbL1",
+      "duration_ms": 189988
+    },
+    {
+      "played_at": "2026-12-20T08:28:45.096Z",
+      "name": "Ain't In LA - Slowed",
+      "artists": [
+        "Elliot Sutton"
+      ],
+      "album": "Ain't In LA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e0bc10762de3af4831edb54c",
+      "uri": "spotify:track:2tYgfv8vXksOAMnXHKh3k9",
+      "duration_ms": 73859
+    },
+    {
+      "played_at": "2026-12-20T08:31:30.190Z",
+      "name": "Aníron",
+      "artists": [
+        "Enya"
+      ],
+      "album": "The Very Best of Enya (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27300eb2ae54531e85e525d611c",
+      "uri": "spotify:track:0vDwe7rbzdVeGsfelTTrG5",
+      "duration_ms": 164613
+    },
+    {
+      "played_at": "2026-12-20T08:35:06.791Z",
+      "name": "The Phantom of the Opera",
+      "artists": [
+        "Emmy Rossum",
+        "Andrew Lloyd Webber",
+        "Gerard Butler"
+      ],
+      "album": "The Phantom of the Opera (Original Motion Picture Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27357384e5e188b53c3dccbaa88",
+      "uri": "spotify:track:3oPiyTWNUPODOXfXMSXwB2",
+      "duration_ms": 216133
+    },
+    {
+      "played_at": "2026-12-20T08:39:14.587Z",
+      "name": "You Know You Like It",
+      "artists": [
+        "DJ Snake",
+        "AlunaGeorge"
+      ],
+      "album": "You Know You Like It",
+      "image": "https://i.scdn.co/image/ab67616d0000b273567a71695181017949f14f99",
+      "uri": "spotify:track:57kR5SniQIbsbVoIjjOUDa",
+      "duration_ms": 247266
+    },
+    {
+      "played_at": "2026-12-20T08:43:56.184Z",
+      "name": "Poker Face - Slowed + Reverb",
+      "artists": [
+        "skyemane"
+      ],
+      "album": "Poker Face (Slowed + Reverb)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731145a7153ece10581a8b17f6",
+      "uri": "spotify:track:6A0GIIT2sbgWyfY9cfzUJ8",
+      "duration_ms": 281091
+    },
+    {
+      "played_at": "2026-12-20T08:45:50.141Z",
+      "name": "MONTAGEM ALQUIMIA - SLOWED",
+      "artists": [
+        "h6itam",
+        "n7san7os",
+        "Mc Menor Do Alvorada"
+      ],
+      "album": "MONTAGEM ALQUIMIA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1756c238f0e241ca722052b",
+      "uri": "spotify:track:0vmFuEhyHR8SbOhDFq021Y",
+      "duration_ms": 113465
+    },
+    {
+      "played_at": "2026-12-20T08:48:55.780Z",
+      "name": "Stereo Love",
+      "artists": [
+        "Edward Maya",
+        "Vika Jigulina"
+      ],
+      "album": "Stereo Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b273695991d6f4a544a05df4c1c0",
+      "uri": "spotify:track:11Iv8RCFmeImLOpaHYxKb4",
+      "duration_ms": 185120
+    },
+    {
+      "played_at": "2026-12-20T08:50:51.234Z",
+      "name": "Stray.wav (slowed)",
+      "artists": [
+        "$undown"
+      ],
+      "album": "Stray.wav (slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732be4642633db3f5b1361dc5f",
+      "uri": "spotify:track:7rF8OPrkBtHPWy6nAW93iQ",
+      "duration_ms": 115006
+    },
+    {
+      "played_at": "2026-12-20T08:54:30.380Z",
+      "name": "Legendary Lovers x Save Me",
+      "artists": [
+        "1ly9",
+        "yoilya",
+        "Arya"
+      ],
+      "album": "Legendary Lovers x Save Me",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d8eaf177d1bb000232bcbb7e",
+      "uri": "spotify:track:6o2JIpWUoHcGgMiJ83pWNX",
+      "duration_ms": 218598
+    },
+    {
+      "played_at": "2026-12-20T08:58:49.977Z",
+      "name": "Hijo de la Luna",
+      "artists": [
+        "Mecano"
+      ],
+      "album": "Entre el Cielo y el Suelo (Bonus Tracks Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27324391b27b1f7a0e421e178f2",
+      "uri": "spotify:track:7g3g2sqevicvurLTZ75JTA",
+      "duration_ms": 259146
+    },
+    {
+      "played_at": "2026-12-20T09:02:30.375Z",
+      "name": "UNETHICAL",
+      "artists": [
+        "Faouzia"
+      ],
+      "album": "FILM NOIR",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736224a61efd4fe783c1832bd7",
+      "uri": "spotify:track:7G8EmDx7L5zRHb6rBJDqEG",
+      "duration_ms": 219864
+    },
+    {
+      "played_at": "2026-12-20T09:04:05.369Z",
+      "name": "Wyw my sweetie #JerseyClub - Slowed",
+      "artists": [
+        "nissi",
+        "25Hzz"
+      ],
+      "album": "Wyw my sweetie #JerseyClub",
+      "image": "https://i.scdn.co/image/ab67616d0000b27350432a9b2b84007b3a7116c6",
+      "uri": "spotify:track:3YXG57Sbn1ZXKi4TWCgpJ0",
+      "duration_ms": 94513
+    },
+    {
+      "played_at": "2026-12-20T09:09:56.466Z",
+      "name": "Titli",
+      "artists": [
+        "Vishal-Shekhar",
+        "Chinmayi",
+        "Gopi Sundar",
+        "Amitabh Bhattacharya",
+        "Charulatha Mani",
+        "Madhumitha Mani"
+      ],
+      "album": "Chennai Express",
+      "image": "https://i.scdn.co/image/ab67616d0000b27394c54b0918e86cb477b594f4",
+      "uri": "spotify:track:1mEpeKvjH9T6acliz2GI3D",
+      "duration_ms": 350617
     }
   ]
 }

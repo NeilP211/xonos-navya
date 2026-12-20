@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:53:00.299Z",
+  "generated_at": "2026-12-20T11:48:15.208Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -192,6 +192,18 @@
         },
         {
           "rank": 16,
+          "name": "Ain't In LA",
+          "artists": [
+            "ADÉLA"
+          ],
+          "album": "PRIMA",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+          "uri": "spotify:track:6U9VpmP3dEinuezxCJ2Zg9",
+          "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+          "duration_ms": 184927
+        },
+        {
+          "rank": 17,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -203,7 +215,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Music To Watch Boys To",
           "artists": [
             "Lana Del Rey"
@@ -213,18 +225,6 @@
           "uri": "spotify:track:34rRFl0bz9PocxWuO2ca5J",
           "url": "https://open.spotify.com/track/34rRFl0bz9PocxWuO2ca5J",
           "duration_ms": 290625
-        },
-        {
-          "rank": 18,
-          "name": "Ain't In LA",
-          "artists": [
-            "ADÉLA"
-          ],
-          "album": "PRIMA",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-          "uri": "spotify:track:6U9VpmP3dEinuezxCJ2Zg9",
-          "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-          "duration_ms": 184927
         },
         {
           "rank": 19,
@@ -266,42 +266,6 @@
         },
         {
           "rank": 22,
-          "name": "СВЕТЛАНА!",
-          "artists": [
-            "NEXTIME"
-          ],
-          "album": "БРИЛЛИАНТОВЫЙ АЛЬБОМ",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ebd66692e7ca930c1186aaa7",
-          "uri": "spotify:track:7gkAHRs4s3TgPBnDQtb4Li",
-          "url": "https://open.spotify.com/track/7gkAHRs4s3TgPBnDQtb4Li",
-          "duration_ms": 96000
-        },
-        {
-          "rank": 23,
-          "name": "Warm Company",
-          "artists": [
-            "Kings of Leon"
-          ],
-          "album": "O My Beloved",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
-          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
-          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
-          "duration_ms": 217483
-        },
-        {
-          "rank": 24,
-          "name": "Love",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Lust For Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-          "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
-          "url": "https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG",
-          "duration_ms": 272742
-        },
-        {
-          "rank": 25,
           "name": "Chained To The Rhythm",
           "artists": [
             "Katy Perry",
@@ -314,7 +278,55 @@
           "duration_ms": 237733
         },
         {
+          "rank": 23,
+          "name": "СВЕТЛАНА!",
+          "artists": [
+            "NEXTIME"
+          ],
+          "album": "БРИЛЛИАНТОВЫЙ АЛЬБОМ",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ebd66692e7ca930c1186aaa7",
+          "uri": "spotify:track:7gkAHRs4s3TgPBnDQtb4Li",
+          "url": "https://open.spotify.com/track/7gkAHRs4s3TgPBnDQtb4Li",
+          "duration_ms": 96000
+        },
+        {
+          "rank": 24,
+          "name": "Warm Company",
+          "artists": [
+            "Kings of Leon"
+          ],
+          "album": "O My Beloved",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ce4753274ffc86ec6e4dcc9c",
+          "uri": "spotify:track:7nYQd2un70di6KFsQLchYY",
+          "url": "https://open.spotify.com/track/7nYQd2un70di6KFsQLchYY",
+          "duration_ms": 217483
+        },
+        {
+          "rank": 25,
+          "name": "Love",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
+          "url": "https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG",
+          "duration_ms": 272742
+        },
+        {
           "rank": 26,
+          "name": "Bring Me To Life",
+          "artists": [
+            "Evanescence"
+          ],
+          "album": "Fallen",
+          "image": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+          "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp",
+          "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+          "duration_ms": 235893
+        },
+        {
+          "rank": 27,
           "name": "Nola 09",
           "artists": [
             "POODEE"
@@ -326,7 +338,7 @@
           "duration_ms": 161687
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Criminal",
           "artists": [
             "Britney Spears"
@@ -338,7 +350,7 @@
           "duration_ms": 225080
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "13 Beaches",
           "artists": [
             "Lana Del Rey"
@@ -348,18 +360,6 @@
           "uri": "spotify:track:3ZKRAzNAsiJrBGUM2BX9av",
           "url": "https://open.spotify.com/track/3ZKRAzNAsiJrBGUM2BX9av",
           "duration_ms": 295569
-        },
-        {
-          "rank": 29,
-          "name": "Bring Me To Life",
-          "artists": [
-            "Evanescence"
-          ],
-          "album": "Fallen",
-          "image": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
-          "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp",
-          "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
-          "duration_ms": 235893
         },
         {
           "rank": 30,
@@ -497,90 +497,6 @@
         },
         {
           "rank": 41,
-          "name": "3.5",
-          "artists": [
-            "ian"
-          ],
-          "album": "Goodbye Horses",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
-          "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
-          "url": "https://open.spotify.com/track/6YvCWIlMBJgQEm6i0POVbZ",
-          "duration_ms": 156444
-        },
-        {
-          "rank": 42,
-          "name": "Happiness is a butterfly",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Norman Fucking Rockwell!",
-          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
-          "uri": "spotify:track:3lG6OtGDsYAOALxEmubQQm",
-          "url": "https://open.spotify.com/track/3lG6OtGDsYAOALxEmubQQm",
-          "duration_ms": 272485
-        },
-        {
-          "rank": 43,
-          "name": "Dark Paradise",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:48ae9wfgrP5ArdRpMiBTQo",
-          "url": "https://open.spotify.com/track/48ae9wfgrP5ArdRpMiBTQo",
-          "duration_ms": 243173
-        },
-        {
-          "rank": 44,
-          "name": "How to disappear",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Norman Fucking Rockwell!",
-          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
-          "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
-          "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
-          "duration_ms": 228071
-        },
-        {
-          "rank": 45,
-          "name": "Say Yes To Heaven",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Say Yes To Heaven",
-          "image": "https://i.scdn.co/image/ab67616d0000b273aa27708d07f49c82ff0d0dae",
-          "uri": "spotify:track:6GGtHZgBycCgGBUhZo81xe",
-          "url": "https://open.spotify.com/track/6GGtHZgBycCgGBUhZo81xe",
-          "duration_ms": 209156
-        },
-        {
-          "rank": 46,
-          "name": "Mariners Apartment Complex",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Norman Fucking Rockwell!",
-          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
-          "uri": "spotify:track:6OG05bPAwUuV3OMvy2Vy1P",
-          "url": "https://open.spotify.com/track/6OG05bPAwUuV3OMvy2Vy1P",
-          "duration_ms": 247150
-        },
-        {
-          "rank": 47,
-          "name": "Living Legend",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Blue Banisters",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
-          "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9",
-          "url": "https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9",
-          "duration_ms": 241426
-        },
-        {
-          "rank": 48,
           "name": "No Hands (feat. Roscoe Dash & Wale)",
           "artists": [
             "Waka Flocka Flame",
@@ -592,6 +508,90 @@
           "uri": "spotify:track:03tqyYWC9Um2ZqU0ZN849H",
           "url": "https://open.spotify.com/track/03tqyYWC9Um2ZqU0ZN849H",
           "duration_ms": 263773
+        },
+        {
+          "rank": 42,
+          "name": "3.5",
+          "artists": [
+            "ian"
+          ],
+          "album": "Goodbye Horses",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
+          "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
+          "url": "https://open.spotify.com/track/6YvCWIlMBJgQEm6i0POVbZ",
+          "duration_ms": 156444
+        },
+        {
+          "rank": 43,
+          "name": "Happiness is a butterfly",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:3lG6OtGDsYAOALxEmubQQm",
+          "url": "https://open.spotify.com/track/3lG6OtGDsYAOALxEmubQQm",
+          "duration_ms": 272485
+        },
+        {
+          "rank": 44,
+          "name": "Dark Paradise",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:48ae9wfgrP5ArdRpMiBTQo",
+          "url": "https://open.spotify.com/track/48ae9wfgrP5ArdRpMiBTQo",
+          "duration_ms": 243173
+        },
+        {
+          "rank": 45,
+          "name": "How to disappear",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
+          "url": "https://open.spotify.com/track/4qUtC2BwFC154Ha8YQRrkk",
+          "duration_ms": 228071
+        },
+        {
+          "rank": 46,
+          "name": "Say Yes To Heaven",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Say Yes To Heaven",
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa27708d07f49c82ff0d0dae",
+          "uri": "spotify:track:6GGtHZgBycCgGBUhZo81xe",
+          "url": "https://open.spotify.com/track/6GGtHZgBycCgGBUhZo81xe",
+          "duration_ms": 209156
+        },
+        {
+          "rank": 47,
+          "name": "Mariners Apartment Complex",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:6OG05bPAwUuV3OMvy2Vy1P",
+          "url": "https://open.spotify.com/track/6OG05bPAwUuV3OMvy2Vy1P",
+          "duration_ms": 247150
+        },
+        {
+          "rank": 48,
+          "name": "Living Legend",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Blue Banisters",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
+          "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9",
+          "url": "https://open.spotify.com/track/6pZ9Nj3vzj1RW4ZkR9GcQ9",
+          "duration_ms": 241426
         },
         {
           "rank": 49,
