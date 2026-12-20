@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:46:08.262Z",
+  "generated_at": "2026-12-20T04:10:44.992Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1122,18 +1122,6 @@
         },
         {
           "rank": 28,
-          "name": "No One Else",
-          "artists": [
-            "prodshushy"
-          ],
-          "album": "No One Else",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d430589d91f6bb173b8919ac",
-          "uri": "spotify:track:6s1VdTHArVYds71eXKlwco",
-          "url": "https://open.spotify.com/track/6s1VdTHArVYds71eXKlwco",
-          "duration_ms": 162593
-        },
-        {
-          "rank": 29,
           "name": "Around the World (La La La La La)",
           "artists": [
             "A Touch Of Class"
@@ -1143,6 +1131,18 @@
           "uri": "spotify:track:6inVHhmG2qEhwFR2eiWXjH",
           "url": "https://open.spotify.com/track/6inVHhmG2qEhwFR2eiWXjH",
           "duration_ms": 215506
+        },
+        {
+          "rank": 29,
+          "name": "No One Else",
+          "artists": [
+            "prodshushy"
+          ],
+          "album": "No One Else",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d430589d91f6bb173b8919ac",
+          "uri": "spotify:track:6s1VdTHArVYds71eXKlwco",
+          "url": "https://open.spotify.com/track/6s1VdTHArVYds71eXKlwco",
+          "duration_ms": 162593
         },
         {
           "rank": 30,
@@ -1578,6 +1578,14 @@
         },
         {
           "rank": 22,
+          "name": "Mckyyy",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
+          "genres": [],
+          "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
+          "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
+        },
+        {
+          "rank": 23,
           "name": "Metro Boomin",
           "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
           "genres": [],
@@ -1585,7 +1593,7 @@
           "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Childish Gambino",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
           "genres": [],
@@ -1593,7 +1601,7 @@
           "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
@@ -1601,20 +1609,12 @@
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Saint Avangeline",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7b6bba0b33fb131c21fc521d",
           "genres": [],
           "uri": "spotify:artist:0j49VqyyFRbclqg8Jv3Sdq",
           "url": "https://open.spotify.com/artist/0j49VqyyFRbclqg8Jv3Sdq"
-        },
-        {
-          "rank": 26,
-          "name": "Mckyyy",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
-          "genres": [],
-          "uri": "spotify:artist:1Y5AYn8VTrTR3f8HXQQQug",
-          "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
         },
         {
           "rank": 27,
