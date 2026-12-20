@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T04:10:45.093Z",
-  "is_playing": false,
+  "updated_at": "2026-12-20T06:53:01.065Z",
+  "is_playing": true,
   "track": {
-    "name": "Beautiful Stranger",
+    "name": "Paprika Parade",
     "artists": [
-      "Laufey"
+      "Ryuven Soraith"
     ],
-    "album": "Everything I Know About Love",
-    "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
-    "uri": "spotify:track:2EDxQGcJlVi32jBCXzUZhL"
+    "album": "Paprika Parade",
+    "image": "https://i.scdn.co/image/ab67616d0000b2734a984c161a7309d36d9ffe6a",
+    "uri": "spotify:track:2cAphWxUF5l0lq7mnJqmmK"
   },
-  "played_at": "2026-12-19T19:59:11Z"
+  "played_at": "2026-12-20T06:53:01.065Z"
 }

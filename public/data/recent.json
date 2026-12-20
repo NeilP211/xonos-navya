@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:10:45.058Z",
+  "updated_at": "2026-12-20T06:53:00.809Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -3250,6 +3250,149 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
       "uri": "spotify:track:2EDxQGcJlVi32jBCXzUZhL",
       "duration_ms": 201266
+    },
+    {
+      "played_at": "2026-12-19T21:51:15.186Z",
+      "name": "Beautiful Stranger",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Everything I Know About Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b27377b9aeb46d46a39699ac4b77",
+      "uri": "spotify:track:2EDxQGcJlVi32jBCXzUZhL",
+      "duration_ms": 201266
+    },
+    {
+      "played_at": "2026-12-20T06:17:12.456Z",
+      "name": "around the world (la la la la la) - slowed + reverb",
+      "artists": [
+        "slō",
+        "twilight",
+        "Tazzy"
+      ],
+      "album": "around the world (la la la la la) - slowed + reverb",
+      "image": "https://i.scdn.co/image/ab67616d0000b27307d606dba6a4592bcf05b28c",
+      "uri": "spotify:track:2NCFzAtWAMhHePWUdNFLHD",
+      "duration_ms": 252801
+    },
+    {
+      "played_at": "2026-12-20T06:20:08.118Z",
+      "name": "Paparazzi (Dubstep) - Slowed",
+      "artists": [
+        "Alximo"
+      ],
+      "album": "Paparazzi (Dubstep)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273887de326a29ecd55f723cca5",
+      "uri": "spotify:track:2MRl1sh8zwa7kh4YeG7g6e",
+      "duration_ms": 175126
+    },
+    {
+      "played_at": "2026-12-20T06:24:40.815Z",
+      "name": "HEADLOCK - Aura Version - Super Slowed",
+      "artists": [
+        "fvvk",
+        "Mr. Luzé",
+        "strm"
+      ],
+      "album": "HEADLOCK (Aura Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b5884ee796319e30628efbf1",
+      "uri": "spotify:track:5L9c1hIY2sCAXKCbVNWowQ",
+      "duration_ms": 272216
+    },
+    {
+      "played_at": "2026-12-20T06:26:47.214Z",
+      "name": "party addict",
+      "artists": [
+        "kets4eki",
+        "Nosgov",
+        "kojo"
+      ],
+      "album": "party addict",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d07b16315633bdf875cf0b66",
+      "uri": "spotify:track:0i5Lv2pnFSqZopukoniHcv",
+      "duration_ms": 125861
+    },
+    {
+      "played_at": "2026-12-20T06:30:02.383Z",
+      "name": "E.T. - Dubstep (Slowed)",
+      "artists": [
+        "DRKZN",
+        "DXMND",
+        "REBXL",
+        "Novaya"
+      ],
+      "album": "E.T. (Dubstep)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c098f376304056f5082125a4",
+      "uri": "spotify:track:7BO9oS3vhYqQvFKRAdAPLS",
+      "duration_ms": 194691
+    },
+    {
+      "played_at": "2026-12-20T06:34:12.104Z",
+      "name": "Monster",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "album": "The Fame Monster (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa",
+      "uri": "spotify:track:2WgyOP8Z1D6GQYumCwH4Dk",
+      "duration_ms": 249280
+    },
+    {
+      "played_at": "2026-12-20T06:37:17.618Z",
+      "name": "Ain't In LA",
+      "artists": [
+        "ADÉLA"
+      ],
+      "album": "Ain't In LA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
+      "uri": "spotify:track:02HyFYmpzt02VJ8k0CqxKj",
+      "duration_ms": 184927
+    },
+    {
+      "played_at": "2026-12-20T06:41:26.562Z",
+      "name": "Golden Brown - Slowed Down Version",
+      "artists": [
+        "The Stranglers"
+      ],
+      "album": "Golden Brown",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730cf70d72827e4304c0e5a551",
+      "uri": "spotify:track:612bl0KHzyyxEhPzuMqM6e",
+      "duration_ms": 248494
+    },
+    {
+      "played_at": "2026-12-20T06:45:11.101Z",
+      "name": "Drag Path",
+      "artists": [
+        "Twenty One Pilots"
+      ],
+      "album": "Drag Path",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b5b991fd65053a3acb8c2db2",
+      "uri": "spotify:track:0TlcczkVTGpinpkGJpT81L",
+      "duration_ms": 224000
+    },
+    {
+      "played_at": "2026-12-20T06:48:16.801Z",
+      "name": "army dreamers - instrumental",
+      "artists": [
+        "no/vox",
+        "karaokey"
+      ],
+      "album": "army dreamers (instrumental)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739702b6beba675b854419a0a5",
+      "uri": "spotify:track:0zfxr9qjkUKyx4ZDTpRrf1",
+      "duration_ms": 185260
+    },
+    {
+      "played_at": "2026-12-20T06:52:15.092Z",
+      "name": "Chained To The Rhythm",
+      "artists": [
+        "Katy Perry",
+        "Skip Marley"
+      ],
+      "album": "Witness (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cce6bab1f59b165133175d88",
+      "uri": "spotify:track:7qvxFz3JodM0A7xEM7k3YD",
+      "duration_ms": 237733
     }
   ]
 }
