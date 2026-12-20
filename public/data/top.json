@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:00:05.750Z",
+  "generated_at": "2026-12-20T21:15:39.125Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -120,18 +120,6 @@
         },
         {
           "rank": 10,
-          "name": "Save Me",
-          "artists": [
-            "Chief Keef"
-          ],
-          "album": "The Leek (Vol. 1)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
-          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
-          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
-          "duration_ms": 214439
-        },
-        {
-          "rank": 11,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -141,6 +129,18 @@
           "uri": "spotify:track:36RLpWj2hzT7SFUMQSZfst",
           "url": "https://open.spotify.com/track/36RLpWj2hzT7SFUMQSZfst",
           "duration_ms": 286253
+        },
+        {
+          "rank": 11,
+          "name": "Save Me",
+          "artists": [
+            "Chief Keef"
+          ],
+          "album": "The Leek (Vol. 1)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
+          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
+          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
+          "duration_ms": 214439
         },
         {
           "rank": 12,
@@ -266,19 +266,6 @@
         },
         {
           "rank": 22,
-          "name": "Chained To The Rhythm",
-          "artists": [
-            "Katy Perry",
-            "Skip Marley"
-          ],
-          "album": "Witness (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273cce6bab1f59b165133175d88",
-          "uri": "spotify:track:7qvxFz3JodM0A7xEM7k3YD",
-          "url": "https://open.spotify.com/track/7qvxFz3JodM0A7xEM7k3YD",
-          "duration_ms": 237733
-        },
-        {
-          "rank": 23,
           "name": "СВЕТЛАНА!",
           "artists": [
             "NEXTIME"
@@ -290,7 +277,7 @@
           "duration_ms": 96000
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Warm Company",
           "artists": [
             "Kings of Leon"
@@ -302,7 +289,7 @@
           "duration_ms": 217483
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Love",
           "artists": [
             "Lana Del Rey"
@@ -312,6 +299,19 @@
           "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
           "url": "https://open.spotify.com/track/2Kerz9H9IejzeIpjhDJoYG",
           "duration_ms": 272742
+        },
+        {
+          "rank": 25,
+          "name": "Chained To The Rhythm",
+          "artists": [
+            "Katy Perry",
+            "Skip Marley"
+          ],
+          "album": "Witness (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cce6bab1f59b165133175d88",
+          "uri": "spotify:track:7qvxFz3JodM0A7xEM7k3YD",
+          "url": "https://open.spotify.com/track/7qvxFz3JodM0A7xEM7k3YD",
+          "duration_ms": 237733
         },
         {
           "rank": 26,
@@ -327,18 +327,6 @@
         },
         {
           "rank": 27,
-          "name": "Nola 09",
-          "artists": [
-            "POODEE"
-          ],
-          "album": "Nola 09",
-          "image": "https://i.scdn.co/image/ab67616d0000b27354fde39692a723c3205b128e",
-          "uri": "spotify:track:0xFbofR7hCdyS29ooMHP1P",
-          "url": "https://open.spotify.com/track/0xFbofR7hCdyS29ooMHP1P",
-          "duration_ms": 161687
-        },
-        {
-          "rank": 28,
           "name": "Criminal",
           "artists": [
             "Britney Spears"
@@ -350,7 +338,7 @@
           "duration_ms": 225080
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "13 Beaches",
           "artists": [
             "Lana Del Rey"
@@ -362,19 +350,7 @@
           "duration_ms": 295569
         },
         {
-          "rank": 30,
-          "name": "1979",
-          "artists": [
-            "The Smashing Pumpkins"
-          ],
-          "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
-          "uri": "spotify:track:0jiEKj0fXevcv46JXUdcKh",
-          "url": "https://open.spotify.com/track/0jiEKj0fXevcv46JXUdcKh",
-          "duration_ms": 266197
-        },
-        {
-          "rank": 31,
+          "rank": 29,
           "name": "The Other Woman",
           "artists": [
             "Lana Del Rey"
@@ -386,7 +362,7 @@
           "duration_ms": 181960
         },
         {
-          "rank": 32,
+          "rank": 30,
           "name": "Ultraviolence",
           "artists": [
             "Lana Del Rey"
@@ -398,7 +374,7 @@
           "duration_ms": 251480
         },
         {
-          "rank": 33,
+          "rank": 31,
           "name": "Freak",
           "artists": [
             "Lana Del Rey"
@@ -410,7 +386,7 @@
           "duration_ms": 295093
         },
         {
-          "rank": 34,
+          "rank": 32,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -422,20 +398,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 35,
-          "name": "Golden Brown - Female Version",
-          "artists": [
-            "rudo made it",
-            "COSKO"
-          ],
-          "album": "Golden Brown (Female Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737fb92f453a566f78adc8d727",
-          "uri": "spotify:track:65uk4vczVKzAc32w3wvhtJ",
-          "url": "https://open.spotify.com/track/65uk4vczVKzAc32w3wvhtJ",
-          "duration_ms": 165096
-        },
-        {
-          "rank": 36,
+          "rank": 33,
           "name": "White Feather Hawk Tail Deer Hunter",
           "artists": [
             "Lana Del Rey"
@@ -447,7 +410,7 @@
           "duration_ms": 234049
         },
         {
-          "rank": 37,
+          "rank": 34,
           "name": "SMOKE IT OFF!",
           "artists": [
             "Lumi Athena",
@@ -460,7 +423,7 @@
           "duration_ms": 117528
         },
         {
-          "rank": 38,
+          "rank": 35,
           "name": "Norman fucking Rockwell",
           "artists": [
             "Lana Del Rey"
@@ -472,7 +435,7 @@
           "duration_ms": 248934
         },
         {
-          "rank": 39,
+          "rank": 36,
           "name": "The Blackest Day",
           "artists": [
             "Lana Del Rey"
@@ -484,7 +447,7 @@
           "duration_ms": 365760
         },
         {
-          "rank": 40,
+          "rank": 37,
           "name": "West Coast",
           "artists": [
             "Lana Del Rey"
@@ -496,7 +459,7 @@
           "duration_ms": 256760
         },
         {
-          "rank": 41,
+          "rank": 38,
           "name": "No Hands (feat. Roscoe Dash & Wale)",
           "artists": [
             "Waka Flocka Flame",
@@ -510,7 +473,32 @@
           "duration_ms": 263773
         },
         {
-          "rank": 42,
+          "rank": 39,
+          "name": "Nola 09",
+          "artists": [
+            "POODEE"
+          ],
+          "album": "Nola 09",
+          "image": "https://i.scdn.co/image/ab67616d0000b27354fde39692a723c3205b128e",
+          "uri": "spotify:track:0xFbofR7hCdyS29ooMHP1P",
+          "url": "https://open.spotify.com/track/0xFbofR7hCdyS29ooMHP1P",
+          "duration_ms": 161687
+        },
+        {
+          "rank": 40,
+          "name": "Golden Brown - Female Version",
+          "artists": [
+            "rudo made it",
+            "COSKO"
+          ],
+          "album": "Golden Brown (Female Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737fb92f453a566f78adc8d727",
+          "uri": "spotify:track:65uk4vczVKzAc32w3wvhtJ",
+          "url": "https://open.spotify.com/track/65uk4vczVKzAc32w3wvhtJ",
+          "duration_ms": 165096
+        },
+        {
+          "rank": 41,
           "name": "3.5",
           "artists": [
             "ian"
@@ -522,7 +510,7 @@
           "duration_ms": 156444
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "Happiness is a butterfly",
           "artists": [
             "Lana Del Rey"
@@ -534,7 +522,7 @@
           "duration_ms": 272485
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "Dark Paradise",
           "artists": [
             "Lana Del Rey"
@@ -546,7 +534,7 @@
           "duration_ms": 243173
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "How to disappear",
           "artists": [
             "Lana Del Rey"
@@ -558,7 +546,7 @@
           "duration_ms": 228071
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "Say Yes To Heaven",
           "artists": [
             "Lana Del Rey"
@@ -570,7 +558,7 @@
           "duration_ms": 209156
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Mariners Apartment Complex",
           "artists": [
             "Lana Del Rey"
@@ -582,7 +570,7 @@
           "duration_ms": 247150
         },
         {
-          "rank": 48,
+          "rank": 47,
           "name": "Living Legend",
           "artists": [
             "Lana Del Rey"
@@ -594,7 +582,7 @@
           "duration_ms": 241426
         },
         {
-          "rank": 49,
+          "rank": 48,
           "name": "Tulsa Jesus Freak",
           "artists": [
             "Lana Del Rey"
@@ -604,6 +592,18 @@
           "uri": "spotify:track:0hyImI8JaWONOrzKH7kJsC",
           "url": "https://open.spotify.com/track/0hyImI8JaWONOrzKH7kJsC",
           "duration_ms": 215673
+        },
+        {
+          "rank": 49,
+          "name": "1979",
+          "artists": [
+            "The Smashing Pumpkins"
+          ],
+          "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f04ed92dca9611bdcd3120b3",
+          "uri": "spotify:track:0jiEKj0fXevcv46JXUdcKh",
+          "url": "https://open.spotify.com/track/0jiEKj0fXevcv46JXUdcKh",
+          "duration_ms": 266197
         },
         {
           "rank": 50,

@@ -1,19 +1,14 @@
 {
-  "updated_at": "2026-12-20T17:00:05.941Z",
+  "updated_at": "2026-12-20T21:15:39.486Z",
   "is_playing": false,
   "track": {
-    "name": "Titli",
+    "name": "Gardener of Eden",
     "artists": [
-      "Vishal-Shekhar",
-      "Chinmayi",
-      "Gopi Sundar",
-      "Amitabh Bhattacharya",
-      "Charulatha Mani",
-      "Madhumitha Mani"
+      "Saint Avangeline"
     ],
-    "album": "Chennai Express",
-    "image": "https://i.scdn.co/image/ab67616d0000b27394c54b0918e86cb477b594f4",
-    "uri": "spotify:track:1mEpeKvjH9T6acliz2GI3D"
+    "album": "Gardener of Eden",
+    "image": "https://i.scdn.co/image/ab67616d0000b27327b470ee2ad6b70fa4c73c34",
+    "uri": "spotify:track:3PjrucNPcGVFewn81YJ0EW"
   },
-  "played_at": "2026-12-20T09:09:56.466Z"
+  "played_at": "2026-12-20T09:14:28.839Z"
 }
