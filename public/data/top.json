@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:45:12.159Z",
+  "generated_at": "2026-12-20T17:00:05.750Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -2530,19 +2530,19 @@
         },
         {
           "rank": 12,
-          "name": "Eyedress",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb1693f731eacb1e3f294a120",
-          "genres": [],
-          "uri": "spotify:artist:3XxNRirzbjfLdDli06zMaB",
-          "url": "https://open.spotify.com/artist/3XxNRirzbjfLdDli06zMaB"
-        },
-        {
-          "rank": 13,
           "name": "Katy Perry",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb2fc60388e7581b878a2a4a8",
           "genres": [],
           "uri": "spotify:artist:6jJ0s89eD6GaHleKKya26X",
           "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        },
+        {
+          "rank": 13,
+          "name": "Eyedress",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb1693f731eacb1e3f294a120",
+          "genres": [],
+          "uri": "spotify:artist:3XxNRirzbjfLdDli06zMaB",
+          "url": "https://open.spotify.com/artist/3XxNRirzbjfLdDli06zMaB"
         },
         {
           "rank": 14,
@@ -2570,19 +2570,19 @@
         },
         {
           "rank": 17,
-          "name": "Indila",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb6cd07d169e7e2ec94193a1d2",
-          "genres": [],
-          "uri": "spotify:artist:0FEJqmeLRzsXj8hgcZaAyB",
-          "url": "https://open.spotify.com/artist/0FEJqmeLRzsXj8hgcZaAyB"
-        },
-        {
-          "rank": 18,
           "name": "ian",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
           "genres": [],
           "uri": "spotify:artist:23hzc59PkIUau13dqXx5Ef",
           "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
+        },
+        {
+          "rank": 18,
+          "name": "Indila",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb6cd07d169e7e2ec94193a1d2",
+          "genres": [],
+          "uri": "spotify:artist:0FEJqmeLRzsXj8hgcZaAyB",
+          "url": "https://open.spotify.com/artist/0FEJqmeLRzsXj8hgcZaAyB"
         },
         {
           "rank": 19,
@@ -2642,14 +2642,6 @@
         },
         {
           "rank": 26,
-          "name": "Rich Amiri",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
-          "genres": [],
-          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
-          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
-        },
-        {
-          "rank": 27,
           "name": "Mckyyy",
           "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
           "genres": [],
@@ -2657,15 +2649,15 @@
           "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
         },
         {
-          "rank": 28,
-          "name": "SZA",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebfd0a9fb6c252a3ba44079acf",
+          "rank": 27,
+          "name": "Rich Amiri",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
           "genres": [],
-          "uri": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP",
-          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
+          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Enya",
           "image": "https://i.scdn.co/image/ab6761610000e5eb9ce996547e0b307c94f662e6",
           "genres": [],
@@ -2673,7 +2665,7 @@
           "url": "https://open.spotify.com/artist/6uothxMWeLWIhsGeF7cyo4"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Ennio Morricone",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd0430d67cd189b4b54dcf6f9",
           "genres": [],
@@ -2681,12 +2673,20 @@
           "url": "https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C"
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "TOMORROW X TOGETHER",
           "image": "https://i.scdn.co/image/ab6761610000e5eb9759eb2534e0b97fbb93f471",
           "genres": [],
           "uri": "spotify:artist:0ghlgldX5Dd6720Q3qFyQB",
           "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+        },
+        {
+          "rank": 31,
+          "name": "SZA",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebfd0a9fb6c252a3ba44079acf",
+          "genres": [],
+          "uri": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP",
+          "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
         },
         {
           "rank": 32,
