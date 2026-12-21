@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:15:39.125Z",
+  "generated_at": "2026-12-21T04:41:21.040Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -120,18 +120,6 @@
         },
         {
           "rank": 10,
-          "name": "Born To Die",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:36RLpWj2hzT7SFUMQSZfst",
-          "url": "https://open.spotify.com/track/36RLpWj2hzT7SFUMQSZfst",
-          "duration_ms": 286253
-        },
-        {
-          "rank": 11,
           "name": "Save Me",
           "artists": [
             "Chief Keef"
@@ -141,6 +129,18 @@
           "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
           "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
           "duration_ms": 214439
+        },
+        {
+          "rank": 11,
+          "name": "Born To Die",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:36RLpWj2hzT7SFUMQSZfst",
+          "url": "https://open.spotify.com/track/36RLpWj2hzT7SFUMQSZfst",
+          "duration_ms": 286253
         },
         {
           "rank": 12,
@@ -717,6 +717,14 @@
         },
         {
           "rank": 13,
+          "name": "The Marías",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
+          "genres": [],
+          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        },
+        {
+          "rank": 14,
           "name": "A$AP Rocky",
           "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
           "genres": [],
@@ -724,7 +732,7 @@
           "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Ayesha Erotica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb504d26793b7f34f99506c3db",
           "genres": [],
@@ -732,7 +740,7 @@
           "url": "https://open.spotify.com/artist/7M5pDtJpCdnftEQZtczYco"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Stan Getz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
           "genres": [],
@@ -740,7 +748,7 @@
           "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "beabadoobee",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8724b689605796e605b6b439",
           "genres": [],
@@ -748,7 +756,7 @@
           "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Jay Sean",
           "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
           "genres": [],
@@ -756,7 +764,7 @@
           "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Bill Evans Trio",
           "image": "https://i.scdn.co/image/ab6772690000c46c2539dd4ebc808824e4039205",
           "genres": [],
@@ -764,7 +772,7 @@
           "url": "https://open.spotify.com/artist/3VEG6gxFIMfl4Cdog26avS"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Coleman Hawkins Quartet",
           "image": "https://i.scdn.co/image/ab67616d0000b27380c7abe315b513927e8556f4",
           "genres": [],
@@ -772,7 +780,7 @@
           "url": "https://open.spotify.com/artist/4dW1iedUigtloIFhrGK5uC"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Vince Guaraldi",
           "image": "https://i.scdn.co/image/ab6772690000c46cd2ae7745c424af9512c008d7",
           "genres": [],
@@ -1061,18 +1069,6 @@
         },
         {
           "rank": 23,
-          "name": "Headlock - 20th Anniversary Remaster",
-          "artists": [
-            "Imogen Heap"
-          ],
-          "album": "Speak for Yourself (20th Anniversary Remaster)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c8cb2bce57487ea8e70b0727",
-          "uri": "spotify:track:6vN1m5odSN3tIFmcR6Y73v",
-          "url": "https://open.spotify.com/track/6vN1m5odSN3tIFmcR6Y73v",
-          "duration_ms": 215773
-        },
-        {
-          "rank": 24,
           "name": "The Color Violet",
           "artists": [
             "Tory Lanez"
@@ -1082,6 +1078,18 @@
           "uri": "spotify:track:3azJifCSqg9fRij2yKIbWz",
           "url": "https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz",
           "duration_ms": 226466
+        },
+        {
+          "rank": 24,
+          "name": "Headlock - 20th Anniversary Remaster",
+          "artists": [
+            "Imogen Heap"
+          ],
+          "album": "Speak for Yourself (20th Anniversary Remaster)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c8cb2bce57487ea8e70b0727",
+          "uri": "spotify:track:6vN1m5odSN3tIFmcR6Y73v",
+          "url": "https://open.spotify.com/track/6vN1m5odSN3tIFmcR6Y73v",
+          "duration_ms": 215773
         },
         {
           "rank": 25,
@@ -1358,18 +1366,6 @@
         },
         {
           "rank": 47,
-          "name": "Would That I",
-          "artists": [
-            "Hozier"
-          ],
-          "album": "Wasteland, Baby!",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c8aa333b95c1c4e6b43bb2a4",
-          "uri": "spotify:track:37zuIvk4KBkAxxLJsxJaHq",
-          "url": "https://open.spotify.com/track/37zuIvk4KBkAxxLJsxJaHq",
-          "duration_ms": 268293
-        },
-        {
-          "rank": 48,
           "name": "A Room Up In The Sky (feat. The Marías)",
           "artists": [
             "Eyedress",
@@ -1380,6 +1376,18 @@
           "uri": "spotify:track:2b6tGpbflP62TnzKx9TSDu",
           "url": "https://open.spotify.com/track/2b6tGpbflP62TnzKx9TSDu",
           "duration_ms": 165525
+        },
+        {
+          "rank": 48,
+          "name": "Would That I",
+          "artists": [
+            "Hozier"
+          ],
+          "album": "Wasteland, Baby!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c8aa333b95c1c4e6b43bb2a4",
+          "uri": "spotify:track:37zuIvk4KBkAxxLJsxJaHq",
+          "url": "https://open.spotify.com/track/37zuIvk4KBkAxxLJsxJaHq",
+          "duration_ms": 268293
         },
         {
           "rank": 49,
@@ -1996,6 +2004,18 @@
         },
         {
           "rank": 15,
+          "name": "Confidence",
+          "artists": [
+            "Kim"
+          ],
+          "album": "Premiers pas",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
+          "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK",
+          "url": "https://open.spotify.com/track/6ra0162M1vgBI3Ams3r2SK",
+          "duration_ms": 224360
+        },
+        {
+          "rank": 16,
           "name": "Stateside + Zara Larsson",
           "artists": [
             "PinkPantheress",
@@ -2006,18 +2026,6 @@
           "uri": "spotify:track:1DwscornXpj8fmOmYVlqZt",
           "url": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt",
           "duration_ms": 184761
-        },
-        {
-          "rank": 16,
-          "name": "Confidence",
-          "artists": [
-            "Kim"
-          ],
-          "album": "Premiers pas",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f520fd1f4823fc395c4dcfb1",
-          "uri": "spotify:track:6ra0162M1vgBI3Ams3r2SK",
-          "url": "https://open.spotify.com/track/6ra0162M1vgBI3Ams3r2SK",
-          "duration_ms": 224360
         },
         {
           "rank": 17,
@@ -2342,19 +2350,6 @@
         },
         {
           "rank": 43,
-          "name": "Cali Man",
-          "artists": [
-            "EsDeeKid",
-            "Rico Ace"
-          ],
-          "album": "Rebel",
-          "image": "https://i.scdn.co/image/ab67616d0000b273cff4bd68d5d0dd9a0a748045",
-          "uri": "spotify:track:2pPNAgcdgtRMwK9mPYMK7O",
-          "url": "https://open.spotify.com/track/2pPNAgcdgtRMwK9mPYMK7O",
-          "duration_ms": 108307
-        },
-        {
-          "rank": 44,
           "name": "army dreamers - instrumental",
           "artists": [
             "no/vox",
@@ -2367,7 +2362,7 @@
           "duration_ms": 185260
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "Tek It",
           "artists": [
             "Cafuné"
@@ -2377,6 +2372,19 @@
           "uri": "spotify:track:751srcHf5tUqcEa9pRCQwP",
           "url": "https://open.spotify.com/track/751srcHf5tUqcEa9pRCQwP",
           "duration_ms": 191823
+        },
+        {
+          "rank": 45,
+          "name": "Cali Man",
+          "artists": [
+            "EsDeeKid",
+            "Rico Ace"
+          ],
+          "album": "Rebel",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cff4bd68d5d0dd9a0a748045",
+          "uri": "spotify:track:2pPNAgcdgtRMwK9mPYMK7O",
+          "url": "https://open.spotify.com/track/2pPNAgcdgtRMwK9mPYMK7O",
+          "duration_ms": 108307
         },
         {
           "rank": 46,
@@ -2690,19 +2698,19 @@
         },
         {
           "rank": 32,
-          "name": "Pritam",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
-          "genres": [],
-          "uri": "spotify:artist:1wRPtKGflJrBx9BmLsSwlU",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
-        },
-        {
-          "rank": 33,
           "name": "TV Girl",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd80695211689a9c8c3fee3b0",
           "genres": [],
           "uri": "spotify:artist:0Y6dVaC9DZtPNH4591M42W",
           "url": "https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W"
+        },
+        {
+          "rank": 33,
+          "name": "Pritam",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
+          "genres": [],
+          "uri": "spotify:artist:1wRPtKGflJrBx9BmLsSwlU",
+          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
         },
         {
           "rank": 34,

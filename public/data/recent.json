@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:15:39.340Z",
+  "updated_at": "2026-12-21T04:41:21.245Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -3837,6 +3837,161 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27327b470ee2ad6b70fa4c73c34",
       "uri": "spotify:track:3PjrucNPcGVFewn81YJ0EW",
       "duration_ms": 282540
+    },
+    {
+      "played_at": "2026-12-20T21:41:50.471Z",
+      "name": "The Color Violet",
+      "artists": [
+        "Tory Lanez"
+      ],
+      "album": "Alone At Prom",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730c5f23cbf0b1ab7e37d0dc67",
+      "uri": "spotify:track:3azJifCSqg9fRij2yKIbWz",
+      "duration_ms": 226466
+    },
+    {
+      "played_at": "2026-12-20T22:34:20.515Z",
+      "name": "i like the way you kiss me",
+      "artists": [
+        "Artemas"
+      ],
+      "album": "i like the way you kiss me",
+      "image": "https://i.scdn.co/image/ab67616d0000b27318f3449e90684e2a89636898",
+      "uri": "spotify:track:2GxrNKugF82CnoRFbQfzPf",
+      "duration_ms": 142514
+    },
+    {
+      "played_at": "2026-12-20T22:53:23.888Z",
+      "name": "Beaches",
+      "artists": [
+        "beabadoobee"
+      ],
+      "album": "This Is How Tomorrow Moves",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737d9a2e7835a178df7b0153aa",
+      "uri": "spotify:track:1a19jsjG2DvbN1fVJonKUU",
+      "duration_ms": 230053
+    },
+    {
+      "played_at": "2026-12-20T22:56:36.018Z",
+      "name": "Tek It",
+      "artists": [
+        "Cafuné"
+      ],
+      "album": "Running",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ecaf001a812bb1ecc6cc482d",
+      "uri": "spotify:track:751srcHf5tUqcEa9pRCQwP",
+      "duration_ms": 191823
+    },
+    {
+      "played_at": "2026-12-20T23:01:40.744Z",
+      "name": "A Room Up In The Sky (feat. The Marías)",
+      "artists": [
+        "Eyedress",
+        "The Marías"
+      ],
+      "album": "A Room Up In The Sky (feat. The Marías)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273097ec7ac0bbb62ecf7ed3586",
+      "uri": "spotify:track:2b6tGpbflP62TnzKx9TSDu",
+      "duration_ms": 165525
+    },
+    {
+      "played_at": "2026-12-20T23:11:16.401Z",
+      "name": "Loving Machine",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+      "uri": "spotify:track:7JEzAlwHhCD2M1cYE6BeqJ",
+      "duration_ms": 227000
+    },
+    {
+      "played_at": "2026-12-20T23:15:05.785Z",
+      "name": "Loving Machine",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+      "uri": "spotify:track:7JEzAlwHhCD2M1cYE6BeqJ",
+      "duration_ms": 227000
+    },
+    {
+      "played_at": "2026-12-20T23:18:51.096Z",
+      "name": "Sienna",
+      "artists": [
+        "The Marías"
+      ],
+      "album": "Submarine",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+      "uri": "spotify:track:0InIeZW4P6VO7dUGRM4AKH",
+      "duration_ms": 224840
+    },
+    {
+      "played_at": "2026-12-20T23:20:22.172Z",
+      "name": "Show Me How",
+      "artists": [
+        "Men I Trust"
+      ],
+      "album": "Show Me How",
+      "image": "https://i.scdn.co/image/ab67616d0000b273deeb617204bc14f4ee87b057",
+      "uri": "spotify:track:75IQVo8hqI1iwVZyvkN2VT",
+      "duration_ms": 215110
+    },
+    {
+      "played_at": "2026-12-21T02:29:06.766Z",
+      "name": "Sun Outside My Window",
+      "artists": [
+        "Strawberry Guy"
+      ],
+      "album": "Sun Outside My Window",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737f7bb083861ced990b5429ac",
+      "uri": "spotify:track:6hj8HbgTMVMvcA8a9fKAhr",
+      "duration_ms": 201226
+    },
+    {
+      "played_at": "2026-12-21T02:32:19.006Z",
+      "name": "Little by Little",
+      "artists": [
+        "The Marías"
+      ],
+      "album": "CINEMA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273657d6776f64aa731c8d1748b",
+      "uri": "spotify:track:3EzlgdxyFvjeAGzR5WxHB8",
+      "duration_ms": 178493
+    },
+    {
+      "played_at": "2026-12-21T02:35:02.260Z",
+      "name": "Like the Movies",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:1hUXDEqjNIIbfjTcaz3jzb",
+      "duration_ms": 162758
+    },
+    {
+      "played_at": "2026-12-21T02:38:38.159Z",
+      "name": "Sanpaku",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Every Dawn's a Mountain",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731afa243801e8b8e222b5e484",
+      "uri": "spotify:track:7Bofhte2pr9y3Uinqp3gxu",
+      "duration_ms": 215395
+    },
+    {
+      "played_at": "2026-12-21T04:33:39.403Z",
+      "name": "Not Allowed",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+      "uri": "spotify:track:3IznIgmXtrUaoPWpQTy5jB",
+      "duration_ms": 167864
     }
   ]
 }
