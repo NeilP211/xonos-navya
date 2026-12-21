@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T14:35:46.001Z",
+  "updated_at": "2026-12-21T22:26:36.923Z",
   "is_playing": false,
   "track": {
-    "name": "Not Allowed",
+    "name": "I can't do this",
     "artists": [
-      "TV Girl"
+      "K3NT4!"
     ],
-    "album": "Who Really Cares",
-    "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
-    "uri": "spotify:track:3IznIgmXtrUaoPWpQTy5jB"
+    "album": "I can't do this",
+    "image": "https://i.scdn.co/image/ab67616d0000b27345572e7c04ee1393e68d8f59",
+    "uri": "spotify:track:5ATQf5CDSo52OedbkiBmsf"
   },
-  "played_at": "2026-12-21T04:33:39.403Z"
+  "played_at": "2026-12-21T18:44:21.173Z"
 }
