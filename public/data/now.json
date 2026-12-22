@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T22:26:36.923Z",
+  "updated_at": "2026-12-22T05:57:39.438Z",
   "is_playing": false,
   "track": {
-    "name": "I can't do this",
+    "name": "Cigarettes out the Window",
     "artists": [
-      "K3NT4!"
+      "TV Girl"
     ],
-    "album": "I can't do this",
-    "image": "https://i.scdn.co/image/ab67616d0000b27345572e7c04ee1393e68d8f59",
-    "uri": "spotify:track:5ATQf5CDSo52OedbkiBmsf"
+    "album": "Who Really Cares",
+    "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+    "uri": "spotify:track:6QeYSvYqYUsfBzsApbjDHO"
   },
-  "played_at": "2026-12-21T18:44:21.173Z"
+  "played_at": "2026-12-22T02:35:14.343Z"
 }

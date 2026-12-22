@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:26:36.884Z",
+  "updated_at": "2026-12-22T05:57:39.352Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4093,6 +4093,265 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27345572e7c04ee1393e68d8f59",
       "uri": "spotify:track:5ATQf5CDSo52OedbkiBmsf",
       "duration_ms": 176255
+    },
+    {
+      "played_at": "2026-12-21T20:40:37.161Z",
+      "name": "Persephone",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730bed9affdad909c9c4baf35d",
+      "uri": "spotify:track:3Ot8c1sAmARXl31ZckeMDR",
+      "duration_ms": 305373
+    },
+    {
+      "played_at": "2026-12-22T00:03:37.799Z",
+      "name": "KEEP IT COOL",
+      "artists": [
+        "Internet Money",
+        "Rich Amiri"
+      ],
+      "album": "KEEP IT COOL",
+      "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
+      "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5",
+      "duration_ms": 106666
+    },
+    {
+      "played_at": "2026-12-22T00:12:18.783Z",
+      "name": "Never Stop",
+      "artists": [
+        "ian"
+      ],
+      "album": "Valedictorian [Deluxe]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+      "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+      "duration_ms": 127872
+    },
+    {
+      "played_at": "2026-12-22T00:18:41.481Z",
+      "name": "Magic Johnson",
+      "artists": [
+        "ian"
+      ],
+      "album": "Valedictorian [Deluxe]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+      "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
+      "duration_ms": 137158
+    },
+    {
+      "played_at": "2026-12-22T00:22:46.824Z",
+      "name": "Magic Johnson",
+      "artists": [
+        "ian"
+      ],
+      "album": "Valedictorian [Deluxe]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+      "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
+      "duration_ms": 137158
+    },
+    {
+      "played_at": "2026-12-22T00:26:00.903Z",
+      "name": "Around Me (feat. Don Toliver)",
+      "artists": [
+        "Metro Boomin",
+        "Don Toliver"
+      ],
+      "album": "HEROES & VILLAINS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c4fee55d7b51479627c31f89",
+      "uri": "spotify:track:221qmpQeBNV87sUjQeUTVH",
+      "duration_ms": 191520
+    },
+    {
+      "played_at": "2026-12-22T00:30:06.801Z",
+      "name": "Save Me",
+      "artists": [
+        "Chief Keef"
+      ],
+      "album": "Save Me",
+      "image": "https://i.scdn.co/image/ab67616d0000b273008ab78467a893675f88ad2a",
+      "uri": "spotify:track:5VjQTikdqkiKi1XtXTVdc8",
+      "duration_ms": 214853
+    },
+    {
+      "played_at": "2026-12-22T00:35:11.015Z",
+      "name": "Just Your Doll",
+      "artists": [
+        "Snow Strippers"
+      ],
+      "album": "Just Your Doll",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732eea528a47a5e4517c13e727",
+      "uri": "spotify:track:18n0voG6fG03ogJznGiyWD",
+      "duration_ms": 147234
+    },
+    {
+      "played_at": "2026-12-22T00:37:04.821Z",
+      "name": "Papaoutai - Hardtekk Ultra Slowed",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Papaoutai (Hardtekk)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e0d302869cd886cdc87715f2",
+      "uri": "spotify:track:756lApvjY80KVzi3glR6os",
+      "duration_ms": 112611
+    },
+    {
+      "played_at": "2026-12-22T00:39:59.223Z",
+      "name": "CRYST4L - Slowed",
+      "artists": [
+        "DARKXHAWK"
+      ],
+      "album": "CRYST4L (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27372dd46e7ec3d5a433b9060b2",
+      "uri": "spotify:track:22lN61RtieTv4kGT2RWKMO",
+      "duration_ms": 171937
+    },
+    {
+      "played_at": "2026-12-22T00:41:33.927Z",
+      "name": "Satisfaction - Push Push Push",
+      "artists": [
+        "PXSEIDON",
+        "sepulcher."
+      ],
+      "album": "Satisfaction - Push Push Push",
+      "image": "https://i.scdn.co/image/ab67616d0000b27306ce4bc4e26b156e1c233ff8",
+      "uri": "spotify:track:0Xg5RTrZabrcHUFtLInwvX",
+      "duration_ms": 93375
+    },
+    {
+      "played_at": "2026-12-22T00:43:16.722Z",
+      "name": "BLACK PILL",
+      "artists": [
+        "YXMI"
+      ],
+      "album": "BLACK PILL",
+      "image": "https://i.scdn.co/image/ab67616d0000b27351cc8f1451b966312f85fede",
+      "uri": "spotify:track:1qY9b2ucxHjM8oGsYgjeYN",
+      "duration_ms": 87938
+    },
+    {
+      "played_at": "2026-12-22T00:45:18.317Z",
+      "name": "poster boy",
+      "artists": [
+        "2hollis"
+      ],
+      "album": "2",
+      "image": "https://i.scdn.co/image/ab67616d0000b273057d046c6dfb348e0215567c",
+      "uri": "spotify:track:0Gz4Q1Bmyef5yA0G6LIIQZ",
+      "duration_ms": 121089
+    },
+    {
+      "played_at": "2026-12-22T00:49:07.517Z",
+      "name": "Around the World (La La La La La)",
+      "artists": [
+        "A Touch Of Class"
+      ],
+      "album": "Planet Pop",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732b674491e363e44f14d10f43",
+      "uri": "spotify:track:7CvOnbFdnIoXMQ4eFCo5lB",
+      "duration_ms": 214533
+    },
+    {
+      "played_at": "2026-12-22T00:51:19.341Z",
+      "name": "Phantom - Slowed & Reverb",
+      "artists": [
+        "Mckyyy"
+      ],
+      "album": "Phantom (Slowed & Reverb)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273096ba1f327fff99641ddc690",
+      "uri": "spotify:track:6SsxfAGErtgyCOXpPOk8Cv",
+      "duration_ms": 131336
+    },
+    {
+      "played_at": "2026-12-22T00:54:26.402Z",
+      "name": "MY JEALOUSY - Super Slowed",
+      "artists": [
+        "vivi baby",
+        "ovg!"
+      ],
+      "album": "MY JEALOUSY (Remixes)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e2452fe566b2cd7139f0531e",
+      "uri": "spotify:track:0zMvPZVVNRSj9uwECMupOH",
+      "duration_ms": 186562
+    },
+    {
+      "played_at": "2026-12-22T00:58:04.004Z",
+      "name": "Dancing Nihilist",
+      "artists": [
+        "pathetic240px"
+      ],
+      "album": "Dancing Nihilist",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ecec149045e4f83cce7c9c4e",
+      "uri": "spotify:track:0NDwFmgihsIRmkblqpI6BY",
+      "duration_ms": 216923
+    },
+    {
+      "played_at": "2026-12-22T01:00:11.003Z",
+      "name": "SMOKE IT OFF!",
+      "artists": [
+        "Lumi Athena",
+        "jnhygs"
+      ],
+      "album": "SMOKE IT OFF!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
+      "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
+      "duration_ms": 117528
+    },
+    {
+      "played_at": "2026-12-22T01:02:48.204Z",
+      "name": "COOOK PARDON - Slowed",
+      "artists": [
+        "ASCEND",
+        "Six Dior"
+      ],
+      "album": "COOOK PARDON (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273254e1cfa2eb3d12cd8e90d54",
+      "uri": "spotify:track:13Yui7T90cjtKn4RsMf7ag",
+      "duration_ms": 156403
+    },
+    {
+      "played_at": "2026-12-22T01:04:54.592Z",
+      "name": "psl - slowed",
+      "artists": [
+        "2KE"
+      ],
+      "album": "psl",
+      "image": "https://i.scdn.co/image/ab67616d0000b27351390945b66b9b0b315a323c",
+      "uri": "spotify:track:5bpwGBZi2wquJ8UHwfKev2",
+      "duration_ms": 122783
+    },
+    {
+      "played_at": "2026-12-22T01:07:15.653Z",
+      "name": "4 Raws",
+      "artists": [
+        "EsDeeKid"
+      ],
+      "album": "Rebel",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730d182ef19ec714adc178895b",
+      "uri": "spotify:track:4xevQScL0eG6pUL3qeMcKu",
+      "duration_ms": 146666
+    },
+    {
+      "played_at": "2026-12-22T02:31:54.949Z",
+      "name": "Best I Ever Had",
+      "artists": [
+        "Drake"
+      ],
+      "album": "So Far Gone",
+      "image": "https://i.scdn.co/image/ab67616d0000b27354ef13c30a024a7f1ba79efd",
+      "uri": "spotify:track:3QLjDkgLh9AOEHlhQtDuhs",
+      "duration_ms": 257690
+    },
+    {
+      "played_at": "2026-12-22T02:35:14.343Z",
+      "name": "Cigarettes out the Window",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+      "uri": "spotify:track:6QeYSvYqYUsfBzsApbjDHO",
+      "duration_ms": 198960
     }
   ]
 }

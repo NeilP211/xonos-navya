@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:26:36.643Z",
+  "generated_at": "2026-12-22T05:57:39.150Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -120,6 +120,18 @@
         },
         {
           "rank": 10,
+          "name": "Never Stop",
+          "artists": [
+            "ian"
+          ],
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
+          "duration_ms": 127872
+        },
+        {
+          "rank": 11,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -131,7 +143,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Cherry",
           "artists": [
             "Lana Del Rey"
@@ -141,18 +153,6 @@
           "uri": "spotify:track:1Ym6aMuT5bliaZMC67AmPp",
           "url": "https://open.spotify.com/track/1Ym6aMuT5bliaZMC67AmPp",
           "duration_ms": 180902
-        },
-        {
-          "rank": 12,
-          "name": "Never Stop",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
-          "duration_ms": 127872
         },
         {
           "rank": 13,
@@ -314,6 +314,19 @@
         },
         {
           "rank": 26,
+          "name": "SMOKE IT OFF!",
+          "artists": [
+            "Lumi Athena",
+            "jnhygs"
+          ],
+          "album": "SMOKE IT OFF!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
+          "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
+          "url": "https://open.spotify.com/track/1KEv0es8xWsrPU7VSFiZym",
+          "duration_ms": 117528
+        },
+        {
+          "rank": 27,
           "name": "Criminal",
           "artists": [
             "Britney Spears"
@@ -325,7 +338,7 @@
           "duration_ms": 225080
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "13 Beaches",
           "artists": [
             "Lana Del Rey"
@@ -337,7 +350,7 @@
           "duration_ms": 295569
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "The Other Woman",
           "artists": [
             "Lana Del Rey"
@@ -349,7 +362,7 @@
           "duration_ms": 181960
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Ultraviolence",
           "artists": [
             "Lana Del Rey"
@@ -361,7 +374,7 @@
           "duration_ms": 251480
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "Freak",
           "artists": [
             "Lana Del Rey"
@@ -373,7 +386,7 @@
           "duration_ms": 295093
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Diet Mountain Dew",
           "artists": [
             "Lana Del Rey"
@@ -385,7 +398,7 @@
           "duration_ms": 222920
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "White Feather Hawk Tail Deer Hunter",
           "artists": [
             "Lana Del Rey"
@@ -395,19 +408,6 @@
           "uri": "spotify:track:7IM4xK4W4n06UAV48ZXMup",
           "url": "https://open.spotify.com/track/7IM4xK4W4n06UAV48ZXMup",
           "duration_ms": 234049
-        },
-        {
-          "rank": 33,
-          "name": "SMOKE IT OFF!",
-          "artists": [
-            "Lumi Athena",
-            "jnhygs"
-          ],
-          "album": "SMOKE IT OFF!",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
-          "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
-          "url": "https://open.spotify.com/track/1KEv0es8xWsrPU7VSFiZym",
-          "duration_ms": 117528
         },
         {
           "rank": 34,
@@ -661,6 +661,14 @@
         },
         {
           "rank": 6,
+          "name": "ian",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
+          "genres": [],
+          "uri": "spotify:artist:23hzc59PkIUau13dqXx5Ef",
+          "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
+        },
+        {
+          "rank": 7,
           "name": "Lady Gaga",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
           "genres": [],
@@ -668,7 +676,7 @@
           "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Cigarettes After Sex",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2e08fd554de35c3ef1db7fd9",
           "genres": [],
@@ -676,20 +684,12 @@
           "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Vishal-Shekhar",
           "image": "https://i.scdn.co/image/ab6761610000e5eb90b6c3d093f9b02aad628eaf",
           "genres": [],
           "uri": "spotify:artist:6Mv8GjQa7LKUGCAqa9qqdb",
           "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        },
-        {
-          "rank": 9,
-          "name": "ian",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb8aad49dbc1594fa8d4dee88e",
-          "genres": [],
-          "uri": "spotify:artist:23hzc59PkIUau13dqXx5Ef",
-          "url": "https://open.spotify.com/artist/23hzc59PkIUau13dqXx5Ef"
         },
         {
           "rank": 10,
@@ -944,18 +944,6 @@
         },
         {
           "rank": 13,
-          "name": "Hijo De La Luna X Golden Brown X Love Story",
-          "artists": [
-            "Sirchox"
-          ],
-          "album": "Hijo De La Luna X Golden Brown X Love Story",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ede4d21d061cad6bf438ce5f",
-          "uri": "spotify:track:3WXrIKTjtF2xteYfcQb14L",
-          "url": "https://open.spotify.com/track/3WXrIKTjtF2xteYfcQb14L",
-          "duration_ms": 144753
-        },
-        {
-          "rank": 14,
           "name": "Tell Me",
           "artists": [
             "Bobby V."
@@ -965,6 +953,18 @@
           "uri": "spotify:track:6kLZ1DzSxBkNVvdQm6CX0N",
           "url": "https://open.spotify.com/track/6kLZ1DzSxBkNVvdQm6CX0N",
           "duration_ms": 260066
+        },
+        {
+          "rank": 14,
+          "name": "Hijo De La Luna X Golden Brown X Love Story",
+          "artists": [
+            "Sirchox"
+          ],
+          "album": "Hijo De La Luna X Golden Brown X Love Story",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ede4d21d061cad6bf438ce5f",
+          "uri": "spotify:track:3WXrIKTjtF2xteYfcQb14L",
+          "url": "https://open.spotify.com/track/3WXrIKTjtF2xteYfcQb14L",
+          "duration_ms": 144753
         },
         {
           "rank": 15,
@@ -1329,6 +1329,18 @@
         },
         {
           "rank": 44,
+          "name": "Slow Down - 12\" Version",
+          "artists": [
+            "Bobby V."
+          ],
+          "album": "Disturbing Tha Peace Presents Bobby Valentino",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735ab4f6bfca031d8ec1e0c1c7",
+          "uri": "spotify:track:4Ilen0VxPEsVRLpnePji8P",
+          "url": "https://open.spotify.com/track/4Ilen0VxPEsVRLpnePji8P",
+          "duration_ms": 258665
+        },
+        {
+          "rank": 45,
           "name": "Golden Brown x Love Story - Super Slowed",
           "artists": [
             "rudo made it",
@@ -1341,7 +1353,7 @@
           "duration_ms": 189048
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Eyes Without A Face",
           "artists": [
             "Billy Idol"
@@ -1351,18 +1363,6 @@
           "uri": "spotify:track:0pUVeEgZuNyFzIMKp67RbS",
           "url": "https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS",
           "duration_ms": 299240
-        },
-        {
-          "rank": 46,
-          "name": "Slow Down - 12\" Version",
-          "artists": [
-            "Bobby V."
-          ],
-          "album": "Disturbing Tha Peace Presents Bobby Valentino",
-          "image": "https://i.scdn.co/image/ab67616d0000b2735ab4f6bfca031d8ec1e0c1c7",
-          "uri": "spotify:track:4Ilen0VxPEsVRLpnePji8P",
-          "url": "https://open.spotify.com/track/4Ilen0VxPEsVRLpnePji8P",
-          "duration_ms": 258665
         },
         {
           "rank": 47,
@@ -2102,18 +2102,6 @@
         },
         {
           "rank": 23,
-          "name": "Young And Beautiful",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Young And Beautiful",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d7fb3e4c63020039d1cff6b2",
-          "uri": "spotify:track:2nMeu6UenVvwUktBCpLMK9",
-          "url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
-          "duration_ms": 236053
-        },
-        {
-          "rank": 24,
           "name": "Around the World (La La La La La)",
           "artists": [
             "A Touch Of Class"
@@ -2123,6 +2111,18 @@
           "uri": "spotify:track:7CvOnbFdnIoXMQ4eFCo5lB",
           "url": "https://open.spotify.com/track/7CvOnbFdnIoXMQ4eFCo5lB",
           "duration_ms": 214533
+        },
+        {
+          "rank": 24,
+          "name": "Young And Beautiful",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Young And Beautiful",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d7fb3e4c63020039d1cff6b2",
+          "uri": "spotify:track:2nMeu6UenVvwUktBCpLMK9",
+          "url": "https://open.spotify.com/track/2nMeu6UenVvwUktBCpLMK9",
+          "duration_ms": 236053
         },
         {
           "rank": 25,
@@ -2150,6 +2150,18 @@
         },
         {
           "rank": 27,
+          "name": "Magic Johnson",
+          "artists": [
+            "ian"
+          ],
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
+          "url": "https://open.spotify.com/track/4oPLjuY1WgGTL0Ja1doDOn",
+          "duration_ms": 137158
+        },
+        {
+          "rank": 28,
           "name": "California Dreamin' - Single Version",
           "artists": [
             "The Mamas & The Papas"
@@ -2161,7 +2173,7 @@
           "duration_ms": 162373
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Lust For Life (with The Weeknd)",
           "artists": [
             "Lana Del Rey",
@@ -2172,18 +2184,6 @@
           "uri": "spotify:track:0mt02gJ425Xjm7c3jYkOBn",
           "url": "https://open.spotify.com/track/0mt02gJ425Xjm7c3jYkOBn",
           "duration_ms": 264066
-        },
-        {
-          "rank": 29,
-          "name": "Magic Johnson",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
-          "url": "https://open.spotify.com/track/4oPLjuY1WgGTL0Ja1doDOn",
-          "duration_ms": 137158
         },
         {
           "rank": 30,
@@ -2388,6 +2388,18 @@
         },
         {
           "rank": 46,
+          "name": "Never Stop",
+          "artists": [
+            "ian"
+          ],
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
+          "duration_ms": 127872
+        },
+        {
+          "rank": 47,
           "name": "Fashion Killa",
           "artists": [
             "A$AP Rocky"
@@ -2399,7 +2411,7 @@
           "duration_ms": 236280
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "NOBLE",
           "artists": [
             "F3miii"
@@ -2411,7 +2423,7 @@
           "duration_ms": 185806
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Out thë way",
           "artists": [
             "Yeat"
@@ -2421,18 +2433,6 @@
           "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
           "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
           "duration_ms": 150241
-        },
-        {
-          "rank": 49,
-          "name": "Never Stop",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
-          "duration_ms": 127872
         },
         {
           "rank": 50,
