@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T13:50:44.465Z",
+  "updated_at": "2026-12-22T20:43:25.447Z",
   "is_playing": false,
   "track": {
-    "name": "Cigarettes out the Window",
+    "name": "Show Me How",
     "artists": [
-      "TV Girl"
+      "Men I Trust"
     ],
-    "album": "Who Really Cares",
-    "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
-    "uri": "spotify:track:6QeYSvYqYUsfBzsApbjDHO"
+    "album": "Show Me How",
+    "image": "https://i.scdn.co/image/ab67616d0000b273deeb617204bc14f4ee87b057",
+    "uri": "spotify:track:75IQVo8hqI1iwVZyvkN2VT"
   },
-  "played_at": "2026-12-22T02:35:14.343Z"
+  "played_at": "2026-12-22T20:22:11.722Z"
 }
