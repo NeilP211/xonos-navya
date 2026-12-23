@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:42:01.317Z",
+  "generated_at": "2026-12-23T18:49:06.194Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1586,6 +1586,14 @@
         },
         {
           "rank": 22,
+          "name": "Saint Avangeline",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb7b6bba0b33fb131c21fc521d",
+          "genres": [],
+          "uri": "spotify:artist:0j49VqyyFRbclqg8Jv3Sdq",
+          "url": "https://open.spotify.com/artist/0j49VqyyFRbclqg8Jv3Sdq"
+        },
+        {
+          "rank": 23,
           "name": "Mckyyy",
           "image": "https://i.scdn.co/image/ab6761610000e5eb260e780a4d59c2e5e7fcae5a",
           "genres": [],
@@ -1593,7 +1601,7 @@
           "url": "https://open.spotify.com/artist/1Y5AYn8VTrTR3f8HXQQQug"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Childish Gambino",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
           "genres": [],
@@ -1601,20 +1609,12 @@
           "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
           "uri": "spotify:artist:4O15NlyKLIASxsJ0PrXPfz",
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        },
-        {
-          "rank": 25,
-          "name": "Saint Avangeline",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb7b6bba0b33fb131c21fc521d",
-          "genres": [],
-          "uri": "spotify:artist:0j49VqyyFRbclqg8Jv3Sdq",
-          "url": "https://open.spotify.com/artist/0j49VqyyFRbclqg8Jv3Sdq"
         },
         {
           "rank": 26,
@@ -1706,6 +1706,14 @@
         },
         {
           "rank": 37,
+          "name": "The Marías",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
+          "genres": [],
+          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        },
+        {
+          "rank": 38,
           "name": "Gunna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
           "genres": [],
@@ -1713,20 +1721,12 @@
           "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Ariana Grande",
           "image": "https://i.scdn.co/image/ab6761610000e5eb68412f2d0177a9ebc265ff58",
           "genres": [],
           "uri": "spotify:artist:66CXWjxzNUsdJxJ2JdwvnR",
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        },
-        {
-          "rank": 39,
-          "name": "The Marías",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
-          "genres": [],
-          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
-          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
         },
         {
           "rank": 40,
