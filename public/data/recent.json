@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:43:25.392Z",
+  "updated_at": "2026-12-23T01:08:15.756Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4397,6 +4397,39 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273deeb617204bc14f4ee87b057",
       "uri": "spotify:track:75IQVo8hqI1iwVZyvkN2VT",
       "duration_ms": 215110
+    },
+    {
+      "played_at": "2026-12-22T20:48:59.628Z",
+      "name": "Beaches",
+      "artists": [
+        "beabadoobee"
+      ],
+      "album": "This Is How Tomorrow Moves",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737d9a2e7835a178df7b0153aa",
+      "uri": "spotify:track:1a19jsjG2DvbN1fVJonKUU",
+      "duration_ms": 230053
+    },
+    {
+      "played_at": "2026-12-22T20:53:30.864Z",
+      "name": "Yes I'm Changing",
+      "artists": [
+        "Tame Impala"
+      ],
+      "album": "Currents",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739e1cfc756886ac782e363d79",
+      "uri": "spotify:track:0xtIp0lgccN85GfGOekS5L",
+      "duration_ms": 270680
+    },
+    {
+      "played_at": "2026-12-22T20:54:39.069Z",
+      "name": "Blue Hair",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Death of a Party Girl",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
+      "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t",
+      "duration_ms": 217000
     }
   ]
 }

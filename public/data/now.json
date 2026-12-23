@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22T20:43:25.447Z",
+  "updated_at": "2026-12-23T01:08:15.838Z",
   "is_playing": false,
   "track": {
-    "name": "Show Me How",
+    "name": "Blue Hair",
     "artists": [
-      "Men I Trust"
+      "TV Girl"
     ],
-    "album": "Show Me How",
-    "image": "https://i.scdn.co/image/ab67616d0000b273deeb617204bc14f4ee87b057",
-    "uri": "spotify:track:75IQVo8hqI1iwVZyvkN2VT"
+    "album": "Death of a Party Girl",
+    "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
+    "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t"
   },
-  "played_at": "2026-12-22T20:22:11.722Z"
+  "played_at": "2026-12-22T20:54:39.069Z"
 }
