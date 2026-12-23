@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:08:15.640Z",
+  "generated_at": "2026-12-23T09:42:01.317Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -985,28 +985,13 @@
             "Stady"
           ],
           "album": "Brooklynbloodpop! x Vacation bible school",
-          "image": "https://i.scdn.co/image/ab67616d0000b27321eafb93f1096f253b3c3103",
-          "uri": "spotify:track:5rnpAiWZqT7DsoFUreVNZG",
-          "url": "https://open.spotify.com/track/5rnpAiWZqT7DsoFUreVNZG",
-          "duration_ms": 193326
+          "image": "https://i.scdn.co/image/ab67616d0000b273e91232368c1e14226b4c4778",
+          "uri": "spotify:track:3K4CoapqZvLMtUtBYFoW8b",
+          "url": "https://open.spotify.com/track/3K4CoapqZvLMtUtBYFoW8b",
+          "duration_ms": 192850
         },
         {
           "rank": 17,
-          "name": "Presidential (with Jenn Carter, Kyle Richh,TaTa)",
-          "artists": [
-            "41",
-            "Jenn Carter",
-            "Kyle Richh",
-            "TaTa"
-          ],
-          "album": "Chill Guy / Presidential",
-          "image": "https://i.scdn.co/image/ab67616d0000b27358fd2c31d3f28d82ece96fac",
-          "uri": "spotify:track:5RhLGbNLr8oGGbLuxJkjf5",
-          "url": "https://open.spotify.com/track/5RhLGbNLr8oGGbLuxJkjf5",
-          "duration_ms": 152000
-        },
-        {
-          "rank": 18,
           "name": "UNETHICAL",
           "artists": [
             "Faouzia"
@@ -1018,7 +1003,7 @@
           "duration_ms": 219864
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "СВЕТЛАНА!",
           "artists": [
             "NEXTIME"
@@ -1030,7 +1015,7 @@
           "duration_ms": 96000
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "Poker Face",
           "artists": [
             "Lady Gaga"
@@ -1042,7 +1027,7 @@
           "duration_ms": 237200
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Stereo Love (Radio Edit)",
           "artists": [
             "Edward Maya",
@@ -1055,7 +1040,7 @@
           "duration_ms": 184015
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Stuff (feat. Travis Scott)",
           "artists": [
             "Lil Baby",
@@ -1066,6 +1051,18 @@
           "uri": "spotify:track:6JvIjI8H3yxpigROd3Cv9N",
           "url": "https://open.spotify.com/track/6JvIjI8H3yxpigROd3Cv9N",
           "duration_ms": 180666
+        },
+        {
+          "rank": 22,
+          "name": "Beaches",
+          "artists": [
+            "beabadoobee"
+          ],
+          "album": "This Is How Tomorrow Moves",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737d9a2e7835a178df7b0153aa",
+          "uri": "spotify:track:1a19jsjG2DvbN1fVJonKUU",
+          "url": "https://open.spotify.com/track/1a19jsjG2DvbN1fVJonKUU",
+          "duration_ms": 230053
         },
         {
           "rank": 23,
@@ -1093,18 +1090,6 @@
         },
         {
           "rank": 25,
-          "name": "Beaches",
-          "artists": [
-            "beabadoobee"
-          ],
-          "album": "This Is How Tomorrow Moves",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737d9a2e7835a178df7b0153aa",
-          "uri": "spotify:track:1a19jsjG2DvbN1fVJonKUU",
-          "url": "https://open.spotify.com/track/1a19jsjG2DvbN1fVJonKUU",
-          "duration_ms": 230053
-        },
-        {
-          "rank": 26,
           "name": "Parano (feat. DDB)",
           "artists": [
             "фрози",
@@ -1117,7 +1102,7 @@
           "duration_ms": 116791
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Ride It (Kya Yehi Pyaar Hai) - Hindi Version",
           "artists": [
             "Jay Sean"
@@ -1129,7 +1114,7 @@
           "duration_ms": 193706
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Around the World (La La La La La)",
           "artists": [
             "A Touch Of Class"
@@ -1141,7 +1126,7 @@
           "duration_ms": 215506
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "No One Else",
           "artists": [
             "prodshushy"
@@ -1153,7 +1138,7 @@
           "duration_ms": 162593
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "where am i supposed to go?",
           "artists": [
             "ridgeclub"
@@ -1165,7 +1150,7 @@
           "duration_ms": 162500
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "Chained To The Rhythm",
           "artists": [
             "Katy Perry",
@@ -1176,6 +1161,21 @@
           "uri": "spotify:track:7qvxFz3JodM0A7xEM7k3YD",
           "url": "https://open.spotify.com/track/7qvxFz3JodM0A7xEM7k3YD",
           "duration_ms": 237733
+        },
+        {
+          "rank": 31,
+          "name": "Presidential (with Jenn Carter, Kyle Richh,TaTa)",
+          "artists": [
+            "41",
+            "Jenn Carter",
+            "Kyle Richh",
+            "TaTa"
+          ],
+          "album": "Chill Guy / Presidential",
+          "image": "https://i.scdn.co/image/ab67616d0000b27358fd2c31d3f28d82ece96fac",
+          "uri": "spotify:track:5RhLGbNLr8oGGbLuxJkjf5",
+          "url": "https://open.spotify.com/track/5RhLGbNLr8oGGbLuxJkjf5",
+          "duration_ms": 152000
         },
         {
           "rank": 32,
@@ -1291,19 +1291,6 @@
         },
         {
           "rank": 41,
-          "name": "Golden Brown - Female Version",
-          "artists": [
-            "rudo made it",
-            "COSKO"
-          ],
-          "album": "Golden Brown (Female Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737fb92f453a566f78adc8d727",
-          "uri": "spotify:track:65uk4vczVKzAc32w3wvhtJ",
-          "url": "https://open.spotify.com/track/65uk4vczVKzAc32w3wvhtJ",
-          "duration_ms": 165096
-        },
-        {
-          "rank": 42,
           "name": "Zombie",
           "artists": [
             "YUNGBLUD",
@@ -1314,6 +1301,18 @@
           "uri": "spotify:track:3MWnkk6VCIuaqaRkqKUehB",
           "url": "https://open.spotify.com/track/3MWnkk6VCIuaqaRkqKUehB",
           "duration_ms": 239582
+        },
+        {
+          "rank": 42,
+          "name": "Eyes Without A Face",
+          "artists": [
+            "Billy Idol"
+          ],
+          "album": "Rebel Yell",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb",
+          "uri": "spotify:track:0pUVeEgZuNyFzIMKp67RbS",
+          "url": "https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS",
+          "duration_ms": 299240
         },
         {
           "rank": 43,
@@ -1341,31 +1340,6 @@
         },
         {
           "rank": 45,
-          "name": "Golden Brown x Love Story - Super Slowed",
-          "artists": [
-            "rudo made it",
-            "COSKO"
-          ],
-          "album": "Golden Brown x Love Story (Slowed)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a57574d23abae2297f5dfae2",
-          "uri": "spotify:track:6p8fP7kJjEyF8S5YYTXenf",
-          "url": "https://open.spotify.com/track/6p8fP7kJjEyF8S5YYTXenf",
-          "duration_ms": 189048
-        },
-        {
-          "rank": 46,
-          "name": "Eyes Without A Face",
-          "artists": [
-            "Billy Idol"
-          ],
-          "album": "Rebel Yell",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ea07dca8b4ca808c1e5b17fb",
-          "uri": "spotify:track:0pUVeEgZuNyFzIMKp67RbS",
-          "url": "https://open.spotify.com/track/0pUVeEgZuNyFzIMKp67RbS",
-          "duration_ms": 299240
-        },
-        {
-          "rank": 47,
           "name": "A Room Up In The Sky (feat. The Marías)",
           "artists": [
             "Eyedress",
@@ -1378,7 +1352,7 @@
           "duration_ms": 165525
         },
         {
-          "rank": 48,
+          "rank": 46,
           "name": "Would That I",
           "artists": [
             "Hozier"
@@ -1390,19 +1364,20 @@
           "duration_ms": 268293
         },
         {
-          "rank": 49,
-          "name": "NOBLE",
+          "rank": 47,
+          "name": "strangers",
           "artists": [
-            "F3miii"
+            "proderics",
+            "melodybloom"
           ],
-          "album": "NOBLE (Slowed Down)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733e2c1f8bb3f146186e2a1dc5",
-          "uri": "spotify:track:4Jsus7N4d8hFB2G9gcRdBv",
-          "url": "https://open.spotify.com/track/4Jsus7N4d8hFB2G9gcRdBv",
-          "duration_ms": 185806
+          "album": "strangers",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f753fa08e3115b19bd62ca10",
+          "uri": "spotify:track:20tqXTp7TJRtLA8s2vpgEB",
+          "url": "https://open.spotify.com/track/20tqXTp7TJRtLA8s2vpgEB",
+          "duration_ms": 135192
         },
         {
-          "rank": 50,
+          "rank": 48,
           "name": "Drag Path",
           "artists": [
             "Twenty One Pilots"
@@ -1412,6 +1387,32 @@
           "uri": "spotify:track:0TlcczkVTGpinpkGJpT81L",
           "url": "https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L",
           "duration_ms": 224000
+        },
+        {
+          "rank": 49,
+          "name": "KEEP IT COOL",
+          "artists": [
+            "Internet Money",
+            "Rich Amiri"
+          ],
+          "album": "KEEP IT COOL",
+          "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
+          "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5",
+          "url": "https://open.spotify.com/track/53lS5rsYcbEMtpM2grepw5",
+          "duration_ms": 106666
+        },
+        {
+          "rank": 50,
+          "name": "Flashing Lights",
+          "artists": [
+            "Kanye West",
+            "Dwele"
+          ],
+          "album": "Graduation",
+          "image": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+          "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO",
+          "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+          "duration_ms": 237506
         }
       ],
       "artists": [
@@ -1457,19 +1458,19 @@
         },
         {
           "rank": 6,
-          "name": "Don Toliver",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
-          "genres": [],
-          "uri": "spotify:artist:4Gso3d4CscCijv0lmajZWs",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "rank": 7,
           "name": "EsDeeKid",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
           "genres": [],
           "uri": "spotify:artist:0EyhkwP3UnwGFBy6xwKjSy",
           "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
+        },
+        {
+          "rank": 7,
+          "name": "Don Toliver",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb95ef459a84c75fbdc20a070c",
+          "genres": [],
+          "uri": "spotify:artist:4Gso3d4CscCijv0lmajZWs",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
         },
         {
           "rank": 8,
@@ -1497,14 +1498,6 @@
         },
         {
           "rank": 11,
-          "name": "Rich Amiri",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
-          "genres": [],
-          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
-          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
-        },
-        {
-          "rank": 12,
           "name": "Laufey",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc751deb23ed62e7cadfb669a",
           "genres": [],
@@ -1512,7 +1505,7 @@
           "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "TV Girl",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd80695211689a9c8c3fee3b0",
           "genres": [],
@@ -1520,15 +1513,15 @@
           "url": "https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W"
         },
         {
-          "rank": 14,
-          "name": "Future",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
+          "rank": 13,
+          "name": "Rich Amiri",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
           "genres": [],
-          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
-          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
+          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "beabadoobee",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8724b689605796e605b6b439",
           "genres": [],
@@ -1536,15 +1529,15 @@
           "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
         },
         {
-          "rank": 16,
-          "name": "A$AP Rocky",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
+          "rank": 15,
+          "name": "Future",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb2c472c891062acb4f3068583",
           "genres": [],
-          "uri": "spotify:artist:13ubrt8QOOCPljQ2FL1Kca",
-          "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
+          "uri": "spotify:artist:1RyvyyTE3xzB2ZywiAwp0i",
+          "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Mac DeMarco",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
           "genres": [],
@@ -1552,12 +1545,20 @@
           "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Rihanna",
           "image": "https://i.scdn.co/image/ab6761610000e5ebcb565a8e684e3be458d329ac",
           "genres": [],
           "uri": "spotify:artist:5pKCCKE2ajJHZ9KAiaK11H",
           "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+        },
+        {
+          "rank": 18,
+          "name": "A$AP Rocky",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebad160b333f9a240f84aff7d7",
+          "genres": [],
+          "uri": "spotify:artist:13ubrt8QOOCPljQ2FL1Kca",
+          "url": "https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca"
         },
         {
           "rank": 19,
@@ -1593,14 +1594,6 @@
         },
         {
           "rank": 23,
-          "name": "Metro Boomin",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
-          "genres": [],
-          "uri": "spotify:artist:0iEtIxbK0KxaSlF7G42ZOp",
-          "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
-        },
-        {
-          "rank": 24,
           "name": "Childish Gambino",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc3dc5429b676b16d451e5f77",
           "genres": [],
@@ -1608,7 +1601,7 @@
           "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
@@ -1616,7 +1609,7 @@
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Saint Avangeline",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7b6bba0b33fb131c21fc521d",
           "genres": [],
@@ -1624,7 +1617,7 @@
           "url": "https://open.spotify.com/artist/0j49VqyyFRbclqg8Jv3Sdq"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "KETTAMA",
           "image": "https://i.scdn.co/image/ab6761610000e5eb65eb52c5da399f337626be07",
           "genres": [],
@@ -1632,15 +1625,7 @@
           "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
         },
         {
-          "rank": 28,
-          "name": "Cigarettes After Sex",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb2e08fd554de35c3ef1db7fd9",
-          "genres": [],
-          "uri": "spotify:artist:1QAJqy2dA3ihHBFIHRphZj",
-          "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
-        },
-        {
-          "rank": 29,
+          "rank": 27,
           "name": "Flo Milli",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc291677459567a67702e27c9",
           "genres": [],
@@ -1648,7 +1633,15 @@
           "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd"
         },
         {
-          "rank": 30,
+          "rank": 28,
+          "name": "Metro Boomin",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
+          "genres": [],
+          "uri": "spotify:artist:0iEtIxbK0KxaSlF7G42ZOp",
+          "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
+        },
+        {
+          "rank": 29,
           "name": "Pritam",
           "image": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
           "genres": [],
@@ -1656,31 +1649,15 @@
           "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
         },
         {
+          "rank": 30,
+          "name": "Cigarettes After Sex",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb2e08fd554de35c3ef1db7fd9",
+          "genres": [],
+          "uri": "spotify:artist:1QAJqy2dA3ihHBFIHRphZj",
+          "url": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
+        },
+        {
           "rank": 31,
-          "name": "Travis Scott",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
-          "genres": [],
-          "uri": "spotify:artist:0Y5tJX1MQlPlqiwlOH1tJY",
-          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
-        },
-        {
-          "rank": 32,
-          "name": "The Weeknd",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
-          "genres": [],
-          "uri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        },
-        {
-          "rank": 33,
-          "name": "LUCKI",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebf7fd0489c7de07aa1e98ba06",
-          "genres": [],
-          "uri": "spotify:artist:5tQMB0cuNXdCtzovGt55uD",
-          "url": "https://open.spotify.com/artist/5tQMB0cuNXdCtzovGt55uD"
-        },
-        {
-          "rank": 34,
           "name": "Britney Spears",
           "image": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
           "genres": [],
@@ -1688,7 +1665,7 @@
           "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
         },
         {
-          "rank": 35,
+          "rank": 32,
           "name": "Pitbull",
           "image": "https://i.scdn.co/image/ab6761610000e5eb700606d9484bcfff3fba700d",
           "genres": [],
@@ -1696,23 +1673,7 @@
           "url": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
         },
         {
-          "rank": 36,
-          "name": "Gunna",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
-          "genres": [],
-          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
-          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
-        },
-        {
-          "rank": 37,
-          "name": "Michael Jackson",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
-          "genres": [],
-          "uri": "spotify:artist:3fMbdgg4jU18AjLCKBhRSm",
-          "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
-        },
-        {
-          "rank": 38,
+          "rank": 33,
           "name": "Jay Sean",
           "image": "https://i.scdn.co/image/ab6761610000e5eb1fe57aeec785741820fedd52",
           "genres": [],
@@ -1720,7 +1681,15 @@
           "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
         },
         {
-          "rank": 39,
+          "rank": 34,
+          "name": "Travis Scott",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
+          "genres": [],
+          "uri": "spotify:artist:0Y5tJX1MQlPlqiwlOH1tJY",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        },
+        {
+          "rank": 35,
           "name": "Chief Keef",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe816aaf5f96c04fdfa8fadc7",
           "genres": [],
@@ -1728,7 +1697,7 @@
           "url": "https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P"
         },
         {
-          "rank": 40,
+          "rank": 36,
           "name": "Ken Carson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
           "genres": [],
@@ -1736,15 +1705,15 @@
           "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
         },
         {
-          "rank": 41,
-          "name": "The Marías",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
+          "rank": 37,
+          "name": "Gunna",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
           "genres": [],
-          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
-          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
+          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
         },
         {
-          "rank": 42,
+          "rank": 38,
           "name": "Ariana Grande",
           "image": "https://i.scdn.co/image/ab6761610000e5eb68412f2d0177a9ebc265ff58",
           "genres": [],
@@ -1752,15 +1721,15 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         },
         {
-          "rank": 43,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "rank": 39,
+          "name": "The Marías",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
           "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
         },
         {
-          "rank": 44,
+          "rank": 40,
           "name": "Lil Baby",
           "image": "https://i.scdn.co/image/ab6761610000e5eb345f9be864ad543c7597936e",
           "genres": [],
@@ -1768,15 +1737,15 @@
           "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
         },
         {
-          "rank": 45,
-          "name": "Young Nudy",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb059cd2a54904a42b22afb0cf",
+          "rank": 41,
+          "name": "LUCKI",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebf7fd0489c7de07aa1e98ba06",
           "genres": [],
-          "uri": "spotify:artist:5yPzzu25VzEk8qrGTLIrE1",
-          "url": "https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1"
+          "uri": "spotify:artist:5tQMB0cuNXdCtzovGt55uD",
+          "url": "https://open.spotify.com/artist/5tQMB0cuNXdCtzovGt55uD"
         },
         {
-          "rank": 46,
+          "rank": 42,
           "name": "Lex Amarni",
           "image": "https://i.scdn.co/image/ab6761610000e5eb5fb5a84972963ffac48101f1",
           "genres": [],
@@ -1784,7 +1753,7 @@
           "url": "https://open.spotify.com/artist/1GJLP5vEHWn08VOlzfR8ID"
         },
         {
-          "rank": 47,
+          "rank": 43,
           "name": "PARTYNEXTDOOR",
           "image": "https://i.scdn.co/image/ab6761610000e5eb957320981e31e862bc2fb844",
           "genres": [],
@@ -1792,7 +1761,7 @@
           "url": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
         },
         {
-          "rank": 48,
+          "rank": 44,
           "name": "ASCEND",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0344ec062284be4d4f57365a",
           "genres": [],
@@ -1800,7 +1769,7 @@
           "url": "https://open.spotify.com/artist/3Vtn4tPlT2mTkh8WvgBLOJ"
         },
         {
-          "rank": 49,
+          "rank": 45,
           "name": "Arijit Singh",
           "image": "https://i.scdn.co/image/ab6761610000e5ebadfb0b2df04b77e43b5f7375",
           "genres": [],
@@ -1808,12 +1777,44 @@
           "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
         },
         {
-          "rank": 50,
+          "rank": 46,
+          "name": "The Weeknd",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
+          "genres": [],
+          "uri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "rank": 47,
           "name": "Noah Kahan",
           "image": "https://i.scdn.co/image/ab6761610000e5eb5b141d30d14fb78458dac5ce",
           "genres": [],
           "uri": "spotify:artist:2RQXRUsr4IW1f3mKyKsy4B",
           "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        },
+        {
+          "rank": 48,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "rank": 49,
+          "name": "41",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc98ca31e220f056bf6ec1c8c",
+          "genres": [],
+          "uri": "spotify:artist:0yknvLWQZxwsMjhUhwWZQ8",
+          "url": "https://open.spotify.com/artist/0yknvLWQZxwsMjhUhwWZQ8"
+        },
+        {
+          "rank": 50,
+          "name": "Bobby V.",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebcf100186c3b280c3fd7c731e",
+          "genres": [],
+          "uri": "spotify:artist:4HgF4KnohByNElYid7iCNb",
+          "url": "https://open.spotify.com/artist/4HgF4KnohByNElYid7iCNb"
         }
       ]
     },

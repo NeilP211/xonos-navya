@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:08:15.756Z",
+  "updated_at": "2026-12-23T09:42:01.446Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4430,6 +4430,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
       "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t",
       "duration_ms": 217000
+    },
+    {
+      "played_at": "2026-12-23T04:33:38.708Z",
+      "name": "All Night",
+      "artists": [
+        "Men I Trust"
+      ],
+      "album": "Oncle Jazz",
+      "image": "https://i.scdn.co/image/ab67616d0000b273080a103172ab636cd50df7f0",
+      "uri": "spotify:track:0XvoMOI25j4wODyk8nuANS",
+      "duration_ms": 188468
     }
   ]
 }
