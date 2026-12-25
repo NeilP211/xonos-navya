@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:08:54.861Z",
+  "updated_at": "2026-12-25T09:59:21.749Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4475,6 +4475,28 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273431ac6e6f393acf475730ec6",
       "uri": "spotify:track:3HJLGDGbW7TIVq3hGJz0W9",
       "duration_ms": 258386
+    },
+    {
+      "played_at": "2026-12-25T00:21:45.100Z",
+      "name": "You Are In Love",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "album": "1989 (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273332d85510aba3eb28312cfb2",
+      "uri": "spotify:track:4A2LfnduSTsE8u0ecYROxE",
+      "duration_ms": 267106
+    },
+    {
+      "played_at": "2026-12-25T04:07:57.986Z",
+      "name": "NFWMB",
+      "artists": [
+        "Hozier"
+      ],
+      "album": "Nina Cried Power - EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731cf36d1aad8e2b4dc9eb8b85",
+      "uri": "spotify:track:2iQYqdalv245vrCEM4W9N9",
+      "duration_ms": 259253
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T01:08:54.895Z",
+  "updated_at": "2026-12-25T09:59:21.852Z",
   "is_playing": false,
   "track": {
-    "name": "Beautiful - Remastered 2012",
+    "name": "NFWMB",
     "artists": [
-      "The Smashing Pumpkins"
+      "Hozier"
     ],
-    "album": "Mellon Collie And The Infinite Sadness (Deluxe Edition)",
-    "image": "https://i.scdn.co/image/ab67616d0000b273431ac6e6f393acf475730ec6",
-    "uri": "spotify:track:3HJLGDGbW7TIVq3hGJz0W9"
+    "album": "Nina Cried Power - EP",
+    "image": "https://i.scdn.co/image/ab67616d0000b2731cf36d1aad8e2b4dc9eb8b85",
+    "uri": "spotify:track:2iQYqdalv245vrCEM4W9N9"
   },
-  "played_at": "2026-12-24T22:30:30.748Z"
+  "played_at": "2026-12-25T04:07:57.986Z"
 }
