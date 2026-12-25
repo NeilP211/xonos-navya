@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T09:59:21.852Z",
+  "updated_at": "2026-12-25T18:29:38.975Z",
   "is_playing": false,
   "track": {
-    "name": "NFWMB",
+    "name": "Made to Fall in Love",
     "artists": [
-      "Hozier"
+      "Daniel Caesar"
     ],
-    "album": "Nina Cried Power - EP",
-    "image": "https://i.scdn.co/image/ab67616d0000b2731cf36d1aad8e2b4dc9eb8b85",
-    "uri": "spotify:track:2iQYqdalv245vrCEM4W9N9"
+    "album": "Spotify Singles",
+    "image": "https://i.scdn.co/image/ab67616d0000b273fcbc03825007be8e36e48d26",
+    "uri": "spotify:track:36h1hoNVjKcsLUH2NzGmPj"
   },
-  "played_at": "2026-12-25T04:07:57.986Z"
+  "played_at": "2026-12-25T15:54:06.006Z"
 }
