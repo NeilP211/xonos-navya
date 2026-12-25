@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T18:28:03.094Z",
+  "updated_at": "2026-12-25T01:08:54.895Z",
   "is_playing": false,
   "track": {
-    "name": "All Night",
+    "name": "Beautiful - Remastered 2012",
     "artists": [
-      "Men I Trust"
+      "The Smashing Pumpkins"
     ],
-    "album": "Oncle Jazz",
-    "image": "https://i.scdn.co/image/ab67616d0000b273080a103172ab636cd50df7f0",
-    "uri": "spotify:track:0XvoMOI25j4wODyk8nuANS"
+    "album": "Mellon Collie And The Infinite Sadness (Deluxe Edition)",
+    "image": "https://i.scdn.co/image/ab67616d0000b273431ac6e6f393acf475730ec6",
+    "uri": "spotify:track:3HJLGDGbW7TIVq3hGJz0W9"
   },
-  "played_at": "2026-12-23T04:33:38.708Z"
+  "played_at": "2026-12-24T22:30:30.748Z"
 }

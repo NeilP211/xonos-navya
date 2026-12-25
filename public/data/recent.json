@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:28:02.967Z",
+  "updated_at": "2026-12-25T01:08:54.861Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4441,6 +4441,40 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273080a103172ab636cd50df7f0",
       "uri": "spotify:track:0XvoMOI25j4wODyk8nuANS",
       "duration_ms": 188468
+    },
+    {
+      "played_at": "2026-12-24T21:24:56.872Z",
+      "name": "Sanctuary",
+      "artists": [
+        "Tamino",
+        "Mitski"
+      ],
+      "album": "Every Dawn's a Mountain",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731afa243801e8b8e222b5e484",
+      "uri": "spotify:track:3uE48uJFLAiBc878O5ZZcq",
+      "duration_ms": 211061
+    },
+    {
+      "played_at": "2026-12-24T21:42:19.041Z",
+      "name": "Bewitched",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:0pfpeTGQOWlGp6YUUbBD42",
+      "duration_ms": 246693
+    },
+    {
+      "played_at": "2026-12-24T22:30:30.748Z",
+      "name": "Beautiful - Remastered 2012",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Mellon Collie And The Infinite Sadness (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273431ac6e6f393acf475730ec6",
+      "uri": "spotify:track:3HJLGDGbW7TIVq3hGJz0W9",
+      "duration_ms": 258386
     }
   ]
 }
