@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:32:32.283Z",
+  "updated_at": "2026-12-26T17:29:13.250Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4707,6 +4707,218 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
       "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a",
       "duration_ms": 164277
+    },
+    {
+      "played_at": "2026-12-26T02:25:48.763Z",
+      "name": "Verses",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730bed9affdad909c9c4baf35d",
+      "uri": "spotify:track:7mcM8OVEmqyTbUvO1in0oZ",
+      "duration_ms": 188373
+    },
+    {
+      "played_at": "2026-12-26T14:00:42.825Z",
+      "name": "White Feather Hawk Tail Deer Hunter",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "White Feather Hawk Tail Deer Hunter",
+      "image": "https://i.scdn.co/image/ab6742d3000053b77b0cb1578bc19b38aae59a18",
+      "uri": "spotify:track:7q2DAs0EfZxcwxzMuJk70y",
+      "duration_ms": 260768
+    },
+    {
+      "played_at": "2026-12-26T14:04:08.935Z",
+      "name": "Tulsa Jesus Freak",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+      "uri": "spotify:track:0hyImI8JaWONOrzKH7kJsC",
+      "duration_ms": 215673
+    },
+    {
+      "played_at": "2026-12-26T14:07:10.434Z",
+      "name": "Cherry",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Lust For Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+      "uri": "spotify:track:1Ym6aMuT5bliaZMC67AmPp",
+      "duration_ms": 180902
+    },
+    {
+      "played_at": "2026-12-26T14:14:28.846Z",
+      "name": "White Feather Hawk Tail Deer Hunter",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "White Feather Hawk Tail Deer Hunter",
+      "image": "https://i.scdn.co/image/ab6742d3000053b77b0cb1578bc19b38aae59a18",
+      "uri": "spotify:track:7q2DAs0EfZxcwxzMuJk70y",
+      "duration_ms": 260768
+    },
+    {
+      "played_at": "2026-12-26T14:15:23.925Z",
+      "name": "Lust For Life (with The Weeknd)",
+      "artists": [
+        "Lana Del Rey",
+        "The Weeknd"
+      ],
+      "album": "Lust For Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+      "uri": "spotify:track:0mt02gJ425Xjm7c3jYkOBn",
+      "duration_ms": 264066
+    },
+    {
+      "played_at": "2026-12-26T14:20:17.343Z",
+      "name": "Born To Die",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:5wEreUfwxZxWnEol61ulIi",
+      "duration_ms": 286253
+    },
+    {
+      "played_at": "2026-12-26T14:29:08.860Z",
+      "name": "White Feather Hawk Tail Deer Hunter",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "White Feather Hawk Tail Deer Hunter",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735137f42d1cbb2a831d56ff3f",
+      "uri": "spotify:track:7IM4xK4W4n06UAV48ZXMup",
+      "duration_ms": 234049
+    },
+    {
+      "played_at": "2026-12-26T14:32:43.944Z",
+      "name": "Radio",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:3QhfFRPkhPCR1RMJWV1gde",
+      "duration_ms": 214586
+    },
+    {
+      "played_at": "2026-12-26T14:36:45.944Z",
+      "name": "Living Legend",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Blue Banisters",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
+      "uri": "spotify:track:6pZ9Nj3vzj1RW4ZkR9GcQ9",
+      "duration_ms": 241426
+    },
+    {
+      "played_at": "2026-12-26T14:40:53.543Z",
+      "name": "Season Of The Witch",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\")",
+      "image": "https://i.scdn.co/image/ab67616d0000b273907eb61538162a5a6fb366ba",
+      "uri": "spotify:track:5DSi7heBC8eTIFROBvttnp",
+      "duration_ms": 247147
+    },
+    {
+      "played_at": "2026-12-26T14:45:35.242Z",
+      "name": "Salvatore",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Honeymoon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+      "uri": "spotify:track:21qg0IBZf8R12qHd9A3AA4",
+      "duration_ms": 281093
+    },
+    {
+      "played_at": "2026-12-26T14:59:57.701Z",
+      "name": "How to disappear",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Norman Fucking Rockwell!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+      "uri": "spotify:track:4qUtC2BwFC154Ha8YQRrkk",
+      "duration_ms": 228071
+    },
+    {
+      "played_at": "2026-12-26T15:03:48.392Z",
+      "name": "Snow On The Beach (feat. More Lana Del Rey)",
+      "artists": [
+        "Taylor Swift",
+        "Lana Del Rey"
+      ],
+      "album": "Midnights (The Til Dawn Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fa747621a53c8e2cc436dee0",
+      "uri": "spotify:track:4zmKGsrXjLmljb5fTaBTot",
+      "duration_ms": 229942
+    },
+    {
+      "played_at": "2026-12-26T15:08:00.285Z",
+      "name": "Ultraviolence",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Ultraviolence (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+      "uri": "spotify:track:1y3r6RXiJZNBV1EI0NggpS",
+      "duration_ms": 251480
+    },
+    {
+      "played_at": "2026-12-26T15:12:21.845Z",
+      "name": "Doin' Time",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Norman Fucking Rockwell!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+      "uri": "spotify:track:0Oqc0kKFsQ6MhFOLBNZIGX",
+      "duration_ms": 202192
+    },
+    {
+      "played_at": "2026-12-26T15:16:05.593Z",
+      "name": "Diet Mountain Dew",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:6BFnRhvKCclDQOajt8dBGi",
+      "duration_ms": 222920
+    },
+    {
+      "played_at": "2026-12-26T15:21:08.365Z",
+      "name": "Lies (feat. Lana Del Rey)",
+      "artists": [
+        "Zach Bryan",
+        "Lana Del Rey"
+      ],
+      "album": "Lies (feat. Lana Del Rey)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
+      "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
+      "duration_ms": 220588
+    },
+    {
+      "played_at": "2026-12-26T16:23:22.889Z",
+      "name": "Freak",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Honeymoon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+      "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
+      "duration_ms": 295093
     }
   ]
 }
