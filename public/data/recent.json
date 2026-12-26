@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:58:37.944Z",
+  "updated_at": "2026-12-26T09:32:32.283Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4641,6 +4641,72 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
       "uri": "spotify:track:4y9vLiQ9mQb6XNEtc4K6ou",
       "duration_ms": 259466
+    },
+    {
+      "played_at": "2026-12-25T20:14:19.390Z",
+      "name": "The Other Woman",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Ultraviolence (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+      "uri": "spotify:track:1KuVEZR4xuQVNr1KkanAV4",
+      "duration_ms": 181960
+    },
+    {
+      "played_at": "2026-12-26T02:03:12.561Z",
+      "name": "Lovesick",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Bewitched",
+      "image": "https://i.scdn.co/image/ab67616d0000b27374c732f8aa0e0ccbb3d17d96",
+      "uri": "spotify:track:39fD0qvjgk8RarJnoBiDTx",
+      "duration_ms": 225360
+    },
+    {
+      "played_at": "2026-12-26T02:07:19.060Z",
+      "name": "Once Upon A Time",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Adore",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc132d73843293bd57cc115",
+      "uri": "spotify:track:3iLyLsBE26mbljpLODNwMM",
+      "duration_ms": 245960
+    },
+    {
+      "played_at": "2026-12-26T02:18:42.117Z",
+      "name": "Chambers",
+      "artists": [
+        "Tamino"
+      ],
+      "album": "Amir (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b1681475a009c67eacbbb256",
+      "uri": "spotify:track:54bCiqOHAGs0dxGk3HzspC",
+      "duration_ms": 267840
+    },
+    {
+      "played_at": "2026-12-26T02:22:24.627Z",
+      "name": "Sun Outside My Window",
+      "artists": [
+        "Strawberry Guy"
+      ],
+      "album": "Sun Outside My Window",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737f7bb083861ced990b5429ac",
+      "uri": "spotify:track:6hj8HbgTMVMvcA8a9fKAhr",
+      "duration_ms": 201226
+    },
+    {
+      "played_at": "2026-12-26T02:25:09.394Z",
+      "name": "Best Friend",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Typical of Me EP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+      "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a",
+      "duration_ms": 164277
     }
   ]
 }

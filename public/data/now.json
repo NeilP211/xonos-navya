@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T00:58:38.043Z",
+  "updated_at": "2026-12-26T09:32:32.380Z",
   "is_playing": false,
   "track": {
-    "name": "Thunder",
+    "name": "Best Friend",
     "artists": [
-      "Lana Del Rey"
+      "Laufey"
     ],
-    "album": "Blue Banisters",
-    "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
-    "uri": "spotify:track:4y9vLiQ9mQb6XNEtc4K6ou"
+    "album": "Typical of Me EP",
+    "image": "https://i.scdn.co/image/ab67616d0000b273afe473a4a47a4e69ab174069",
+    "uri": "spotify:track:5zQR0qoA4S1Iwj2bAwW03a"
   },
-  "played_at": "2026-12-25T20:11:55.385Z"
+  "played_at": "2026-12-26T02:25:09.394Z"
 }
