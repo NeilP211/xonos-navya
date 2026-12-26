@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:29:13.250Z",
+  "updated_at": "2026-12-26T21:31:55.422Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -4919,6 +4919,359 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
       "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
       "duration_ms": 295093
+    },
+    {
+      "played_at": "2026-12-26T16:41:00.027Z",
+      "name": "Love",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Lust For Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+      "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
+      "duration_ms": 272742
+    },
+    {
+      "played_at": "2026-12-26T18:05:37.344Z",
+      "name": "Love",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Lust For Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+      "uri": "spotify:track:2Kerz9H9IejzeIpjhDJoYG",
+      "duration_ms": 272742
+    },
+    {
+      "played_at": "2026-12-26T18:45:35.069Z",
+      "name": "Born To Die",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die - The Paradise Edition",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cb76604d9c5963544cf5be64",
+      "uri": "spotify:track:487OPlneJNni3NWC8SYqhW",
+      "duration_ms": 285400
+    },
+    {
+      "played_at": "2026-12-26T18:51:58.260Z",
+      "name": "Here I Am",
+      "artists": [
+        "The Hellp"
+      ],
+      "album": "Riviera",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ee06e177537d2e49fa2902eb",
+      "uri": "spotify:track:5BOc5jsPrA7qvjjSTSJ74f",
+      "duration_ms": 226426
+    },
+    {
+      "played_at": "2026-12-26T18:56:49.867Z",
+      "name": "Ride",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:0ZyfiFudK9Si2n2G9RkiWj",
+      "duration_ms": 289080
+    },
+    {
+      "played_at": "2026-12-26T19:01:40.536Z",
+      "name": "Apocalypse",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "album": "Cigarettes After Sex",
+      "image": "https://i.scdn.co/image/ab67616d0000b273dfed999f959177dfc4f33cdc",
+      "uri": "spotify:track:1oAwsWBovWRIp7qLMGPIet",
+      "duration_ms": 290146
+    },
+    {
+      "played_at": "2026-12-26T19:08:55.829Z",
+      "name": "Cowboys and Angels - Remastered",
+      "artists": [
+        "George Michael"
+      ],
+      "album": "Listen Without Prejudice Vol. 1 (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fcfe16b59dd398fe8b79e0a8",
+      "uri": "spotify:track:1TDzHrMyt99Ey8IB72i7u9",
+      "duration_ms": 434733
+    },
+    {
+      "played_at": "2026-12-26T19:12:40.460Z",
+      "name": "Legendary Lovers",
+      "artists": [
+        "Katy Perry"
+      ],
+      "album": "PRISM",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731e9a057052d59004caf47e22",
+      "uri": "spotify:track:0pOZYYEJawmTAPtkzYKSa2",
+      "duration_ms": 224216
+    },
+    {
+      "played_at": "2026-12-26T19:16:47.417Z",
+      "name": "kisses",
+      "artists": [
+        "Slowdive"
+      ],
+      "album": "everything is alive",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733b6a88b20e8c4dbbc013b25a",
+      "uri": "spotify:track:7LuPjGUfJqxuW14W4gMrU2",
+      "duration_ms": 237434
+    },
+    {
+      "played_at": "2026-12-26T19:24:21.883Z",
+      "name": "Wildflower",
+      "artists": [
+        "Beach House"
+      ],
+      "album": "Depression Cherry",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739b7190e673e46271b2754aab",
+      "uri": "spotify:track:24bzJwjGBWtGCs7xKIKQsB",
+      "duration_ms": 219453
+    },
+    {
+      "played_at": "2026-12-26T19:27:41.390Z",
+      "name": "Lies in the Eyes of Love",
+      "artists": [
+        "Part Time"
+      ],
+      "album": "Lies in the Eyes of Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733f3cbc5f0cf769239068d4b2",
+      "uri": "spotify:track:5JQuDFh7QKTjJDoEQAmaO8",
+      "duration_ms": 196360
+    },
+    {
+      "played_at": "2026-12-26T19:31:11.292Z",
+      "name": "Blue Jeans - Remastered 2011",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:77XvocHaWXkG39G4qag6BG",
+      "duration_ms": 209440
+    },
+    {
+      "played_at": "2026-12-26T19:34:18.496Z",
+      "name": "Back to the Old House - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ],
+      "album": "Louder Than Bombs",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c9b31b01e4d81f8289e49574",
+      "uri": "spotify:track:6LUGvXEAK8WxIBYK43uoTb",
+      "duration_ms": 186626
+    },
+    {
+      "played_at": "2026-12-26T19:40:02.248Z",
+      "name": "Sodus",
+      "artists": [
+        "Cemeteries"
+      ],
+      "album": "Barrow",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c38d6003a6ca8bffde493e3c",
+      "uri": "spotify:track:7aLY6B54haJSNbcu5vM8r1",
+      "duration_ms": 398889
+    },
+    {
+      "played_at": "2026-12-26T19:46:19.834Z",
+      "name": "The Trip - 2023 Remaster",
+      "artists": [
+        "Still Corners"
+      ],
+      "album": "Strange Pleasures: 10th Anniversary Edition (2023 Remaster)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734f32976dd19a3fd1d380aec6",
+      "uri": "spotify:track:1YM3cVri0CmSX7c71gwALR",
+      "duration_ms": 373266
+    },
+    {
+      "played_at": "2026-12-26T19:50:10.407Z",
+      "name": "The Blonde",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "French Exit",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e1bc1af856b42dd7fdba9f84",
+      "uri": "spotify:track:72cGBEqu7RitIOoACXYjfR",
+      "duration_ms": 227760
+    },
+    {
+      "played_at": "2026-12-26T19:54:28.724Z",
+      "name": "When I'm Small",
+      "artists": [
+        "Phantogram"
+      ],
+      "album": "Eyelid Movies",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735f192d3bcd5fed10b0884af9",
+      "uri": "spotify:track:1U3BASc885MPCYOzYwOIpO",
+      "duration_ms": 249066
+    },
+    {
+      "played_at": "2026-12-26T20:04:40.895Z",
+      "name": "Old Money",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Ultraviolence (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+      "uri": "spotify:track:6IfPyMb0Sxptpx6jBUATOS",
+      "duration_ms": 271480
+    },
+    {
+      "played_at": "2026-12-26T20:09:12.519Z",
+      "name": "Sugar for the Pill",
+      "artists": [
+        "Slowdive"
+      ],
+      "album": "Slowdive",
+      "image": "https://i.scdn.co/image/ab67616d0000b273dacae168c80f791843f52439",
+      "uri": "spotify:track:0eVz3hV2xOXdneGpnWDFpb",
+      "duration_ms": 270918
+    },
+    {
+      "played_at": "2026-12-26T20:14:11.488Z",
+      "name": "Silver Soul",
+      "artists": [
+        "Beach House"
+      ],
+      "album": "Teen Dream",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ba6a1b973e91955ab23c50c",
+      "uri": "spotify:track:2LZ2CNbcbJrwh53pitRgom",
+      "duration_ms": 298680
+    },
+    {
+      "played_at": "2026-12-26T20:17:20.745Z",
+      "name": "Ain't In LA",
+      "artists": [
+        "ADÉLA"
+      ],
+      "album": "PRIMA",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+      "uri": "spotify:track:6U9VpmP3dEinuezxCJ2Zg9",
+      "duration_ms": 184927
+    },
+    {
+      "played_at": "2026-12-26T20:23:26.063Z",
+      "name": "Opera House",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "album": "Cigarettes After Sex",
+      "image": "https://i.scdn.co/image/ab67616d0000b273dfed999f959177dfc4f33cdc",
+      "uri": "spotify:track:2Ddfm2NQwTRsf7YVlt258S",
+      "duration_ms": 364680
+    },
+    {
+      "played_at": "2026-12-26T20:26:55.384Z",
+      "name": "Housewife",
+      "artists": [
+        "Tate McRae"
+      ],
+      "album": "Housewife",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+      "uri": "spotify:track:2sFepQNyl1WjpROruP8bJ0",
+      "duration_ms": 208810
+    },
+    {
+      "played_at": "2026-12-26T20:28:50.485Z",
+      "name": "Please, Please, Please, Let Me Get What I Want - 2011 Remaster",
+      "artists": [
+        "The Smiths"
+      ],
+      "album": "Hatful of Hollow",
+      "image": "https://i.scdn.co/image/ab67616d0000b27304480d4422fe67d383386660",
+      "uri": "spotify:track:6BrMEbPSSj55nQhkgf6DnE",
+      "duration_ms": 112706
+    },
+    {
+      "played_at": "2026-12-26T20:32:41.515Z",
+      "name": "Without You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:4r3v5fSWyEoZR7HQVUcYYb",
+      "duration_ms": 228933
+    },
+    {
+      "played_at": "2026-12-26T20:37:29.846Z",
+      "name": "Andromeda",
+      "artists": [
+        "Weyes Blood"
+      ],
+      "album": "Titanic Rising",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730c64e752dec4c08362cc4a88",
+      "uri": "spotify:track:51EMSRpNm9Rg5rGViVCczv",
+      "duration_ms": 280186
+    },
+    {
+      "played_at": "2026-12-26T20:41:03.594Z",
+      "name": "Weirdo",
+      "artists": [
+        "Suki Waterhouse"
+      ],
+      "album": "Loveland",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a1277199bf4a7b3f4724fb12",
+      "uri": "spotify:track:0sZLzafgqCzvnzhh8B97r2",
+      "duration_ms": 211280
+    },
+    {
+      "played_at": "2026-12-26T20:46:19.993Z",
+      "name": "Until I Drown",
+      "artists": [
+        "Tears For Fears"
+      ],
+      "album": "Raoul And The Kings Of Spain (Expanded Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e13c4c3f032a9e2831020c05",
+      "uri": "spotify:track:2PuQEAptgxvEsFudmqbRJR",
+      "duration_ms": 202800
+    },
+    {
+      "played_at": "2026-12-26T20:53:36.253Z",
+      "name": "Until I Drown",
+      "artists": [
+        "Tears For Fears"
+      ],
+      "album": "Raoul And The Kings Of Spain (Expanded Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e13c4c3f032a9e2831020c05",
+      "uri": "spotify:track:2PuQEAptgxvEsFudmqbRJR",
+      "duration_ms": 202800
+    },
+    {
+      "played_at": "2026-12-26T20:59:00.800Z",
+      "name": "Season Of The Witch",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\")",
+      "image": "https://i.scdn.co/image/ab67616d0000b273907eb61538162a5a6fb366ba",
+      "uri": "spotify:track:5DSi7heBC8eTIFROBvttnp",
+      "duration_ms": 247147
+    },
+    {
+      "played_at": "2026-12-26T21:02:36.997Z",
+      "name": "Tulsa Jesus Freak",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+      "uri": "spotify:track:0hyImI8JaWONOrzKH7kJsC",
+      "duration_ms": 215673
+    },
+    {
+      "played_at": "2026-12-26T21:14:32.132Z",
+      "name": "Lies (feat. Lana Del Rey)",
+      "artists": [
+        "Zach Bryan",
+        "Lana Del Rey"
+      ],
+      "album": "Lies (feat. Lana Del Rey)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
+      "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
+      "duration_ms": 220588
     }
   ]
 }
