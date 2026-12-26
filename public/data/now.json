@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T18:29:38.975Z",
+  "updated_at": "2026-12-26T00:58:38.043Z",
   "is_playing": false,
   "track": {
-    "name": "Made to Fall in Love",
+    "name": "Thunder",
     "artists": [
-      "Daniel Caesar"
+      "Lana Del Rey"
     ],
-    "album": "Spotify Singles",
-    "image": "https://i.scdn.co/image/ab67616d0000b273fcbc03825007be8e36e48d26",
-    "uri": "spotify:track:36h1hoNVjKcsLUH2NzGmPj"
+    "album": "Blue Banisters",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736946deb6f548e464b385ee0e",
+    "uri": "spotify:track:4y9vLiQ9mQb6XNEtc4K6ou"
   },
-  "played_at": "2026-12-25T15:54:06.006Z"
+  "played_at": "2026-12-25T20:11:55.385Z"
 }
