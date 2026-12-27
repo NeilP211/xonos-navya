@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T04:53:35.840Z",
+  "updated_at": "2026-12-27T12:51:43.529Z",
   "is_playing": false,
   "track": {
-    "name": "Colors of the Wind",
+    "name": "Once Upon a Dream - From \"Maleficent\" / Pop Version",
     "artists": [
-      "Judy Kuhn"
+      "Lana Del Rey"
     ],
-    "album": "Pocahontas",
-    "image": "https://i.scdn.co/image/ab67616d0000b273281dfd7af2ee99a124404623",
-    "uri": "spotify:track:1OYOLWqKmhkFIx2KC9ek1a"
+    "album": "Once Upon a Dream (from \"Maleficent\") [Original Motion Picture Soundtrack]",
+    "image": "https://i.scdn.co/image/ab67616d0000b273fa644aeb3f0226b4f81f45e6",
+    "uri": "spotify:track:3liiZRlJxa8GeLUgWMoIeu"
   },
-  "played_at": "2026-12-27T02:10:15.571Z"
+  "played_at": "2026-12-27T02:12:57.565Z"
 }
