@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T12:51:43.529Z",
+  "updated_at": "2026-12-27T19:29:00.296Z",
   "is_playing": false,
   "track": {
-    "name": "Once Upon a Dream - From \"Maleficent\" / Pop Version",
+    "name": "Stand Inside Your Love",
     "artists": [
-      "Lana Del Rey"
+      "The Smashing Pumpkins"
     ],
-    "album": "Once Upon a Dream (from \"Maleficent\") [Original Motion Picture Soundtrack]",
-    "image": "https://i.scdn.co/image/ab67616d0000b273fa644aeb3f0226b4f81f45e6",
-    "uri": "spotify:track:3liiZRlJxa8GeLUgWMoIeu"
+    "album": "Machina / The Machines Of God",
+    "image": "https://i.scdn.co/image/ab67616d0000b273e24f7aaa97e6311d8fa89e1c",
+    "uri": "spotify:track:3RciEQxS7PxtLqMs7OwRsU"
   },
-  "played_at": "2026-12-27T02:12:57.565Z"
+  "played_at": "2026-12-27T18:22:09.713Z"
 }

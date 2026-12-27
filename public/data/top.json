@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:51:43.346Z",
+  "generated_at": "2026-12-27T19:29:00.006Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -32,18 +32,6 @@
         },
         {
           "rank": 3,
-          "name": "The Lost Soul Down X Lost Soul",
-          "artists": [
-            "NBSPLV"
-          ],
-          "album": "The Lost Soul Down X Lost Soul",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734e150c941941594a25bec73f",
-          "uri": "spotify:track:0kbBU3ey5IkKwPvDHXJOry",
-          "url": "https://open.spotify.com/track/0kbBU3ey5IkKwPvDHXJOry",
-          "duration_ms": 151348
-        },
-        {
-          "rank": 4,
           "name": "Young And Beautiful",
           "artists": [
             "Lana Del Rey"
@@ -55,7 +43,7 @@
           "duration_ms": 236053
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -67,7 +55,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Lovesick",
           "artists": [
             "Laufey"
@@ -79,7 +67,7 @@
           "duration_ms": 225360
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Snow On The Beach (feat. More Lana Del Rey)",
           "artists": [
             "Taylor Swift",
@@ -92,7 +80,7 @@
           "duration_ms": 229942
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Cherry",
           "artists": [
             "Lana Del Rey"
@@ -104,7 +92,7 @@
           "duration_ms": 180902
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Art Deco",
           "artists": [
             "Lana Del Rey"
@@ -116,7 +104,7 @@
           "duration_ms": 295066
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "White Mustang",
           "artists": [
             "Lana Del Rey"
@@ -128,7 +116,7 @@
           "duration_ms": 164710
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Save Me",
           "artists": [
             "Chief Keef"
@@ -140,7 +128,7 @@
           "duration_ms": 214439
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Never Stop",
           "artists": [
             "ian"
@@ -152,7 +140,7 @@
           "duration_ms": 127872
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Crazy For You",
           "artists": [
             "Lana Del Rey"
@@ -164,7 +152,7 @@
           "duration_ms": 223683
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Brooklyn Baby",
           "artists": [
             "Lana Del Rey"
@@ -176,7 +164,7 @@
           "duration_ms": 351640
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Tulsa Jesus Freak",
           "artists": [
             "Lana Del Rey"
@@ -186,6 +174,18 @@
           "uri": "spotify:track:0hyImI8JaWONOrzKH7kJsC",
           "url": "https://open.spotify.com/track/0hyImI8JaWONOrzKH7kJsC",
           "duration_ms": 215673
+        },
+        {
+          "rank": 15,
+          "name": "The Lost Soul Down X Lost Soul",
+          "artists": [
+            "NBSPLV"
+          ],
+          "album": "The Lost Soul Down X Lost Soul",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734e150c941941594a25bec73f",
+          "uri": "spotify:track:0kbBU3ey5IkKwPvDHXJOry",
+          "url": "https://open.spotify.com/track/0kbBU3ey5IkKwPvDHXJOry",
+          "duration_ms": 151348
         },
         {
           "rank": 16,
@@ -728,46 +728,6 @@
         },
         {
           "rank": 15,
-          "name": "The Marías",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
-          "genres": [],
-          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
-          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
-        },
-        {
-          "rank": 16,
-          "name": "EsDeeKid",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
-          "genres": [],
-          "uri": "spotify:artist:0EyhkwP3UnwGFBy6xwKjSy",
-          "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
-        },
-        {
-          "rank": 17,
-          "name": "Mac DeMarco",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
-          "genres": [],
-          "uri": "spotify:artist:3Sz7ZnJQBIHsXLUSo0OQtM",
-          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
-        },
-        {
-          "rank": 18,
-          "name": "Strawberry Guy",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb7ac4cc120d86b3e14bc0a4cd",
-          "genres": [],
-          "uri": "spotify:artist:1AbJ2cmwK400LSvdvBL5Jc",
-          "url": "https://open.spotify.com/artist/1AbJ2cmwK400LSvdvBL5Jc"
-        },
-        {
-          "rank": 19,
-          "name": "Stan Getz",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
-          "genres": [],
-          "uri": "spotify:artist:0FMucZsEnCxs5pqBjHjIc8",
-          "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
-        },
-        {
-          "rank": 20,
           "name": "Beach House",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb3e38a46a56a423d8f741c09",
           "genres": [],
@@ -775,7 +735,63 @@
           "url": "https://open.spotify.com/artist/56ZTgzPBDge0OvCGgMO3OY"
         },
         {
+          "rank": 16,
+          "name": "The Marías",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
+          "genres": [],
+          "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        },
+        {
+          "rank": 17,
+          "name": "EsDeeKid",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
+          "genres": [],
+          "uri": "spotify:artist:0EyhkwP3UnwGFBy6xwKjSy",
+          "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
+        },
+        {
+          "rank": 18,
+          "name": "Mac DeMarco",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
+          "genres": [],
+          "uri": "spotify:artist:3Sz7ZnJQBIHsXLUSo0OQtM",
+          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
+        },
+        {
+          "rank": 19,
+          "name": "Strawberry Guy",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb7ac4cc120d86b3e14bc0a4cd",
+          "genres": [],
+          "uri": "spotify:artist:1AbJ2cmwK400LSvdvBL5Jc",
+          "url": "https://open.spotify.com/artist/1AbJ2cmwK400LSvdvBL5Jc"
+        },
+        {
+          "rank": 20,
+          "name": "Stan Getz",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
+          "genres": [],
+          "uri": "spotify:artist:0FMucZsEnCxs5pqBjHjIc8",
+          "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
+        },
+        {
           "rank": 21,
+          "name": "Slowdive",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb653481f50df3c11791d6132a",
+          "genres": [],
+          "uri": "spotify:artist:72X6FHxaShda0XeQw3vbeF",
+          "url": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF"
+        },
+        {
+          "rank": 22,
+          "name": "Rich Amiri",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
+          "genres": [],
+          "uri": "spotify:artist:2sF5nNXnrrsCPZlt8ZpyGd",
+          "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
+        },
+        {
+          "rank": 23,
           "name": "Bill Evans Trio",
           "image": "https://i.scdn.co/image/ab6772690000c46c2539dd4ebc808824e4039205",
           "genres": [],
@@ -783,7 +799,7 @@
           "url": "https://open.spotify.com/artist/3VEG6gxFIMfl4Cdog26avS"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "name": "Coleman Hawkins Quartet",
           "image": "https://i.scdn.co/image/ab67616d0000b27380c7abe315b513927e8556f4",
           "genres": [],
@@ -791,12 +807,44 @@
           "url": "https://open.spotify.com/artist/4dW1iedUigtloIFhrGK5uC"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "name": "Vince Guaraldi",
           "image": "https://i.scdn.co/image/ab6772690000c46cd2ae7745c424af9512c008d7",
           "genres": [],
           "uri": "spotify:artist:7gXUrN8vgmVhKVCkw9pavV",
           "url": "https://open.spotify.com/artist/7gXUrN8vgmVhKVCkw9pavV"
+        },
+        {
+          "rank": 26,
+          "name": "Cocteau Twins",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb00f01cecce8a4475c3de0998",
+          "genres": [],
+          "uri": "spotify:artist:5Wabl1lPdNOeIn0SQ5A1mp",
+          "url": "https://open.spotify.com/artist/5Wabl1lPdNOeIn0SQ5A1mp"
+        },
+        {
+          "rank": 27,
+          "name": "Migos",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebf4593f7b778219838d858c34",
+          "genres": [],
+          "uri": "spotify:artist:6oMuImdp5ZcFhWP0ESe6mG",
+          "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
+        },
+        {
+          "rank": 28,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "rank": 29,
+          "name": "The Smiths",
+          "image": "https://i.scdn.co/image/481b980af463122013e4578c08fb8c5cbfaed1e9",
+          "genres": [],
+          "uri": "spotify:artist:3yY2gUcIsjMr8hjo51PoJ8",
+          "url": "https://open.spotify.com/artist/3yY2gUcIsjMr8hjo51PoJ8"
         }
       ]
     },

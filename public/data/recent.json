@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:51:43.496Z",
+  "updated_at": "2026-12-27T19:29:00.157Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -5617,6 +5617,127 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273fa644aeb3f0226b4f81f45e6",
       "uri": "spotify:track:3liiZRlJxa8GeLUgWMoIeu",
       "duration_ms": 203080
+    },
+    {
+      "played_at": "2026-12-27T17:06:40.365Z",
+      "name": "AINT NOTHING",
+      "artists": [
+        "Rich Amiri"
+      ],
+      "album": "Ghetto Fabulous",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+      "uri": "spotify:track:4HmE2Qs4HHAtqc1UBNIMtz",
+      "duration_ms": 154879
+    },
+    {
+      "played_at": "2026-12-27T17:11:59.238Z",
+      "name": "Trap Queen",
+      "artists": [
+        "Fetty Wap"
+      ],
+      "album": "Fetty Wap (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273df7c1e1c441dd172ea8f29f9",
+      "uri": "spotify:track:2d8JP84HNLKhmd6IYOoupQ",
+      "duration_ms": 222093
+    },
+    {
+      "played_at": "2026-12-27T17:17:51.462Z",
+      "name": "ONE CALL",
+      "artists": [
+        "Rich Amiri"
+      ],
+      "album": "Ghetto Fabulous",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+      "uri": "spotify:track:69phA1R4gmQsBFRQ3INW8C",
+      "duration_ms": 121399
+    },
+    {
+      "played_at": "2026-12-27T17:37:27.375Z",
+      "name": "Wildflower",
+      "artists": [
+        "Beach House"
+      ],
+      "album": "Depression Cherry",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739b7190e673e46271b2754aab",
+      "uri": "spotify:track:24bzJwjGBWtGCs7xKIKQsB",
+      "duration_ms": 219453
+    },
+    {
+      "played_at": "2026-12-27T17:40:29.743Z",
+      "name": "Lies in the Eyes of Love",
+      "artists": [
+        "Part Time"
+      ],
+      "album": "Lies in the Eyes of Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733f3cbc5f0cf769239068d4b2",
+      "uri": "spotify:track:5JQuDFh7QKTjJDoEQAmaO8",
+      "duration_ms": 196360
+    },
+    {
+      "played_at": "2026-12-27T17:42:01.771Z",
+      "name": "Sodus",
+      "artists": [
+        "Cemeteries"
+      ],
+      "album": "Barrow",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c38d6003a6ca8bffde493e3c",
+      "uri": "spotify:track:7aLY6B54haJSNbcu5vM8r1",
+      "duration_ms": 398889
+    },
+    {
+      "played_at": "2026-12-27T17:57:00.466Z",
+      "name": "When the Sun Hits",
+      "artists": [
+        "Slowdive"
+      ],
+      "album": "Souvlaki",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f6e31941d10e4819d290af41",
+      "uri": "spotify:track:0oxYB9GoOIDrdzniNdKC44",
+      "duration_ms": 285906
+    },
+    {
+      "played_at": "2026-12-27T18:03:45.672Z",
+      "name": "Heaven or Las Vegas",
+      "artists": [
+        "Cocteau Twins"
+      ],
+      "album": "Heaven or Las Vegas",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fe6211303e796f3d5b7a0e02",
+      "uri": "spotify:track:0AxZUYeQ9bZwSdt1LmZuok",
+      "duration_ms": 298400
+    },
+    {
+      "played_at": "2026-12-27T18:07:38.674Z",
+      "name": "Selfless",
+      "artists": [
+        "The Strokes"
+      ],
+      "album": "The New Abnormal",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3f1ba3de4659708c25d0f39",
+      "uri": "spotify:track:2t0wwvR15fc3K1ey8OiOaN",
+      "duration_ms": 222093
+    },
+    {
+      "played_at": "2026-12-27T18:17:54.720Z",
+      "name": "Landslide - Remastered",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Pisces Iscariot (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27361c64749ffd8f6728d55332b",
+      "uri": "spotify:track:6N7JMoaUYgo4pwPgsnSobr",
+      "duration_ms": 190586
+    },
+    {
+      "played_at": "2026-12-27T18:22:09.713Z",
+      "name": "Stand Inside Your Love",
+      "artists": [
+        "The Smashing Pumpkins"
+      ],
+      "album": "Machina / The Machines Of God",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e24f7aaa97e6311d8fa89e1c",
+      "uri": "spotify:track:3RciEQxS7PxtLqMs7OwRsU",
+      "duration_ms": 254493
     }
   ]
 }
