@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-26T21:31:55.518Z",
+  "updated_at": "2026-12-27T04:53:35.840Z",
   "is_playing": false,
   "track": {
-    "name": "Lies (feat. Lana Del Rey)",
+    "name": "Colors of the Wind",
     "artists": [
-      "Zach Bryan",
-      "Lana Del Rey"
+      "Judy Kuhn"
     ],
-    "album": "Lies (feat. Lana Del Rey)",
-    "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
-    "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA"
+    "album": "Pocahontas",
+    "image": "https://i.scdn.co/image/ab67616d0000b273281dfd7af2ee99a124404623",
+    "uri": "spotify:track:1OYOLWqKmhkFIx2KC9ek1a"
   },
-  "played_at": "2026-12-26T21:14:32.132Z"
+  "played_at": "2026-12-27T02:10:15.571Z"
 }
