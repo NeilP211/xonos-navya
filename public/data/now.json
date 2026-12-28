@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T19:29:00.296Z",
+  "updated_at": "2026-12-28T00:45:32.872Z",
   "is_playing": false,
   "track": {
-    "name": "Stand Inside Your Love",
+    "name": "Freak",
     "artists": [
-      "The Smashing Pumpkins"
+      "Lana Del Rey"
     ],
-    "album": "Machina / The Machines Of God",
-    "image": "https://i.scdn.co/image/ab67616d0000b273e24f7aaa97e6311d8fa89e1c",
-    "uri": "spotify:track:3RciEQxS7PxtLqMs7OwRsU"
+    "album": "Honeymoon",
+    "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+    "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR"
   },
-  "played_at": "2026-12-27T18:22:09.713Z"
+  "played_at": "2026-12-27T21:20:08.376Z"
 }

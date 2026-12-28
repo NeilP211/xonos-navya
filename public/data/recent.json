@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:29:00.157Z",
+  "updated_at": "2026-12-28T00:45:32.761Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -5738,6 +5738,176 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273e24f7aaa97e6311d8fa89e1c",
       "uri": "spotify:track:3RciEQxS7PxtLqMs7OwRsU",
       "duration_ms": 254493
+    },
+    {
+      "played_at": "2026-12-27T18:56:19.469Z",
+      "name": "Facetime (feat. G Herbo)",
+      "artists": [
+        "King Von",
+        "G Herbo"
+      ],
+      "album": "What It Means To Be King",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f190674d6e343416189f2596",
+      "uri": "spotify:track:0AfBqvVQowOxKyau7NxUWp",
+      "duration_ms": 156133
+    },
+    {
+      "played_at": "2026-12-27T20:18:10.167Z",
+      "name": "Tomorrow Never Came (feat. Sean Ono Lennon)",
+      "artists": [
+        "Lana Del Rey",
+        "Sean Ono Lennon"
+      ],
+      "album": "Lust For Life",
+      "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+      "uri": "spotify:track:6VZwnDUMkAZs36g6v9MVQX",
+      "duration_ms": 307540
+    },
+    {
+      "played_at": "2026-12-27T20:21:54.265Z",
+      "name": "Crazy For You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+      "duration_ms": 223683
+    },
+    {
+      "played_at": "2026-12-27T20:26:36.755Z",
+      "name": "Video Games",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:3WD91HQDBIavSapet3ZpjG",
+      "duration_ms": 281946
+    },
+    {
+      "played_at": "2026-12-27T20:31:15.357Z",
+      "name": "Let The Light In (feat. Father John Misty)",
+      "artists": [
+        "Lana Del Rey",
+        "Father John Misty"
+      ],
+      "album": "Did you know that there's a tunnel under Ocean Blvd",
+      "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
+      "uri": "spotify:track:4qG7hWhljsqqENL5PaLA2z",
+      "duration_ms": 278126
+    },
+    {
+      "played_at": "2026-12-27T20:36:10.893Z",
+      "name": "Art Deco",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Honeymoon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+      "uri": "spotify:track:5jqNQZBwbZWQXPWfo0ygZF",
+      "duration_ms": 295066
+    },
+    {
+      "played_at": "2026-12-27T20:47:35.702Z",
+      "name": "Dark Paradise",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:349XIp8EgHWJiIg5K0CUft",
+      "duration_ms": 243173
+    },
+    {
+      "played_at": "2026-12-27T20:51:02.898Z",
+      "name": "Paris, Texas (feat. SYML)",
+      "artists": [
+        "Lana Del Rey",
+        "SYML"
+      ],
+      "album": "Did you know that there's a tunnel under Ocean Blvd",
+      "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
+      "uri": "spotify:track:0Oqxt6JixieLHbwMfnJGWO",
+      "duration_ms": 206722
+    },
+    {
+      "played_at": "2026-12-27T20:55:34.594Z",
+      "name": "Chemtrails Over The Country Club",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+      "uri": "spotify:track:7bPWdJgx8vek7S5i5yAtvG",
+      "duration_ms": 271176
+    },
+    {
+      "played_at": "2026-12-27T21:00:07.565Z",
+      "name": "Happiness is a butterfly",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Norman Fucking Rockwell!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+      "uri": "spotify:track:3lG6OtGDsYAOALxEmubQQm",
+      "duration_ms": 272485
+    },
+    {
+      "played_at": "2026-12-27T21:04:32.790Z",
+      "name": "Summertime Sadness",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Born To Die – Paradise Edition (Special Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "uri": "spotify:track:1Ist6PR2BZR3n2z2Y5R6S1",
+      "duration_ms": 264773
+    },
+    {
+      "played_at": "2026-12-27T21:08:13.885Z",
+      "name": "Lies (feat. Lana Del Rey)",
+      "artists": [
+        "Zach Bryan",
+        "Lana Del Rey"
+      ],
+      "album": "Lies (feat. Lana Del Rey)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
+      "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
+      "duration_ms": 220588
+    },
+    {
+      "played_at": "2026-12-27T21:11:50.083Z",
+      "name": "Tulsa Jesus Freak",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
+      "uri": "spotify:track:0hyImI8JaWONOrzKH7kJsC",
+      "duration_ms": 215673
+    },
+    {
+      "played_at": "2026-12-27T21:15:12.781Z",
+      "name": "Doin' Time",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Norman Fucking Rockwell!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+      "uri": "spotify:track:0Oqc0kKFsQ6MhFOLBNZIGX",
+      "duration_ms": 202192
+    },
+    {
+      "played_at": "2026-12-27T21:20:08.376Z",
+      "name": "Freak",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Honeymoon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+      "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
+      "duration_ms": 295093
     }
   ]
 }

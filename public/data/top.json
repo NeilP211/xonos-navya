@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:29:00.006Z",
+  "generated_at": "2026-12-28T00:45:32.597Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -68,6 +68,18 @@
         },
         {
           "rank": 6,
+          "name": "Art Deco",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Honeymoon",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+          "uri": "spotify:track:5jqNQZBwbZWQXPWfo0ygZF",
+          "url": "https://open.spotify.com/track/5jqNQZBwbZWQXPWfo0ygZF",
+          "duration_ms": 295066
+        },
+        {
+          "rank": 7,
           "name": "Snow On The Beach (feat. More Lana Del Rey)",
           "artists": [
             "Taylor Swift",
@@ -80,7 +92,7 @@
           "duration_ms": 229942
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Cherry",
           "artists": [
             "Lana Del Rey"
@@ -90,18 +102,6 @@
           "uri": "spotify:track:1Ym6aMuT5bliaZMC67AmPp",
           "url": "https://open.spotify.com/track/1Ym6aMuT5bliaZMC67AmPp",
           "duration_ms": 180902
-        },
-        {
-          "rank": 8,
-          "name": "Art Deco",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Honeymoon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
-          "uri": "spotify:track:5jqNQZBwbZWQXPWfo0ygZF",
-          "url": "https://open.spotify.com/track/5jqNQZBwbZWQXPWfo0ygZF",
-          "duration_ms": 295066
         },
         {
           "rank": 9,
@@ -117,30 +117,6 @@
         },
         {
           "rank": 10,
-          "name": "Save Me",
-          "artists": [
-            "Chief Keef"
-          ],
-          "album": "The Leek (Vol. 1)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
-          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
-          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
-          "duration_ms": 214439
-        },
-        {
-          "rank": 11,
-          "name": "Never Stop",
-          "artists": [
-            "ian"
-          ],
-          "album": "Valedictorian [Deluxe]",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
-          "duration_ms": 127872
-        },
-        {
-          "rank": 12,
           "name": "Crazy For You",
           "artists": [
             "Lana Del Rey"
@@ -152,19 +128,7 @@
           "duration_ms": 223683
         },
         {
-          "rank": 13,
-          "name": "Brooklyn Baby",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Ultraviolence (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
-          "uri": "spotify:track:1NZs6n6hl8UuMaX0UC0YTz",
-          "url": "https://open.spotify.com/track/1NZs6n6hl8UuMaX0UC0YTz",
-          "duration_ms": 351640
-        },
-        {
-          "rank": 14,
+          "rank": 11,
           "name": "Tulsa Jesus Freak",
           "artists": [
             "Lana Del Rey"
@@ -176,16 +140,53 @@
           "duration_ms": 215673
         },
         {
-          "rank": 15,
-          "name": "The Lost Soul Down X Lost Soul",
+          "rank": 12,
+          "name": "Never Stop",
           "artists": [
-            "NBSPLV"
+            "ian"
           ],
-          "album": "The Lost Soul Down X Lost Soul",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734e150c941941594a25bec73f",
-          "uri": "spotify:track:0kbBU3ey5IkKwPvDHXJOry",
-          "url": "https://open.spotify.com/track/0kbBU3ey5IkKwPvDHXJOry",
-          "duration_ms": 151348
+          "album": "Valedictorian [Deluxe]",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+          "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
+          "url": "https://open.spotify.com/track/26RFoBzKs36gTlbJCmtsFa",
+          "duration_ms": 127872
+        },
+        {
+          "rank": 13,
+          "name": "Paris, Texas (feat. SYML)",
+          "artists": [
+            "Lana Del Rey",
+            "SYML"
+          ],
+          "album": "Did you know that there's a tunnel under Ocean Blvd",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
+          "uri": "spotify:track:0Oqxt6JixieLHbwMfnJGWO",
+          "url": "https://open.spotify.com/track/0Oqxt6JixieLHbwMfnJGWO",
+          "duration_ms": 206722
+        },
+        {
+          "rank": 14,
+          "name": "Brooklyn Baby",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:1NZs6n6hl8UuMaX0UC0YTz",
+          "url": "https://open.spotify.com/track/1NZs6n6hl8UuMaX0UC0YTz",
+          "duration_ms": 351640
+        },
+        {
+          "rank": 15,
+          "name": "Freak",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Honeymoon",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+          "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
+          "url": "https://open.spotify.com/track/3sYDVtqO35oRSOIMx7dOqR",
+          "duration_ms": 295093
         },
         {
           "rank": 16,
@@ -213,19 +214,6 @@
         },
         {
           "rank": 18,
-          "name": "Paris, Texas (feat. SYML)",
-          "artists": [
-            "Lana Del Rey",
-            "SYML"
-          ],
-          "album": "Did you know that there's a tunnel under Ocean Blvd",
-          "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
-          "uri": "spotify:track:0Oqxt6JixieLHbwMfnJGWO",
-          "url": "https://open.spotify.com/track/0Oqxt6JixieLHbwMfnJGWO",
-          "duration_ms": 206722
-        },
-        {
-          "rank": 19,
           "name": "Love",
           "artists": [
             "Lana Del Rey"
@@ -237,19 +225,7 @@
           "duration_ms": 272742
         },
         {
-          "rank": 20,
-          "name": "Freak",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Honeymoon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
-          "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
-          "url": "https://open.spotify.com/track/3sYDVtqO35oRSOIMx7dOqR",
-          "duration_ms": 295093
-        },
-        {
-          "rank": 21,
+          "rank": 19,
           "name": "The Other Woman",
           "artists": [
             "Lana Del Rey"
@@ -261,7 +237,19 @@
           "duration_ms": 181960
         },
         {
-          "rank": 22,
+          "rank": 20,
+          "name": "Save Me",
+          "artists": [
+            "Chief Keef"
+          ],
+          "album": "The Leek (Vol. 1)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c8dc388095e6fe23f93df50",
+          "uri": "spotify:track:1kyOXuuefhYo3JtlyKnODj",
+          "url": "https://open.spotify.com/track/1kyOXuuefhYo3JtlyKnODj",
+          "duration_ms": 214439
+        },
+        {
+          "rank": 21,
           "name": "СВЕТЛАНА!",
           "artists": [
             "NEXTIME"
@@ -273,7 +261,7 @@
           "duration_ms": 96000
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Warm Company",
           "artists": [
             "Kings of Leon"
@@ -285,7 +273,7 @@
           "duration_ms": 217483
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Ultraviolence",
           "artists": [
             "Lana Del Rey"
@@ -297,7 +285,32 @@
           "duration_ms": 251480
         },
         {
+          "rank": 24,
+          "name": "Dark Paradise",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:48ae9wfgrP5ArdRpMiBTQo",
+          "url": "https://open.spotify.com/track/48ae9wfgrP5ArdRpMiBTQo",
+          "duration_ms": 243173
+        },
+        {
           "rank": 25,
+          "name": "Tomorrow Never Came (feat. Sean Ono Lennon)",
+          "artists": [
+            "Lana Del Rey",
+            "Sean Ono Lennon"
+          ],
+          "album": "Lust For Life",
+          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
+          "uri": "spotify:track:6VZwnDUMkAZs36g6v9MVQX",
+          "url": "https://open.spotify.com/track/6VZwnDUMkAZs36g6v9MVQX",
+          "duration_ms": 307540
+        },
+        {
+          "rank": 26,
           "name": "White Feather Hawk Tail Deer Hunter",
           "artists": [
             "Lana Del Rey"
@@ -309,7 +322,7 @@
           "duration_ms": 234049
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "SMOKE IT OFF!",
           "artists": [
             "Lumi Athena",
@@ -322,7 +335,7 @@
           "duration_ms": 117528
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Criminal",
           "artists": [
             "Britney Spears"
@@ -334,7 +347,7 @@
           "duration_ms": 225080
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "13 Beaches",
           "artists": [
             "Lana Del Rey"
@@ -346,7 +359,7 @@
           "duration_ms": 295569
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "The Blackest Day",
           "artists": [
             "Lana Del Rey"
@@ -356,18 +369,6 @@
           "uri": "spotify:track:45pI8224KKX9Gx5fiyvEAh",
           "url": "https://open.spotify.com/track/45pI8224KKX9Gx5fiyvEAh",
           "duration_ms": 365760
-        },
-        {
-          "rank": 30,
-          "name": "Dark Paradise",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:48ae9wfgrP5ArdRpMiBTQo",
-          "url": "https://open.spotify.com/track/48ae9wfgrP5ArdRpMiBTQo",
-          "duration_ms": 243173
         },
         {
           "rank": 31,
@@ -455,43 +456,6 @@
         },
         {
           "rank": 38,
-          "name": "Season Of The Witch",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\")",
-          "image": "https://i.scdn.co/image/ab67616d0000b273907eb61538162a5a6fb366ba",
-          "uri": "spotify:track:5DSi7heBC8eTIFROBvttnp",
-          "url": "https://open.spotify.com/track/5DSi7heBC8eTIFROBvttnp",
-          "duration_ms": 247147
-        },
-        {
-          "rank": 39,
-          "name": "Salvatore",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Honeymoon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
-          "uri": "spotify:track:21qg0IBZf8R12qHd9A3AA4",
-          "url": "https://open.spotify.com/track/21qg0IBZf8R12qHd9A3AA4",
-          "duration_ms": 281093
-        },
-        {
-          "rank": 40,
-          "name": "Tomorrow Never Came (feat. Sean Ono Lennon)",
-          "artists": [
-            "Lana Del Rey",
-            "Sean Ono Lennon"
-          ],
-          "album": "Lust For Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b27395e2fd1accb339fa14878190",
-          "uri": "spotify:track:6VZwnDUMkAZs36g6v9MVQX",
-          "url": "https://open.spotify.com/track/6VZwnDUMkAZs36g6v9MVQX",
-          "duration_ms": 307540
-        },
-        {
-          "rank": 41,
           "name": "Happiness is a butterfly",
           "artists": [
             "Lana Del Rey"
@@ -503,7 +467,56 @@
           "duration_ms": 272485
         },
         {
+          "rank": 39,
+          "name": "Season Of The Witch",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Season Of The Witch (From The Motion Picture \"Scary Stories To Tell In The Dark\")",
+          "image": "https://i.scdn.co/image/ab67616d0000b273907eb61538162a5a6fb366ba",
+          "uri": "spotify:track:5DSi7heBC8eTIFROBvttnp",
+          "url": "https://open.spotify.com/track/5DSi7heBC8eTIFROBvttnp",
+          "duration_ms": 247147
+        },
+        {
+          "rank": 40,
+          "name": "Salvatore",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Honeymoon",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
+          "uri": "spotify:track:21qg0IBZf8R12qHd9A3AA4",
+          "url": "https://open.spotify.com/track/21qg0IBZf8R12qHd9A3AA4",
+          "duration_ms": 281093
+        },
+        {
+          "rank": 41,
+          "name": "Video Games",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Born To Die (Deluxe Version)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
+          "uri": "spotify:track:33HucJaMg7OBQLqmaVx58p",
+          "url": "https://open.spotify.com/track/33HucJaMg7OBQLqmaVx58p",
+          "duration_ms": 281946
+        },
+        {
           "rank": 42,
+          "name": "Lies (feat. Lana Del Rey)",
+          "artists": [
+            "Zach Bryan",
+            "Lana Del Rey"
+          ],
+          "album": "Lies (feat. Lana Del Rey)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
+          "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
+          "url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA",
+          "duration_ms": 220588
+        },
+        {
+          "rank": 43,
           "name": "Did you know that there's a tunnel under Ocean Blvd",
           "artists": [
             "Lana Del Rey"
@@ -515,7 +528,7 @@
           "duration_ms": 285050
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "Nola 09",
           "artists": [
             "POODEE"
@@ -525,18 +538,6 @@
           "uri": "spotify:track:0xFbofR7hCdyS29ooMHP1P",
           "url": "https://open.spotify.com/track/0xFbofR7hCdyS29ooMHP1P",
           "duration_ms": 161687
-        },
-        {
-          "rank": 44,
-          "name": "Video Games",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Born To Die (Deluxe Version)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273959280fee07d485cb5b56fe7",
-          "uri": "spotify:track:33HucJaMg7OBQLqmaVx58p",
-          "url": "https://open.spotify.com/track/33HucJaMg7OBQLqmaVx58p",
-          "duration_ms": 281946
         },
         {
           "rank": 45,
@@ -552,6 +553,19 @@
         },
         {
           "rank": 46,
+          "name": "Let The Light In (feat. Father John Misty)",
+          "artists": [
+            "Lana Del Rey",
+            "Father John Misty"
+          ],
+          "album": "Did you know that there's a tunnel under Ocean Blvd",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
+          "uri": "spotify:track:4qG7hWhljsqqENL5PaLA2z",
+          "url": "https://open.spotify.com/track/4qG7hWhljsqqENL5PaLA2z",
+          "duration_ms": 278126
+        },
+        {
+          "rank": 47,
           "name": "Golden Brown - Female Version",
           "artists": [
             "rudo made it",
@@ -564,7 +578,7 @@
           "duration_ms": 165096
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Dealer",
           "artists": [
             "Lana Del Rey"
@@ -576,7 +590,19 @@
           "duration_ms": 274293
         },
         {
-          "rank": 48,
+          "rank": 49,
+          "name": "Doin' Time",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Norman Fucking Rockwell!",
+          "image": "https://i.scdn.co/image/ab67616d0000b273879e9318cb9f4e05ee552ac9",
+          "uri": "spotify:track:0Oqc0kKFsQ6MhFOLBNZIGX",
+          "url": "https://open.spotify.com/track/0Oqc0kKFsQ6MhFOLBNZIGX",
+          "duration_ms": 202192
+        },
+        {
+          "rank": 50,
           "name": "Radio",
           "artists": [
             "Lana Del Rey"
@@ -586,31 +612,6 @@
           "uri": "spotify:track:0PZ04XgQ14FmKZBg3Gxlhr",
           "url": "https://open.spotify.com/track/0PZ04XgQ14FmKZBg3Gxlhr",
           "duration_ms": 214586
-        },
-        {
-          "rank": 49,
-          "name": "Lies (feat. Lana Del Rey)",
-          "artists": [
-            "Zach Bryan",
-            "Lana Del Rey"
-          ],
-          "album": "Lies (feat. Lana Del Rey)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
-          "uri": "spotify:track:4EVSMqqVEehvyyOBmjNTlA",
-          "url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA",
-          "duration_ms": 220588
-        },
-        {
-          "rank": 50,
-          "name": "Around the World (La La La La La)",
-          "artists": [
-            "A Touch Of Class"
-          ],
-          "album": "Planet Pop",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c6d30521f524b4a1e50fecdc",
-          "uri": "spotify:track:6inVHhmG2qEhwFR2eiWXjH",
-          "url": "https://open.spotify.com/track/6inVHhmG2qEhwFR2eiWXjH",
-          "duration_ms": 215506
         }
       ],
       "artists": [
@@ -736,6 +737,14 @@
         },
         {
           "rank": 16,
+          "name": "King Von",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb5c0b2129a88c7d6ed0704556",
+          "genres": [],
+          "uri": "spotify:artist:6QtgPSJPSzcnn7dPZ4VINp",
+          "url": "https://open.spotify.com/artist/6QtgPSJPSzcnn7dPZ4VINp"
+        },
+        {
+          "rank": 17,
           "name": "The Marías",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
           "genres": [],
@@ -743,7 +752,7 @@
           "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "EsDeeKid",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfe6d53e126b70d1c2594b434",
           "genres": [],
@@ -751,7 +760,7 @@
           "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Mac DeMarco",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
           "genres": [],
@@ -759,7 +768,7 @@
           "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Strawberry Guy",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7ac4cc120d86b3e14bc0a4cd",
           "genres": [],
@@ -767,7 +776,7 @@
           "url": "https://open.spotify.com/artist/1AbJ2cmwK400LSvdvBL5Jc"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Stan Getz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
           "genres": [],
@@ -775,7 +784,7 @@
           "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Slowdive",
           "image": "https://i.scdn.co/image/ab6761610000e5eb653481f50df3c11791d6132a",
           "genres": [],
@@ -783,7 +792,7 @@
           "url": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Rich Amiri",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc1b3440559e08c540890848e",
           "genres": [],
@@ -791,7 +800,7 @@
           "url": "https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Bill Evans Trio",
           "image": "https://i.scdn.co/image/ab6772690000c46c2539dd4ebc808824e4039205",
           "genres": [],
@@ -799,7 +808,7 @@
           "url": "https://open.spotify.com/artist/3VEG6gxFIMfl4Cdog26avS"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Coleman Hawkins Quartet",
           "image": "https://i.scdn.co/image/ab67616d0000b27380c7abe315b513927e8556f4",
           "genres": [],
@@ -807,7 +816,7 @@
           "url": "https://open.spotify.com/artist/4dW1iedUigtloIFhrGK5uC"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Vince Guaraldi",
           "image": "https://i.scdn.co/image/ab6772690000c46cd2ae7745c424af9512c008d7",
           "genres": [],
@@ -815,7 +824,7 @@
           "url": "https://open.spotify.com/artist/7gXUrN8vgmVhKVCkw9pavV"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Cocteau Twins",
           "image": "https://i.scdn.co/image/ab6761610000e5eb00f01cecce8a4475c3de0998",
           "genres": [],
@@ -823,7 +832,7 @@
           "url": "https://open.spotify.com/artist/5Wabl1lPdNOeIn0SQ5A1mp"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Migos",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf4593f7b778219838d858c34",
           "genres": [],
@@ -831,7 +840,7 @@
           "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Drake",
           "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
           "genres": [],
@@ -839,7 +848,7 @@
           "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "The Smiths",
           "image": "https://i.scdn.co/image/481b980af463122013e4578c08fb8c5cbfaed1e9",
           "genres": [],
