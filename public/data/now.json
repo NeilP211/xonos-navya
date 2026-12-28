@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T10:58:52.475Z",
-  "is_playing": false,
+  "updated_at": "2026-12-28T22:08:29.187Z",
+  "is_playing": true,
   "track": {
-    "name": "The Abyss (feat. Lana Del Rey)",
+    "name": "Wish (feat. Trippie Redd) - Trippie Mix",
     "artists": [
-      "The Weeknd",
-      "Lana Del Rey"
+      "Diplo",
+      "Trippie Redd"
     ],
-    "album": "Hurry Up Tomorrow",
-    "image": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
-    "uri": "spotify:track:5ZDKPFRZC6QlJpf8bCIXTs"
+    "album": "LIFE'S A TRIP",
+    "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
+    "uri": "spotify:track:0c0YHn3DIQLl1opsQDd9kO"
   },
-  "played_at": "2026-12-27T21:23:45.422Z"
+  "played_at": "2026-12-28T22:08:29.187Z"
 }
