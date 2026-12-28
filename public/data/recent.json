@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:45:32.761Z",
+  "updated_at": "2026-12-28T10:58:52.385Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -5908,6 +5908,18 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
       "uri": "spotify:track:3sYDVtqO35oRSOIMx7dOqR",
       "duration_ms": 295093
+    },
+    {
+      "played_at": "2026-12-27T21:23:45.422Z",
+      "name": "The Abyss (feat. Lana Del Rey)",
+      "artists": [
+        "The Weeknd",
+        "Lana Del Rey"
+      ],
+      "album": "Hurry Up Tomorrow",
+      "image": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
+      "uri": "spotify:track:5ZDKPFRZC6QlJpf8bCIXTs",
+      "duration_ms": 282873
     }
   ]
 }
