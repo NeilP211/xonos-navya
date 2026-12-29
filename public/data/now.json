@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T22:08:29.187Z",
-  "is_playing": true,
+  "updated_at": "2026-12-29T06:26:27.662Z",
+  "is_playing": false,
   "track": {
-    "name": "Wish (feat. Trippie Redd) - Trippie Mix",
+    "name": "KEEP IT COOL",
     "artists": [
-      "Diplo",
-      "Trippie Redd"
+      "Internet Money",
+      "Rich Amiri"
     ],
-    "album": "LIFE'S A TRIP",
-    "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
-    "uri": "spotify:track:0c0YHn3DIQLl1opsQDd9kO"
+    "album": "KEEP IT COOL",
+    "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
+    "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5"
   },
-  "played_at": "2026-12-28T22:08:29.187Z"
+  "played_at": "2026-12-28T22:37:02.973Z"
 }

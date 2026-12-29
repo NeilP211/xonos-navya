@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:08:28.976Z",
+  "updated_at": "2026-12-29T06:26:27.570Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -6097,6 +6097,111 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273e0b64c8be3c4e804abcb2696",
       "uri": "spotify:track:0VgkVdmE4gld66l8iyGjgx",
       "duration_ms": 204600
+    },
+    {
+      "played_at": "2026-12-28T22:11:33.239Z",
+      "name": "Wish (feat. Trippie Redd) - Trippie Mix",
+      "artists": [
+        "Diplo",
+        "Trippie Redd"
+      ],
+      "album": "LIFE'S A TRIP",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
+      "uri": "spotify:track:0c0YHn3DIQLl1opsQDd9kO",
+      "duration_ms": 176874
+    },
+    {
+      "played_at": "2026-12-28T22:18:49.455Z",
+      "name": "KEEP IT COOL",
+      "artists": [
+        "Internet Money",
+        "Rich Amiri"
+      ],
+      "album": "KEEP IT COOL",
+      "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
+      "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5",
+      "duration_ms": 106666
+    },
+    {
+      "played_at": "2026-12-28T22:20:51.257Z",
+      "name": "the kill 2",
+      "artists": [
+        "Lex Amarni",
+        "2muchmotion"
+      ],
+      "album": "the kill 2",
+      "image": "https://i.scdn.co/image/ab67616d0000b27347c800c40f339462035bd0cc",
+      "uri": "spotify:track:7MZyREIMPkgc7v5vzCGw87",
+      "duration_ms": 121294
+    },
+    {
+      "played_at": "2026-12-28T22:23:47.716Z",
+      "name": "OH I DID",
+      "artists": [
+        "Yeat",
+        "NGeeYL"
+      ],
+      "album": "DANGEROUS SUMMER",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d581e4b339c05d37a96be5ea",
+      "uri": "spotify:track:3mQCDD74WImZLkQxMvmxoK",
+      "duration_ms": 176000
+    },
+    {
+      "played_at": "2026-12-28T22:27:23.091Z",
+      "name": "Save Me",
+      "artists": [
+        "Chief Keef"
+      ],
+      "album": "Save Me",
+      "image": "https://i.scdn.co/image/ab67616d0000b273008ab78467a893675f88ad2a",
+      "uri": "spotify:track:5VjQTikdqkiKi1XtXTVdc8",
+      "duration_ms": 214853
+    },
+    {
+      "played_at": "2026-12-28T22:29:13.539Z",
+      "name": "Century",
+      "artists": [
+        "EsDeeKid"
+      ],
+      "album": "Century",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a32035fb4dc274af4777e11d",
+      "uri": "spotify:track:0rPRXELxLOOgvc1sN1DLhM",
+      "duration_ms": 109714
+    },
+    {
+      "played_at": "2026-12-28T22:31:48.763Z",
+      "name": "Familia",
+      "artists": [
+        "Yeat"
+      ],
+      "album": "2093",
+      "image": "https://i.scdn.co/image/ab67616d0000b27303e3ce4b238512cfb42dbc95",
+      "uri": "spotify:track:2OM0MeY7mPIRbs8SCzRdTH",
+      "duration_ms": 154736
+    },
+    {
+      "played_at": "2026-12-28T22:34:25.658Z",
+      "name": "COOOK PARDON - Slowed",
+      "artists": [
+        "ASCEND",
+        "Six Dior"
+      ],
+      "album": "COOOK PARDON (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273254e1cfa2eb3d12cd8e90d54",
+      "uri": "spotify:track:13Yui7T90cjtKn4RsMf7ag",
+      "duration_ms": 156403
+    },
+    {
+      "played_at": "2026-12-28T22:37:02.973Z",
+      "name": "KEEP IT COOL",
+      "artists": [
+        "Internet Money",
+        "Rich Amiri"
+      ],
+      "album": "KEEP IT COOL",
+      "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
+      "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5",
+      "duration_ms": 106666
     }
   ]
 }
