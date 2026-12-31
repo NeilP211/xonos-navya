@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-30T21:07:24.678Z",
+  "updated_at": "2026-12-31T05:34:32.523Z",
   "is_playing": false,
   "track": {
-    "name": "KEEP IT COOL",
+    "name": "Back to the Old House - 2011 Remaster",
     "artists": [
-      "Internet Money",
-      "Rich Amiri"
+      "The Smiths"
     ],
-    "album": "KEEP IT COOL",
-    "image": "https://i.scdn.co/image/ab67616d0000b273482d41b0cba1d4b911bd1f80",
-    "uri": "spotify:track:53lS5rsYcbEMtpM2grepw5"
+    "album": "Louder Than Bombs",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c9b31b01e4d81f8289e49574",
+    "uri": "spotify:track:6LUGvXEAK8WxIBYK43uoTb"
   },
-  "played_at": "2026-12-28T22:37:02.973Z"
+  "played_at": "2026-12-30T21:45:09.916Z"
 }
