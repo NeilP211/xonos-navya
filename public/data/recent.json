@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:14:40.887Z",
+  "updated_at": "2027-01-01T05:54:29.547Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -6235,6 +6235,28 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27396623f4784c88259592fb8a1",
       "uri": "spotify:track:63Pi2NAx5yCgeLhCTOrEou",
       "duration_ms": 215338
+    },
+    {
+      "played_at": "2027-01-01T03:44:35.806Z",
+      "name": "Crazy For You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+      "duration_ms": 223683
+    },
+    {
+      "played_at": "2027-01-01T05:13:47.960Z",
+      "name": "Crazy For You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+      "duration_ms": 223683
     }
   ]
 }

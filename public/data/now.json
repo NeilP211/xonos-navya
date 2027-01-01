@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T21:14:40.929Z",
+  "updated_at": "2027-01-01T05:54:29.580Z",
   "is_playing": false,
   "track": {
-    "name": "Headlock",
+    "name": "Crazy For You",
     "artists": [
-      "Imogen Heap"
+      "Lana Del Rey"
     ],
-    "album": "Speak for Yourself (Deluxe Version)",
-    "image": "https://i.scdn.co/image/ab67616d0000b27396623f4784c88259592fb8a1",
-    "uri": "spotify:track:63Pi2NAx5yCgeLhCTOrEou"
+    "album": "Grand Theft Auto VI: The Album",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+    "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C"
   },
-  "played_at": "2026-12-31T16:28:28.651Z"
+  "played_at": "2027-01-01T05:13:47.960Z"
 }
