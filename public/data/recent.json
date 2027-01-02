@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:37:39.832Z",
+  "updated_at": "2027-01-02T05:23:38.276Z",
   "plays": [
     {
       "played_at": "2026-12-11T17:06:53.690Z",
@@ -6268,6 +6268,257 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
       "uri": "spotify:track:4Cg9XRHLP3s5ZiQaIdL4zW",
       "duration_ms": 242548
+    },
+    {
+      "played_at": "2027-01-01T22:04:08.884Z",
+      "name": "what you wanting",
+      "artists": [
+        "Doja Cat"
+      ],
+      "album": "GIRLJUNK MIXTAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ffc52bed163ff61b7f7173db",
+      "uri": "spotify:track:0rWjrIJWWNPO76O5K1Zt8T",
+      "duration_ms": 247146
+    },
+    {
+      "played_at": "2027-01-01T22:08:51.059Z",
+      "name": "Crazy For You",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Grand Theft Auto VI: The Album",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+      "uri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+      "duration_ms": 223683
+    },
+    {
+      "played_at": "2027-01-01T22:17:15.497Z",
+      "name": "Magic Johnson",
+      "artists": [
+        "ian"
+      ],
+      "album": "Valedictorian [Deluxe]",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
+      "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
+      "duration_ms": 137158
+    },
+    {
+      "played_at": "2027-01-01T22:19:48.075Z",
+      "name": "Presidential (with Jenn Carter, Kyle Richh,TaTa)",
+      "artists": [
+        "41",
+        "Jenn Carter",
+        "Kyle Richh",
+        "TaTa"
+      ],
+      "album": "Chill Guy / Presidential",
+      "image": "https://i.scdn.co/image/ab67616d0000b27358fd2c31d3f28d82ece96fac",
+      "uri": "spotify:track:5RhLGbNLr8oGGbLuxJkjf5",
+      "duration_ms": 152000
+    },
+    {
+      "played_at": "2027-01-01T22:22:23.611Z",
+      "name": "AINT NOTHING",
+      "artists": [
+        "Rich Amiri"
+      ],
+      "album": "Ghetto Fabulous",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+      "uri": "spotify:track:4HmE2Qs4HHAtqc1UBNIMtz",
+      "duration_ms": 154879
+    },
+    {
+      "played_at": "2027-01-01T22:25:58.020Z",
+      "name": "Homecoming",
+      "artists": [
+        "Lil Uzi Vert"
+      ],
+      "album": "Eternal Atake",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735267529d83ab73cf102fcbbd",
+      "uri": "spotify:track:6vxU64pcIuQ38O015Zy4qj",
+      "duration_ms": 213884
+    },
+    {
+      "played_at": "2027-01-01T22:28:09.019Z",
+      "name": "Mist",
+      "artists": [
+        "EsDeeKid",
+        "Rico Ace"
+      ],
+      "album": "Rebel",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730d182ef19ec714adc178895b",
+      "uri": "spotify:track:7ERSYaGqjptMc5tNE2I3X5",
+      "duration_ms": 130461
+    },
+    {
+      "played_at": "2027-01-01T22:32:26.029Z",
+      "name": "Timeless (feat Playboi Carti)",
+      "artists": [
+        "The Weeknd",
+        "Playboi Carti"
+      ],
+      "album": "Hurry Up Tomorrow",
+      "image": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
+      "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS",
+      "duration_ms": 256000
+    },
+    {
+      "played_at": "2027-01-01T22:36:45.654Z",
+      "name": "Slow Down - 12\" Version",
+      "artists": [
+        "Bobby V."
+      ],
+      "album": "Disturbing Tha Peace Presents Bobby Valentino",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735ab4f6bfca031d8ec1e0c1c7",
+      "uri": "spotify:track:4Ilen0VxPEsVRLpnePji8P",
+      "duration_ms": 258665
+    },
+    {
+      "played_at": "2027-01-01T22:40:43.338Z",
+      "name": "Flashing Lights",
+      "artists": [
+        "Kanye West"
+      ],
+      "album": "Graduation",
+      "image": "https://i.scdn.co/image/ab67616d0000b273006b6346d8486a3078bd6a85",
+      "uri": "spotify:track:4lS5zzdpzIGvgXtw9tVRW9",
+      "duration_ms": 237440
+    },
+    {
+      "played_at": "2027-01-01T22:43:45.640Z",
+      "name": "Magnolia",
+      "artists": [
+        "Playboi Carti"
+      ],
+      "album": "Playboi Carti",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
+      "uri": "spotify:track:1e1JKLEDKP7hEQzJfNAgPl",
+      "duration_ms": 181812
+    },
+    {
+      "played_at": "2027-01-01T22:46:16.447Z",
+      "name": "Out thë way",
+      "artists": [
+        "Yeat"
+      ],
+      "album": "Lyfë",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
+      "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
+      "duration_ms": 150241
+    },
+    {
+      "played_at": "2027-01-01T22:56:20.839Z",
+      "name": "STEPBROTHERS",
+      "artists": [
+        "21 Savage",
+        "Young Nudy"
+      ],
+      "album": "WHAT HAPPENED TO THE STREETS?",
+      "image": "https://i.scdn.co/image/ab67616d0000b273faee4a5e5b3c191c6cd9617f",
+      "uri": "spotify:track:0w88s8d4hqv3jVYBwq7led",
+      "duration_ms": 249610
+    },
+    {
+      "played_at": "2027-01-01T23:01:44.735Z",
+      "name": "Took Her To The O",
+      "artists": [
+        "King Von"
+      ],
+      "album": "Levon James",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738649220140846c7edf7f1978",
+      "uri": "spotify:track:7fEoXCZTZFosUFvFQg1BmW",
+      "duration_ms": 196179
+    },
+    {
+      "played_at": "2027-01-01T23:03:45.588Z",
+      "name": "ILLUMINATI",
+      "artists": [
+        "Rich Amiri"
+      ],
+      "album": "Ghetto Fabulous",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+      "uri": "spotify:track:6hG8ZNYYSC1PDO0Dcoe9xQ",
+      "duration_ms": 120370
+    },
+    {
+      "played_at": "2027-01-01T23:07:03.531Z",
+      "name": "Took Her To The O",
+      "artists": [
+        "King Von"
+      ],
+      "album": "Levon James",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738649220140846c7edf7f1978",
+      "uri": "spotify:track:7fEoXCZTZFosUFvFQg1BmW",
+      "duration_ms": 196179
+    },
+    {
+      "played_at": "2027-01-01T23:09:04.426Z",
+      "name": "ILLUMINATI",
+      "artists": [
+        "Rich Amiri"
+      ],
+      "album": "Ghetto Fabulous",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736cac0ce49078bd5afa49ceeb",
+      "uri": "spotify:track:6hG8ZNYYSC1PDO0Dcoe9xQ",
+      "duration_ms": 120370
+    },
+    {
+      "played_at": "2027-01-01T23:12:00.905Z",
+      "name": "OH I DID",
+      "artists": [
+        "Yeat",
+        "NGeeYL"
+      ],
+      "album": "DANGEROUS SUMMER",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d581e4b339c05d37a96be5ea",
+      "uri": "spotify:track:3mQCDD74WImZLkQxMvmxoK",
+      "duration_ms": 176000
+    },
+    {
+      "played_at": "2027-01-01T23:15:32.524Z",
+      "name": "Excavator",
+      "artists": [
+        "Don Toliver"
+      ],
+      "album": "OCTANE",
+      "image": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
+      "uri": "spotify:track:2A5cwtDZpk7RvsPolrF4UL",
+      "duration_ms": 211106
+    },
+    {
+      "played_at": "2027-01-01T23:18:47.793Z",
+      "name": "Trance (with Travis Scott & Young Thug)",
+      "artists": [
+        "Metro Boomin",
+        "Travis Scott",
+        "Young Thug"
+      ],
+      "album": "HEROES & VILLAINS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c4fee55d7b51479627c31f89",
+      "uri": "spotify:track:5wG3HvLhF6Y5KTGlK0IW3J",
+      "duration_ms": 194786
+    },
+    {
+      "played_at": "2027-01-01T23:21:14.981Z",
+      "name": "4 Raws",
+      "artists": [
+        "EsDeeKid"
+      ],
+      "album": "Rebel",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730d182ef19ec714adc178895b",
+      "uri": "spotify:track:4xevQScL0eG6pUL3qeMcKu",
+      "duration_ms": 146666
+    },
+    {
+      "played_at": "2027-01-01T23:26:39.044Z",
+      "name": "Whatever She Wants",
+      "artists": [
+        "Bryson Tiller"
+      ],
+      "album": "Whatever She Wants",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730a193e3203996335863da13e",
+      "uri": "spotify:track:57wp7VFnV8X0pSVnYArGeJ",
+      "duration_ms": 161342
     }
   ]
 }
